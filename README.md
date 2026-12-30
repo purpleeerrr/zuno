@@ -40,7 +40,7 @@
 
 [Zuno 45 秒速览](demo/Zuno-45s.mp4) 与 [USP 介绍片](demo/Zuno-USP.mp4) 使用隔离存档、模拟材料和模拟成绩。真实提分效果待验证。
 
-旧版「芽点」阶段的交接、录屏、研究与原型代码已归档到 [archive/芽点](archive/芽点/README.md)，不参与当前运行与测试。
+旧版「芽点」阶段的交接、录屏、研究与原型代码已归档到 `archive/芽点/`，不参与当前运行与测试。
 
 ## 验证与设计参考
 
@@ -50,9 +50,9 @@
 
 ## 邀请试用
 
-**当前版本：Cloudflare Workers + D1。** [部署与运维说明](release/Zuno-worker/README.md) · [Worker 包](release/Zuno-worker.zip) · [两人内测准备](handoff/内测准备.md) · [本轮验收](release/验收记录.md)。数据在 Cloudflare D1，不需要常驻电脑或隧道；页面、`/lab`、只读后台 `/admin` 与旧版一致。`npm run worker:build` 从 `cloudflare-src/` 与试用题库重新生成 `release/Zuno-worker/`。
+**当前版本：Cloudflare Workers + D1。** [部署与运维说明](release/Zuno-worker/README.md) · [Worker 目录](release/Zuno-worker) · [两人内测准备](handoff/内测准备.md) · [本轮验收](release/验收记录.md)。数据在 Cloudflare D1，不需要常驻电脑或隧道；页面、`/lab`、只读后台 `/admin` 与旧版一致。`npm run worker:build` 从 `cloudflare-src/` 与试用题库重新生成 `release/Zuno-worker/`。
 
-**旧版存档：** Node + SQLite 内测包在 [archive/Zuno-v1](archive/Zuno-v1/README.md)（原始 `Zuno-v1-trial.zip`、校验和与当时操作清单）。个人版本机版仍用本机 `private/study.json`，不受影响。
+**旧版存档：** Node + SQLite 内测包在 `archive/Zuno-v1/`（原始 `Zuno-v1-trial.zip`、校验和与当时操作清单，不在本仓库内）。个人版本机版仍用本机 `private/study.json`，不受影响。
 
 ## 交给别人继续开发
 
@@ -64,4 +64,55 @@
 
 **验收。** `npm test`（根目录全部单元测试）、`npm run bank:check`（题库与音频校验）、`node checks/prep.cjs`、`node checks/practice.cjs`。涉及浏览器与 Playwright 的检查见上文「验证与设计参考」。
 
-**Cloudflare 版。** 源码在 `cloudflare-src/`，`npm run worker:build` 生成 `release/Zuno-worker/`。部署前把 `release/Zuno-worker/wrangler.jsonc` 里的 `database_id` 与 `vars.ZUNO_ORIGIN` 换成自己的值，再按 [Worker 说明](release/Zuno-worker/README.md) 操作。打包副本中这两项是占位符。
+### 上传到 Cloudflare（Workers + D1）
+
+页面由 Workers Static Assets 提供，账号、试用码摘要、会话、学习进度和事件流水放在 D1。部署后不需要常驻电脑或隧道。以下命令在项目根目录执行，需要 Node 22+。源码在 `cloudflare-src/`，`npm run worker:build` 从源码与试用题库生成 `release/Zuno-worker/`；重建时会保留已填好的 `database_id` 与 `ZUNO_ORIGIN`。
+
+1. 安装依赖并登录 Cloudflare：
+
+   ```bash
+   npm install
+   npx wrangler login
+   ```
+
+2. 生成 Worker 包并创建 D1 数据库：
+
+   ```bash
+   npm run worker:build
+   npx wrangler d1 create zuno
+   ```
+
+3. 填配置。把上一步输出的 `database_id` 填进 `release/Zuno-worker/wrangler.jsonc` 的 `d1_databases[0].database_id`（仓库里是占位符 `REPLACE_WITH_YOUR_D1_DATABASE_ID`），把 `vars.ZUNO_ORIGIN` 改成实际使用的 HTTPS 地址。访问地址必须与 `ZUNO_ORIGIN` 完全一致，否则 Host 校验会返回 400。`*.workers.dev` 在部分国内网络打不开，建议绑定自定义域名；在 Cloudflare 后台 → Workers & Pages → zuno → Settings → Domains & Routes → Add custom domain 添加，地址与 `ZUNO_ORIGIN` 保持一致。
+
+4. 设置管理口令并部署：
+
+   ```bash
+   cd release/Zuno-worker
+   npx wrangler secret put ADMIN_TOKEN      # 一串至少 32 位的长口令
+   npx wrangler deploy
+   ```
+
+   数据库表在第一次请求时自动创建。验证：`curl https://你的域名/healthz` 输出 `ok`。
+
+5. 发试用码与登录。仍在该目录执行，换成自己的域名和口令：
+
+   ```bash
+   export ZUNO_ORIGIN=https://你的域名
+   export ADMIN_TOKEN=同一串长口令
+   node invite.js add "我自己" "第一批"
+   node invite.js list
+   node invite.js delete 用户ID
+   ```
+
+   学员打开 `https://你的域名/login` 输入试用码；后台在 `/admin/login` 输入 `ADMIN_TOKEN`。数据库只保存试用码的 SHA-256 摘要与末四位。应用内没有登录限流，后台暴露在公网时建议加 Cloudflare Rate limiting 或 Access。
+
+6. 本地调试与备份：
+
+   ```bash
+   cd release/Zuno-worker
+   npx wrangler dev --ip 127.0.0.1 --port 8787 \
+     --var ZUNO_ORIGIN:http://127.0.0.1:8787 --var ADMIN_TOKEN:dev-token
+   ZUNO_ORIGIN=http://127.0.0.1:8787 ADMIN_TOKEN=dev-token node invite.js add "测试" "本地"
+   ```
+
+   本地 D1 数据存在 `.wrangler/state/`，删除该目录即重置，与线上数据库无关。线上导出不含会话的 JSON 备份：`node backup.js /自己选的目录/zuno-backup-日期.json`（权限 600，加密保存）；误删或改坏数据优先用 Cloudflare 控制台的 D1 Time Travel 回滚。更完整的运维说明见 [Worker 说明](release/Zuno-worker/README.md)。
