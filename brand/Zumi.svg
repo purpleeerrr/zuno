@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="green" x2="0" y2="1"><stop stop-color="#9969ff"/><stop offset="1" stop-color="#5524be"/></linearGradient><path id="spark" fill="#ffdf68" d="M0-11Q2-2 10 0Q2 2 0 11Q-2 2-10 0Q-2-2 0-11Z"/></defs>
+<rect width="100" height="100" rx="26" fill="url(#green)"/>
+<use href="#spark" transform="translate(8 33) scale(.61)"/><use href="#spark" transform="translate(53 15) scale(.72)"/>
+<g transform="translate(0 -4)"><g id="kitten">
+<path fill="#fff9e9" d="M14 42L15 20Q15 13 22 16L38 26Q50 23 62 26L78 16Q85 13 85 20L86 42C100 64 84 82 51 83C16 84 0 65 14 42Z"/>
+<path fill="#ffb74e" d="M14 42L15 20Q15 13 22 16L38 26Q43 25 47 25Q42 46 14 42M86 42L85 20Q85 13 78 16L62 26Q57 25 53 25Q58 46 86 42"/>
+<path fill="#fa8376" d="M20 36L21 22L32 29ZM80 36L79 22L68 29Z"/>
+<g fill="#312442"><ellipse cx="32" cy="52" rx="6" ry="7.6"/><ellipse cx="68" cy="52" rx="6" ry="7.6"/>
+<path d="M46 56Q50 54 54 56Q50 63 46 56"/></g>
+<g fill="white"><circle cx="30.5" cy="49" r="2"/><circle cx="66.5" cy="49" r="2"/></g>
+<path d="M43 61Q46 66 50 59Q54 66 57 61" fill="none" stroke="#312442" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M23 62h6m42 0h6" stroke="#ff9b89" stroke-width="5" stroke-linecap="round"/>
+<path d="M17 56L6 54M17 62L7 65M83 56L94 54M83 62L93 65" stroke="#402955" stroke-width="2.4" stroke-linecap="round"/>
+<path fill="#422c70" d="M8 72Q29 69 50 80Q72 67 92 69L88 88Q65 88 50 98Q30 89 12 91Z"/>
+<path fill="#ffe473" d="M10 72Q31 71 50 81L50 94Q34 85 13 86Z"/>
+<path fill="#ffb543" d="M50 81Q67 70 90 69L87 84Q67 84 50 94Z"/>
+<g fill="#fffdf6"><ellipse cx="16" cy="77" rx="8" ry="6" transform="rotate(-22 16 77)"/><ellipse cx="84" cy="75" rx="8" ry="6" transform="rotate(22 84 75)"/></g></g></g></svg>

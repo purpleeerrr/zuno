@@ -1,0 +1,437 @@
+{
+  "simulated": true,
+  "pre": 6,
+  "post": 8,
+  "week": [
+    {
+      "day": 1,
+      "rev": 34,
+      "states": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "events": 15,
+      "firstPass": 0
+    },
+    {
+      "day": 2,
+      "rev": 39,
+      "states": [
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        4,
+        4,
+        4,
+        4
+      ],
+      "events": 20,
+      "firstPass": 2
+    },
+    {
+      "day": 3,
+      "rev": 42,
+      "states": [
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        1,
+        4,
+        4,
+        4
+      ],
+      "events": 22,
+      "firstPass": 2
+    },
+    {
+      "day": 4,
+      "rev": 45,
+      "states": [
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4
+      ],
+      "events": 24,
+      "firstPass": 3
+    },
+    {
+      "day": 5,
+      "rev": 48,
+      "states": [
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4
+      ],
+      "events": 26,
+      "firstPass": 3
+    },
+    {
+      "day": 6,
+      "rev": 51,
+      "states": [
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4
+      ],
+      "events": 28,
+      "firstPass": 3
+    },
+    {
+      "day": 7,
+      "rev": 51,
+      "states": [
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4
+      ],
+      "events": 28,
+      "firstPass": 3
+    }
+  ],
+  "log": [
+    {
+      "version": 1,
+      "at": 1798385954044,
+      "i": 4,
+      "scene": 0,
+      "op": "shown"
+    },
+    {
+      "version": 1,
+      "at": 1798385954096,
+      "i": 4,
+      "scene": 0,
+      "op": "answer",
+      "help": 0,
+      "phase": "自己试",
+      "before": "未测",
+      "value": 0,
+      "ok": false,
+      "first": true,
+      "outcome": "待定位"
+    },
+    {
+      "version": 1,
+      "at": 1798385954462,
+      "i": 4,
+      "scene": 0,
+      "op": "answer",
+      "help": 1,
+      "phase": "自己试",
+      "before": "待验证",
+      "value": 1,
+      "ok": true,
+      "outcome": "需提示"
+    },
+    {
+      "version": 1,
+      "at": 1798385954561,
+      "i": 4,
+      "scene": 1,
+      "op": "shown"
+    },
+    {
+      "version": 1,
+      "at": 1798385954561,
+      "i": 4,
+      "scene": 0,
+      "op": "next",
+      "help": 1,
+      "phase": "自己试",
+      "before": "需提示"
+    },
+    {
+      "version": 1,
+      "at": 1798385954661,
+      "i": 4,
+      "scene": 1,
+      "op": "answer",
+      "help": 0,
+      "phase": "撤提示",
+      "before": "需提示",
+      "value": 0,
+      "ok": true,
+      "first": true,
+      "outcome": "待验证"
+    },
+    {
+      "version": 1,
+      "at": 1798385954761,
+      "i": 5,
+      "scene": 0,
+      "op": "shown"
+    },
+    {
+      "version": 1,
+      "at": 1798385954761,
+      "i": 4,
+      "scene": 1,
+      "op": "next",
+      "help": 0,
+      "phase": "撤提示",
+      "before": "待验证"
+    },
+    {
+      "version": 1,
+      "at": 1798385954861,
+      "i": 5,
+      "scene": 0,
+      "op": "answer",
+      "help": 0,
+      "phase": "自己试",
+      "before": "未测",
+      "value": 1,
+      "ok": false,
+      "first": true,
+      "outcome": "待定位"
+    },
+    {
+      "version": 1,
+      "at": 1798385954979,
+      "i": 5,
+      "scene": 0,
+      "op": "answer",
+      "help": 1,
+      "phase": "自己试",
+      "before": "待验证",
+      "value": 1,
+      "ok": false
+    },
+    {
+      "version": 1,
+      "at": 1798385955097,
+      "i": 5,
+      "scene": 0,
+      "op": "answer",
+      "help": 2,
+      "phase": "自己试",
+      "before": "待验证",
+      "value": 1,
+      "ok": false
+    },
+    {
+      "version": 1,
+      "at": 1798385955261,
+      "i": 5,
+      "scene": 0,
+      "op": "answer",
+      "help": 2,
+      "probe": 0,
+      "phase": "自己试",
+      "before": "待验证",
+      "value": 0,
+      "ok": false,
+      "outcome": "补基础"
+    },
+    {
+      "version": 1,
+      "at": 1798385955360,
+      "i": 5,
+      "scene": 1,
+      "op": "shown"
+    },
+    {
+      "version": 1,
+      "at": 1798385955360,
+      "i": 5,
+      "scene": 0,
+      "op": "next",
+      "help": 2,
+      "probe": 0,
+      "phase": "自己试",
+      "before": "补基础"
+    },
+    {
+      "version": 1,
+      "at": 1798385955481,
+      "i": 5,
+      "scene": 1,
+      "op": "answer",
+      "help": 0,
+      "phase": "撤提示",
+      "before": "补基础",
+      "value": 1,
+      "ok": true,
+      "first": true,
+      "outcome": "待验证"
+    },
+    {
+      "version": 1,
+      "at": 1798472365937,
+      "i": 4,
+      "scene": 2,
+      "op": "shown"
+    },
+    {
+      "version": 1,
+      "at": 1798472365994,
+      "i": 4,
+      "scene": 2,
+      "op": "answer",
+      "help": 0,
+      "phase": "隔日验证",
+      "before": "待验证",
+      "value": 0,
+      "ok": true,
+      "first": true,
+      "outcome": "独立通过"
+    },
+    {
+      "version": 1,
+      "at": 1798472366093,
+      "i": 5,
+      "scene": 2,
+      "op": "shown"
+    },
+    {
+      "version": 1,
+      "at": 1798472366093,
+      "i": 4,
+      "scene": 2,
+      "op": "next",
+      "help": 0,
+      "phase": "隔日验证",
+      "before": "独立通过"
+    },
+    {
+      "version": 1,
+      "at": 1798472366195,
+      "i": 5,
+      "scene": 2,
+      "op": "answer",
+      "help": 0,
+      "phase": "隔日验证",
+      "before": "待验证",
+      "value": 1,
+      "ok": true,
+      "first": true,
+      "outcome": "独立通过"
+    },
+    {
+      "version": 1,
+      "at": 1798558776954,
+      "i": 6,
+      "scene": 0,
+      "op": "shown"
+    },
+    {
+      "version": 1,
+      "at": 1798558777009,
+      "i": 6,
+      "scene": 0,
+      "op": "answer",
+      "help": 0,
+      "phase": "自己试",
+      "before": "未测",
+      "value": 0,
+      "ok": true,
+      "first": true,
+      "outcome": "待验证"
+    },
+    {
+      "version": 1,
+      "at": 1798645187418,
+      "i": 6,
+      "scene": 1,
+      "op": "shown"
+    },
+    {
+      "version": 1,
+      "at": 1798645187460,
+      "i": 6,
+      "scene": 1,
+      "op": "answer",
+      "help": 0,
+      "phase": "隔日验证",
+      "before": "待验证",
+      "value": 1,
+      "ok": true,
+      "first": true,
+      "outcome": "独立通过"
+    },
+    {
+      "version": 1,
+      "at": 1798731597868,
+      "i": 4,
+      "scene": 3,
+      "op": "shown"
+    },
+    {
+      "version": 1,
+      "at": 1798731597910,
+      "i": 4,
+      "scene": 3,
+      "op": "answer",
+      "help": 0,
+      "phase": "隔日验证",
+      "before": "独立通过",
+      "value": 1,
+      "ok": true,
+      "first": true,
+      "outcome": "独立通过"
+    },
+    {
+      "version": 1,
+      "at": 1798818008351,
+      "i": 5,
+      "scene": 3,
+      "op": "shown"
+    },
+    {
+      "version": 1,
+      "at": 1798818008401,
+      "i": 5,
+      "scene": 3,
+      "op": "answer",
+      "help": 0,
+      "phase": "隔日验证",
+      "before": "独立通过",
+      "value": 0,
+      "ok": true,
+      "first": true,
+      "outcome": "独立通过"
+    }
+  ]
+}

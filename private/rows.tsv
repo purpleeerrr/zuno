@@ -1,0 +1,5377 @@
+21	1	0	a/an
+21	2	0	abandon
+21	3	1	abbreviation
+21	4	1	abide
+21	5	0	able	ability
+21	6	1	abnormal
+21	7	0	aboard
+21	8	0	abolish	abolition
+21	9	1	abort	abortion
+21	10	0	about
+21	11	0	above
+21	12	1	abreast
+21	13	0	abroad
+21	14	1	abrupt
+21	15	0	absent	absence
+21	16	0	absolute
+21	17	0	absorb	absorption
+21	18	0	abstract
+21	19	1	absurd	absurdity
+21	20	0	abundant	abundance
+21	21	0	abuse	abusive
+21	22	0	academy	academic	academician
+21	23	0	accelerate	acceleration
+21	24	0	accent
+21	25	0	accept	acceptance	acceptable
+21	26	0	access	accessible
+21	27	1	accessory
+21	28	0	accident	accidental
+21	29	1	acclaim
+21	30	0	accommodate	accommodation
+21	31	0	accompany
+21	32	0	accomplish	accomplishment
+21	33	0	accord
+21	34	0	accordance
+21	35	0	accordingto
+21	36	0	accordingly
+21	37	0	account	accounting	accountant	accountancy
+21	38	0	accountable	accountability
+21	39	0	accumulate	accumulation	accumulative
+21	40	0	accurate	accuracy
+21	41	0	accuse	accusation
+21	42	0	accustom	accustomed
+22	1	0	ace
+22	2	0	ache
+22	3	0	achieve	achievement
+22	4	0	acid	acidity
+22	5	0	acknowledge	acknowledgement
+22	6	0	acquaint	acquaintance
+22	7	0	acquire	acquisition
+22	8	0	acre
+22	9	0	across
+22	10	0	act	action	acting
+22	11	1	activate
+22	12	0	active	activity	activist
+22	13	0	actor	actress
+22	14	0	actual	actually
+22	15	1	acupuncture
+22	16	0	acute
+22	17	0	adapt	adaptation	adaptive
+22	18	0	add	addition	additional
+22	19	0	addict	addiction	addictive
+22	20	0	address
+22	21	0	adequate	adequacy	adequately
+22	22	1	adhere	adherence
+22	23	1	adjacent
+22	24	0	adjective
+22	25	0	adjust	adjustment
+22	26	0	administer/administrate	administration	administrative
+22	27	0	admire	admiration	admirable
+22	28	0	admit	admission	admittance	admittedly
+22	29	1	adolescent	adolescence
+22	30	0	adopt	adoption
+22	31	1	adore	adorable
+22	32	0	adult	adulthood
+22	33	0	advance	advancement	advanced
+22	34	0	advantage	advantageous
+22	35	1	advent
+22	36	0	adventure	adventurer	adventurous
+22	37	0	adverb
+22	38	1	adversary
+22	39	1	adverse	adversity
+22	40	0	advertise	advertisement/ad	advertising
+22	41	0	advice
+22	42	0	advise	advisor/Ｇer	advisory	advisable	词
+23	1	0	advocate	advocacy
+23	2	0	aerial
+23	3	1	aesthetic	aesthetics
+23	4	0	affair
+23	5	0	affect
+23	6	0	affection	affectionate
+23	7	1	affiliate	affiliation
+23	8	1	affirm	affirmation	affirmative
+23	9	1	affix	affixation
+23	10	0	affluent	affluence
+23	11	0	afford	affordable	affordability
+23	12	1	afloat
+23	13	0	afraid
+23	14	0	after
+23	15	1	aftermath
+23	16	0	afternoon
+23	17	0	afterward(s)
+23	18	0	again
+23	19	0	against
+23	20	0	age	aged	ag(e)ing
+23	21	0	agenda
+23	22	0	agent	agency
+23	23	1	aggravate	aggravation
+23	24	1	aggregate
+23	25	0	aggressive	aggression
+23	26	1	agitate	agitation
+23	27	0	ago
+23	28	1	agony
+23	29	0	agree	agreement	agreeable
+23	30	0	agriculture	agricultural
+23	31	0	ahead
+23	32	0	aid
+23	33	1	aide
+23	34	0	AIDS
+23	35	1	ail	ailment
+23	36	0	aim
+23	37	0	air
+23	38	1	airborne
+23	39	0	airＧconditioning	airＧconditioner
+23	40	0	aircraft
+23	41	0	airline
+23	42	0	airplane/aeroplane
+24	1	0	airport
+24	2	0	aisle
+24	3	1	akin
+24	4	0	alarm
+24	5	0	album
+24	6	0	alcohol	alcoholic
+24	7	1	ale
+24	8	0	alert
+24	9	0	algebra
+24	10	1	alien	alienate	alienation
+24	11	1	align	alignment
+24	12	0	alike
+24	13	0	alive
+24	14	0	all
+24	15	0	allege	allegation	alleged	allegedly
+24	16	1	allergic	allergy
+24	17	1	alleviate	alleviation
+24	18	0	alley
+24	19	1	allocate	allocation
+24	20	1	allot	allotment
+24	21	0	allow
+24	22	0	allowance
+24	23	1	alloy
+24	24	1	allude	allusion
+24	25	1	allure	allurement
+24	26	0	ally	alliance
+24	27	1	almighty
+24	28	0	almost
+24	29	1	aloft
+24	30	0	alone
+24	31	0	along
+24	32	0	alongside
+24	33	0	aloud
+24	34	0	alphabet	alphabetic(al)
+24	35	0	already
+24	36	0	also
+24	37	0	alter	alteration
+24	38	1	alternate	alternation	alternately
+24	39	0	alternative
+24	40	0	although
+24	41	0	altitude
+24	42	0	altogether	词
+25	1	0	alumin(i)um
+25	2	0	always
+25	3	0	am
+25	4	1	amass
+25	5	0	amateur
+25	6	0	amaze	amazing	amazement
+25	7	0	ambassador
+25	8	1	ambiguous	ambiguity
+25	9	0	ambition	ambitious
+25	10	0	ambulance
+25	11	1	amend	amendment
+25	12	1	amiable
+25	13	0	amid(st)
+25	14	1	ammunition
+25	15	0	among(st)
+25	16	0	amount
+25	17	0	ample
+25	18	1	amplify	amplification
+25	19	0	amuse	amusing	amusement
+25	20	1	analogue	analogous
+25	21	1	analogy
+25	22	0	analyze/Ｇyse	analysis	analytic(al)	analyst
+25	23	0	ancestor	ancestry
+25	24	0	anchor	anchorage
+25	25	0	ancient
+25	26	0	and
+25	27	1	anecdote	anecdotal
+25	28	0	anew
+25	29	0	angel
+25	30	0	angle
+25	31	0	angry	anger
+25	32	1	anguish
+25	33	0	animal
+25	34	1	animate	animated	animation
+25	35	0	ankle
+25	36	1	annex	annexation
+25	37	0	anniversary
+25	38	0	announce	announcement
+25	39	0	annoy	annoyance
+25	40	0	annual
+25	41	1	anonymous	anonymity
+25	42	0	another
+26	1	0	answer
+26	2	0	ant
+26	3	1	antagonism	antagonist	antagonistic	antagonistically
+26	4	1	antenna
+26	5	1	antibiotic
+26	6	0	anticipate	anticipation
+26	7	0	antique
+26	8	1	antonym
+26	9	0	anxious	anxiety
+26	10	0	any
+26	11	0	anybody/anyone
+26	12	0	anyhow
+26	13	0	anything
+26	14	0	anyway
+26	15	0	anywhere
+26	16	0	apart
+26	17	0	apartment/apt．
+26	18	1	ape
+26	19	0	apology	apologize/Ｇise	apologetic
+26	20	0	app
+26	21	1	appal(l)	appalling
+26	22	0	apparatus
+26	23	0	apparent	apparently
+26	24	0	appeal	appealing
+26	25	0	appear	appearance
+26	26	1	appease	appeasement
+26	27	1	appendix
+26	28	0	appetite
+26	29	0	applaud	applause
+26	30	0	apple
+26	31	0	appliance
+26	32	0	apply	application	applicant	applicable
+26	33	0	appoint	appointment
+26	34	1	appraise	appraisal
+26	35	0	appreciate	appreciation	appreciative
+26	36	1	apprentice
+26	37	0	approach
+26	38	0	appropriate１
+26	39	1	appropriate２	appropriation
+26	40	0	approve	approval
+26	41	0	approximate	approximately	approximation
+26	42	0	April	词
+27	1	1	apron
+27	2	1	apt	aptly
+27	3	0	aptitude
+27	4	0	arbitrary	arbitrarily
+27	5	1	arbitrate	arbitration
+27	6	1	arc
+27	7	1	arch
+27	8	0	architect
+27	9	0	architecture
+27	10	1	archive
+27	11	1	ardent
+27	12	0	area
+27	13	1	arena
+27	14	0	argue	argument	argumentation	argumentative	arguable
+27	15	0	arise
+27	16	1	aristocrat	aristocratic	aristocracy
+27	17	0	arithmetic
+27	18	0	arm	armament
+27	19	1	armo(u)r
+27	20	0	army
+27	21	0	around
+27	22	0	arouse	arousal
+27	23	0	arrange	arrangement
+27	24	1	array
+27	25	0	arrest
+27	26	0	arrive	arrival
+27	27	1	arrogant	arrogance
+27	28	0	arrow
+27	29	0	art	artist	artistic	artistically
+27	30	1	artery
+27	31	0	article
+27	32	1	articulate	articulation
+27	33	1	artifact
+27	34	0	artificial
+27	35	1	artillery
+27	36	0	as
+27	37	1	ascend	ascendance
+27	38	1	ascertain
+27	39	1	ascribe
+27	40	0	ash
+27	41	0	ashamed
+27	42	0	ashore
+28	1	0	aside
+28	2	0	ask
+28	3	0	asleep
+28	4	0	aspect
+28	5	1	aspire	aspiration
+28	6	0	ass
+28	7	1	assassinate	assassination	assassin
+28	8	1	assault
+28	9	0	assemble	assembly
+28	10	1	assert	assertion	assertive
+28	11	0	assess	assessment
+28	12	0	asset
+28	13	0	assign	assignment
+28	14	1	assimilate	assimilation
+28	15	0	assist	assistance	assistant
+28	16	0	associate	association
+28	17	1	assorted
+28	18	1	assortment
+28	19	0	assume	assumption
+28	20	0	assure	assurance
+28	21	0	astonish	astonishment
+28	22	1	astray
+28	23	0	astronaut
+28	24	0	astronomy	astronomer	astronomical
+28	25	1	asylum
+28	26	0	at
+28	27	0	athlete	athletic
+28	28	1	atlas
+28	29	0	atmosphere	atmospheric
+28	30	0	atom	atomic
+28	31	0	atop
+28	32	1	atrocity	atrocious
+28	33	0	attach	attachment
+28	34	0	attack
+28	35	0	attain	attainment
+28	36	0	attempt
+28	37	0	attend	attendance	attendant
+28	38	0	attention	attentive
+28	39	0	attic
+28	40	0	attitude
+28	41	0	attorney
+28	42	0	attract	attraction	attractive	词
+29	1	0	attribute	attributable	attributive
+29	2	1	auction	auctioneer
+29	3	0	audience
+29	4	0	audio
+29	5	1	audit	auditing	auditor
+29	6	0	auditorium
+29	7	1	augment	augmentation
+29	8	0	August
+29	9	0	aunt	auntie
+29	10	0	authentic	authenticity
+29	11	0	author
+29	12	0	authority	authoritative
+29	13	0	authorize/Ｇise	authorization/Ｇsation
+29	14	0	auto(mobile)
+29	15	1	autobiography	autobiographic(al)
+29	16	0	automate	automation	automatic	automatically
+29	17	1	autonomous	autonomy
+29	18	0	autumn
+29	19	1	auxiliary
+29	20	1	avail
+29	21	0	available	availability
+29	22	1	avenge
+29	23	0	avenue
+29	24	0	average
+29	25	1	avert	aversion
+29	26	0	aviation
+29	27	0	avoid	avoidance
+29	28	0	await
+29	29	0	awake
+29	30	0	award
+29	31	0	aware	awareness
+29	32	0	away
+29	33	0	awe
+29	34	0	awesome
+29	35	0	awful
+29	36	0	awkward
+29	37	0	ax(e)
+29	38	0	axis
+29	39	0	baby
+29	40	0	babyboom	babyboomer
+29	41	0	bachelor
+29	42	0	back
+30	1	0	background
+30	2	0	backup
+30	3	0	backward	backwards
+30	4	0	backyard
+30	5	0	bacon
+30	6	0	bacteria
+30	7	0	bad
+30	8	0	badge
+30	9	0	badly
+30	10	0	badminton
+30	11	1	baffle
+30	12	0	bag
+30	13	0	baggage
+30	14	0	bail
+30	15	0	bait
+30	16	0	bake	bakery
+30	17	0	balance
+30	18	0	balcony
+30	19	1	bald
+30	20	0	ball
+30	21	0	ballet
+30	22	0	balloon
+30	23	0	ballot
+30	24	0	bamboo
+30	25	0	ban
+30	26	0	banana
+30	27	0	band
+30	28	0	bandage
+30	29	0	bang
+30	30	0	bank１	banking	banker
+30	31	0	bank２
+30	32	0	banknote
+30	33	0	bankrupt	bankruptcy
+30	34	0	banner
+30	35	0	banquet
+30	36	0	bar
+30	37	0	barbecue/BBQ
+30	38	0	barber
+30	39	0	bare	barely
+30	40	0	bargain
+30	41	1	barge
+30	42	0	bark	词
+31	1	1	barn
+31	2	1	barometer
+31	3	1	barracks
+31	4	0	barrel
+31	5	1	barren
+31	6	0	barrier
+31	7	0	base
+31	8	0	baseball
+31	9	0	basement
+31	10	0	basic	basically
+31	11	0	basin
+31	12	0	basis
+31	13	0	basket
+31	14	0	basketball
+31	15	1	bass
+31	16	0	bat
+31	17	0	batch
+31	18	0	bath
+31	19	0	bathe
+31	20	0	bathroom
+31	21	0	battalion
+31	22	1	batter
+31	23	0	battery
+31	24	0	battle
+31	25	0	bay
+31	26	0	be
+31	27	0	beach
+31	28	1	bead
+31	29	1	beak
+31	30	0	beam
+31	31	0	bean
+31	32	0	bear
+31	33	0	beard
+31	34	0	bearing
+31	35	0	beast
+31	36	0	beat
+31	37	0	beauty	beautiful	beautify
+31	38	0	because
+31	39	1	beckon
+31	40	0	become
+31	41	0	bed	bedding
+31	42	0	bee
+32	1	0	beef
+32	2	0	beer
+32	3	1	beetle
+32	4	0	before
+32	5	0	beforehand
+32	6	0	beg	beggar
+32	7	0	begin	beginning
+32	8	0	behalf
+32	9	0	behave	behavio(u)r	behavio(u)ral
+32	10	0	behind
+32	11	0	being
+32	12	0	belief
+32	13	0	believe
+32	14	0	bell
+32	15	0	belly
+32	16	0	belong	belongings
+32	17	0	beloved
+32	18	0	below
+32	19	0	belt
+32	20	0	bench
+32	21	0	bend
+32	22	0	beneath
+32	23	0	benefit	beneficial	beneficiary
+32	24	1	benevolent	benevolence
+32	25	1	benign
+32	26	0	berry
+32	27	1	beset
+32	28	0	beside
+32	29	0	besides
+32	30	1	besiege
+32	31	0	best
+32	32	0	bestＧseller	bestＧselling
+32	33	0	bet
+32	34	0	betray	betrayal
+32	35	0	better
+32	36	0	between
+32	37	0	beverage
+32	38	1	beware
+32	39	1	bewilder	bewilderment
+32	40	0	beyond
+32	41	0	bias
+32	42	0	Bible	Biblical/biblical	词
+33	1	1	bibliography
+33	2	0	bicycle/bike
+33	3	0	bid
+33	4	0	big
+33	5	1	bilateral
+33	6	0	bill
+33	7	0	billion	billionaire
+33	8	0	bin
+33	9	0	bind
+33	10	1	binoculars
+33	11	0	biochemistry	biochemical	biochemist
+33	12	0	biography	biographical	biographer
+33	13	0	biology	biological	biologist
+33	14	0	biotechnology
+33	15	0	bird
+33	16	0	birth
+33	17	0	birthday
+33	18	0	biscuit
+33	19	1	bishop
+33	20	0	bit
+33	21	0	bitch
+33	22	0	bite
+33	23	0	bitter
+33	24	1	bizarre
+33	25	0	black
+33	26	0	blackboard
+33	27	1	blackmail
+33	28	0	blade
+33	29	0	blame
+33	30	0	blank
+33	31	0	blanket
+33	32	0	blast
+33	33	1	blaze
+33	34	1	bleach
+33	35	1	bleak
+33	36	0	bleed
+33	37	0	blend
+33	38	0	bless	blessing
+33	39	0	blind
+33	40	1	blink
+33	41	1	bloc
+33	42	0	block
+34	1	0	blog
+34	2	0	blond(e)
+34	3	0	blood	bloody
+34	4	0	bloom
+34	5	0	blossom
+34	6	0	blouse
+34	7	0	blow
+34	8	0	blue
+34	9	0	blueprint
+34	10	1	bluff
+34	11	1	blunder
+34	12	1	blunt
+34	13	0	blur
+34	14	1	blush
+34	15	0	board
+34	16	0	boast	boastful
+34	17	0	boat
+34	18	0	body	bodily
+34	19	0	boil	boiler
+34	20	0	bold
+34	21	1	bolster
+34	22	0	bolt
+34	23	0	bomb
+34	24	0	bond	bondage
+34	25	0	bone	bony
+34	26	0	bonus
+34	27	0	book
+34	28	0	boom
+34	29	0	boost
+34	30	0	boot
+34	31	0	booth
+34	32	0	border
+34	33	0	bore１	boring
+34	34	0	bore２
+34	35	0	born
+34	36	0	borrow
+34	37	0	boss
+34	38	1	botany	botanical
+34	39	0	both
+34	40	0	bother
+34	41	0	bottle
+34	42	0	bottom	词
+35	1	0	bounce
+35	2	0	bound１
+35	3	0	bound２
+35	4	0	bound３
+35	5	0	boundary
+35	6	1	bouquet
+35	7	1	bout
+35	8	0	bow１
+35	9	0	bow２
+35	10	0	bowel
+35	11	0	bowl
+35	12	0	box１
+35	13	0	box２
+35	14	0	boxing
+35	15	0	boy
+35	16	1	boycott
+35	17	1	brace
+35	18	0	bracket
+35	19	0	brag
+35	20	0	brain
+35	21	0	brake
+35	22	0	branch
+35	23	0	brand
+35	24	0	brandＧnew
+35	25	0	brandy
+35	26	0	brass
+35	27	0	brave	bravery
+35	28	1	breach
+35	29	0	bread
+35	30	0	break
+35	31	0	breakdown
+35	32	0	breakfast
+35	33	0	breakthrough
+35	34	0	breast
+35	35	0	breath
+35	36	0	breathe
+35	37	0	breed
+35	38	0	breeze
+35	39	1	brew	brewery
+35	40	0	bribe	bribery
+35	41	0	brick
+35	42	0	bride
+36	1	0	bridegroom
+36	2	0	bridge
+36	3	0	brief	briefing
+36	4	0	briefcase
+36	5	1	brigade
+36	6	0	bright	brighten
+36	7	0	brilliant	brilliance
+36	8	0	bring
+36	9	1	brink
+36	10	1	brisk
+36	11	0	broad	broaden	breadth
+36	12	0	broadcast
+36	13	0	brochure
+36	14	0	broke
+36	15	0	broker
+36	16	1	bronze
+36	17	1	brood
+36	18	0	broom
+36	19	0	brother
+36	20	0	brow
+36	21	0	brown
+36	22	0	browse	browser
+36	23	1	bruise
+36	24	0	brunch
+36	25	0	brush
+36	26	0	brutal	brutality
+36	27	0	bubble
+36	28	0	buck
+36	29	0	bucket
+36	30	0	buckle
+36	31	0	bud
+36	32	0	buddy
+36	33	1	Buddhism	Buddhist
+36	34	0	budget	budgetary
+36	35	1	buffalo
+36	36	1	buffer
+36	37	0	buffet
+36	38	0	bug
+36	39	0	build	building
+36	40	0	bulb
+36	41	0	bulk	bulky
+36	42	0	bull	词
+37	1	0	bullet
+37	2	0	bulletin
+37	3	0	bully
+37	4	0	bump
+37	5	0	bumper
+37	6	0	bunch
+37	7	0	bundle
+37	8	0	burden
+37	9	0	bureau
+37	10	1	bureaucrat	bureaucratic	bureaucracy
+37	11	1	burglar	burglary
+37	12	0	burn
+37	13	0	burst
+37	14	0	bury	burial
+37	15	0	bus
+37	16	0	bush	bushy
+37	17	0	business
+37	18	0	businessman
+37	19	1	bust
+37	20	0	busy
+37	21	0	but
+37	22	0	butcher
+37	23	1	butt
+37	24	0	butter
+37	25	0	butterfly
+37	26	0	button
+37	27	0	buy	buyer
+37	28	1	buzz
+37	29	0	by
+37	30	0	bypass
+37	31	0	bystander
+37	32	0	cab
+37	33	0	cabbage
+37	34	0	cabin
+37	35	0	cabinet
+37	36	0	cable
+37	37	0	cafe
+37	38	0	cafeteria
+37	39	0	cage
+37	40	0	cake
+37	41	1	calcium
+37	42	0	calculate	calculation	calculator	calculating
+38	1	0	calendar
+38	2	0	calf
+38	3	0	call
+38	4	0	calling
+38	5	0	calm
+38	6	0	calorie
+38	7	0	camel
+38	8	0	camera
+38	9	0	camp
+38	10	0	campaign
+38	11	0	campus
+38	12	0	can１
+38	13	0	can２
+38	14	0	canal
+38	15	0	cancel	cancellation
+38	16	0	cancer
+38	17	0	candidate	candidacy
+38	18	0	candle
+38	19	0	candy
+38	20	0	cane
+38	21	1	cannon
+38	22	1	canoe
+38	23	0	canteen
+38	24	1	canvas
+38	25	0	cap
+38	26	0	capable	capability
+38	27	0	capacity
+38	28	1	cape
+38	29	0	capital	capitalist	capitalism
+38	30	1	capsule
+38	31	0	captain
+38	32	1	caption
+38	33	1	captive
+38	34	0	capture
+38	35	0	car
+38	36	1	caravan
+38	37	1	carbohydrate
+38	38	0	carbon
+38	39	0	card
+38	40	0	cardboard
+38	41	1	cardinal
+38	42	0	care	careful	careless	词
+39	1	0	career
+39	2	0	cargo
+39	3	0	carpenter
+39	4	0	carpet
+39	5	0	carriage
+39	6	0	carrier
+39	7	0	carrot
+39	8	0	carry
+39	9	0	cart
+39	10	1	carton
+39	11	0	cartoon	cartoonist
+39	12	1	carve	carving
+39	13	0	case
+39	14	0	cash
+39	15	0	cashier
+39	16	1	casino
+39	17	0	cast
+39	18	0	castle
+39	19	0	casual
+39	20	1	casualty
+39	21	0	cat
+39	22	0	catalog(ue)
+39	23	1	catastrophe	catastrophic
+39	24	0	catch
+39	25	0	category
+39	26	0	cater
+39	27	1	cathedral
+39	28	1	Catholic
+39	29	0	cattle
+39	30	1	cauliflower
+39	31	0	cause
+39	32	0	caution	cautious
+39	33	0	cave
+39	34	1	cavity
+39	35	0	cease
+39	36	0	ceiling
+39	37	0	celebrate	celebration
+39	38	1	celebrity
+39	39	0	cell
+39	40	0	cellar
+39	41	0	cellＧphone
+39	42	0	Celsius/Ｇcius
+40	1	0	cement
+40	2	1	cemetery
+40	3	1	censor	censorship
+40	4	1	census
+40	5	0	cent
+40	6	0	center/Ｇtre	central	centralize/Ｇise
+40	7	0	centigrade
+40	8	0	centimeter/Ｇtre
+40	9	0	century
+40	10	1	ceramic
+40	11	0	cereal
+40	12	0	ceremony	ceremonial
+40	13	0	certain	certainly	certainty
+40	14	0	certificate
+40	15	1	certify	certification
+40	16	0	chain
+40	17	0	chair
+40	18	0	chairman/chairperson
+40	19	0	chalk
+40	20	0	challenge	challenging
+40	21	1	chamber
+40	22	0	champagne
+40	23	0	champion	championship
+40	24	0	chance
+40	25	1	chancellor
+40	26	0	change
+40	27	0	channel
+40	28	1	chant
+40	29	0	chaos	chaotic
+40	30	1	chapel
+40	31	0	chapter
+40	32	0	character	characteristic	characterize/Ｇise
+40	33	0	charge
+40	34	0	charity	charitable
+40	35	0	charm	charming
+40	36	0	chart
+40	37	0	charter
+40	38	0	chase
+40	39	0	chat
+40	40	0	cheap
+40	41	0	cheat
+40	42	0	check１	词
+41	1	0	check２/cheque
+41	2	0	cheek
+41	3	0	cheer	cheerful
+41	4	0	cheese
+41	5	0	chef
+41	6	0	chemistry	chemical	chemist
+41	7	0	cherish
+41	8	0	chess
+41	9	0	chest
+41	10	0	chew
+41	11	0	chicken
+41	12	0	chief
+41	13	0	child	childish
+41	14	0	chill	chilly
+41	15	0	chimney
+41	16	0	chin
+41	17	0	china
+41	18	0	chip
+41	19	0	chocolate
+41	20	0	choice
+41	21	1	choir
+41	22	0	choke
+41	23	0	cholesterol
+41	24	0	choose	choosy
+41	25	0	chop
+41	26	0	chopstick
+41	27	1	chord
+41	28	0	chore
+41	29	0	chorus
+41	30	0	Christ	Christmas	Christian	Christianity
+41	31	1	chronic	chronically
+41	32	1	chronicle
+41	33	1	chunk
+41	34	0	church
+41	35	0	cigar
+41	36	0	cigaret(te)
+41	37	0	cinema
+41	38	0	circle	circular
+41	39	0	circuit
+41	40	0	circulate	circulation
+41	41	0	circumstance
+41	42	0	circus
+42	1	0	cite	citation
+42	2	0	citizen	citizenship
+42	3	0	city
+42	4	1	civic
+42	5	0	civil	civilize/Ｇise	civilization/Ｇsation
+42	6	0	civilian
+42	7	0	claim
+42	8	1	clamp
+42	9	1	clan
+42	10	0	clap
+42	11	0	clarity	clarify	clarification
+42	12	0	clash
+42	13	1	clasp
+42	14	0	class
+42	15	0	classic	classical
+42	16	0	classify	classification	classified
+42	17	0	classmate
+42	18	0	classroom
+42	19	0	clause
+42	20	0	claw
+42	21	0	clay
+42	22	0	clean
+42	23	1	cleanse
+42	24	0	clear	clearly
+42	25	1	clearance
+42	26	0	clearＧcut
+42	27	1	clearing
+42	28	1	clench
+42	29	1	clergy
+42	30	0	clerk	clerical
+42	31	0	clever
+42	32	1	cliché
+42	33	0	click
+42	34	0	client
+42	35	0	cliff
+42	36	0	climate	climatic
+42	37	0	climax
+42	38	0	climb
+42	39	0	cling
+42	40	0	clinic	clinical
+42	41	0	clip
+42	42	1	cloak	词
+43	1	0	clock
+43	2	0	clockwise
+43	3	1	clog
+43	4	0	clone
+43	5	0	close
+43	6	1	closet
+43	7	0	cloth
+43	8	0	clothe	clothing
+43	9	0	clothes
+43	10	0	cloud	cloudy
+43	11	0	clown
+43	12	0	club
+43	13	0	clue
+43	14	0	clumsy
+43	15	1	cluster
+43	16	1	clutch
+43	17	0	coach
+43	18	0	coal
+43	19	1	coalition
+43	20	0	coarse
+43	21	0	coast	coastal
+43	22	0	coat
+43	23	1	cocaine
+43	24	0	cock
+43	25	1	cockpit
+43	26	1	cocktail
+43	27	1	coconut
+43	28	0	code
+43	29	1	coexist	coexistence
+43	30	0	coffee
+43	31	1	cognitive	cognition
+43	32	0	coherent	coherence
+43	33	0	cohesion	cohesive
+43	34	0	coil
+43	35	0	coin	coinage
+43	36	1	coincide	coincidence
+43	37	0	cold
+43	38	0	collaborate	collaboration	collaborative
+43	39	0	collapse
+43	40	0	collar
+43	41	0	colleague
+43	42	0	collect	collection
+44	1	0	collective
+44	2	0	college
+44	3	1	collide	collision
+44	4	0	colon	semiＧcolon
+44	5	1	colonel
+44	6	0	colony	colonial	colonialism	colonize/Ｇise
+44	7	0	colo(u)r	colo(u)rful
+44	8	0	column	columnist
+44	9	0	comb
+44	10	0	combat	combative
+44	11	0	combine	combination
+44	12	0	come
+44	13	0	comedy
+44	14	1	comet
+44	15	0	comfort	comfortable
+44	16	1	comic
+44	17	0	comma
+44	18	0	command	commander
+44	19	1	commemorate	commemoration
+44	20	0	commence	commencement
+44	21	1	commend	commendation
+44	22	0	comment	commentary	commentator
+44	23	0	commerce	commercial	commercialize/Ｇise
+44	24	0	commission
+44	25	0	commit	commitment
+44	26	0	committee
+44	27	0	commodity
+44	28	0	common
+44	29	0	commonplace
+44	30	1	commonwealth
+44	31	0	communicate	communication	communicative
+44	32	0	commune	communist	communism
+44	33	0	community
+44	34	0	commute	commuter
+44	35	0	compact
+44	36	0	companion	companionship
+44	37	0	company
+44	38	0	compare	comparison	comparative	comparable
+44	39	1	compartment
+44	40	0	compass
+44	41	1	compassion	compassionate
+44	42	0	compatible	compatibility	词
+45	1	0	compel	compelling
+45	2	0	compensate	compensation	compensatory
+45	3	0	compete	competition	competitive	competitor
+45	4	0	competent	competence
+45	5	1	compile	compilation
+45	6	1	complacent	complacency
+45	7	0	complain	complaint
+45	8	1	complement	complementary
+45	9	0	complete	completion
+45	10	0	complex	complexity
+45	11	1	complexion
+45	12	0	complicate	complicated	complication
+45	13	1	compliment	complimentary
+45	14	0	comply	compliance
+45	15	0	component
+45	16	0	compose	composition	composer
+45	17	1	composite
+45	18	0	compound１
+45	19	0	compound２
+45	20	0	comprehend	comprehension
+45	21	0	comprehensive
+45	22	1	compress	compression
+45	23	0	comprise
+45	24	0	compromise
+45	25	0	compulsory
+45	26	0	compute	computer	computerize/Ｇise	computation
+45	27	0	comrade
+45	28	0	conceal	concealment
+45	29	1	concede	concession
+45	30	1	conceit	conceited
+45	31	1	conceive	conception
+45	32	0	concentrate	concentration
+45	33	0	concept	conceptual
+45	34	0	concern	concerned	concerning
+45	35	0	concert	concerted
+45	36	1	concise
+45	37	0	conclude	conclusion	conclusive
+45	38	0	concrete
+45	39	1	concurrent
+45	40	0	condemn	condemnation
+45	41	0	condense	condensation
+45	42	0	condition	conditional	conditioner
+46	1	1	condolence
+46	2	1	conducive
+46	3	0	conduct	conductor
+46	4	1	confederation	confederate
+46	5	1	confer
+46	6	0	conference
+46	7	0	confess	confession
+46	8	1	confide
+46	9	0	confidence	confident	confidential
+46	10	1	configuration
+46	11	0	confine	confinement
+46	12	0	confirm	confirmation
+46	13	0	conflict
+46	14	0	conform	conformity
+46	15	0	confront	confrontation
+46	16	0	Confucian	Confucianism
+46	17	0	confuse	confusion
+46	18	0	congratulate	congratulation	congratulatory
+46	19	1	congregate	congregation
+46	20	0	congress	congressional
+46	21	0	conjunction
+46	22	0	connect	connection/Ｇxion
+46	23	1	connotation
+46	24	0	conquer	conqueror	conquest
+46	25	0	conscience
+46	26	0	conscientious
+46	27	0	conscious	consciousness
+46	28	1	consecutive
+46	29	0	consensus
+46	30	0	consent
+46	31	0	consequence	consequent	consequently
+46	32	0	conservative
+46	33	1	conserve	conservation
+46	34	0	consider	consideration	considering
+46	35	0	considerable
+46	36	0	considerate
+46	37	0	consist
+46	38	0	consistent	consistency
+46	39	1	console	consolation
+46	40	0	consolidate	consolidation
+46	41	1	conspicuous
+46	42	1	conspire	conspiracy	词
+47	1	0	constant
+47	2	1	constituent	constituency
+47	3	0	constitute
+47	4	0	constitution	constitutional
+47	5	1	constrain	constraint
+47	6	0	construct	construction
+47	7	1	consulate	consul
+47	8	0	consult	consultation	consultative	consultant
+47	9	0	consume	consumer	consumption
+47	10	0	contact
+47	11	1	contagious
+47	12	0	contain	container	containment
+47	13	0	contaminate	contamination
+47	14	1	contemplate	contemplation	contemplative
+47	15	0	contemporary
+47	16	0	contempt	contemptible
+47	17	0	contend	contention	contentious
+47	18	0	content１
+47	19	0	content２	contented
+47	20	0	contest	contestant
+47	21	0	context	contextual
+47	22	0	continent	continental
+47	23	1	contingent
+47	24	0	continue	continuation	continual	continuous	continuity
+47	25	0	contract１	contractor
+47	26	0	contract２	contraction
+47	27	0	contradict	contradiction	contradictory
+47	28	0	contrary
+47	29	0	contrast
+47	30	0	contribute	contribution	contributor
+47	31	1	contrive
+47	32	0	control
+47	33	0	controversy	controversial
+47	34	1	convene
+47	35	0	convenient	convenience
+47	36	0	convention	conventional
+47	37	1	converge	convergence
+47	38	0	converse１	conversation
+47	39	1	converse２
+47	40	0	convert	conversion	convertible
+47	41	0	convey	conveyance
+47	42	1	convict	conviction
+48	1	0	convince	convincing
+48	2	1	convoy
+48	3	0	cook	cooker
+48	4	0	cookie
+48	5	0	cool
+48	6	0	cooperate	cooperation	cooperative
+48	7	0	coordinate	coordination	coordinator
+48	8	0	cop
+48	9	0	cope
+48	10	0	copper
+48	11	0	copy
+48	12	0	copyright
+48	13	1	coral
+48	14	0	cord
+48	15	1	cordial	cordiality
+48	16	0	core
+48	17	1	cork
+48	18	0	corn
+48	19	0	corner
+48	20	0	cornerstone
+48	21	1	corporal
+48	22	0	corporation	corporate
+48	23	0	corps
+48	24	1	corpse
+48	25	0	correct	correction	corrective
+48	26	1	correlate	correlation	correlative
+48	27	0	correspond	correspondence	correspondent	corresponding
+48	28	0	corridor
+48	29	1	corrode	corrosion
+48	30	0	corrupt	corruption
+48	31	1	cosmetic
+48	32	1	cosmopolitan
+48	33	0	cosmos	cosmic
+48	34	0	cost	costly
+48	35	0	costume
+48	36	0	cottage
+48	37	0	cotton
+48	38	0	couch
+48	39	0	cough
+48	40	0	could
+48	41	0	council	council(l)or
+48	42	0	counsel	counsel(l)or	词
+49	1	0	count
+49	2	0	countdown
+49	3	0	counter
+49	4	1	counteract	counteraction
+49	5	1	counterfeit
+49	6	0	counterpart
+49	7	0	country
+49	8	0	countryside
+49	9	0	county
+49	10	1	coup(d��état)
+49	11	0	couple
+49	12	0	coupon
+49	13	0	courage	courageous
+49	14	0	course
+49	15	0	court１
+49	16	0	court２
+49	17	1	courtesy
+49	18	0	courtyard
+49	19	0	cousin
+49	20	0	cover	coverage
+49	21	0	cow
+49	22	0	coward	cowardly	cowardice
+49	23	0	cowboy
+49	24	1	cozy/Ｇsy
+49	25	0	crab
+49	26	0	crack
+49	27	1	crackdown
+49	28	0	cracker
+49	29	1	cradle
+49	30	0	craft
+49	31	1	cram
+49	32	0	crane
+49	33	0	crash
+49	34	1	crate
+49	35	1	crave
+49	36	0	crawl
+49	37	0	crazy	craze
+49	38	0	cream	creamy
+49	39	0	create	creation	creative	creator
+49	40	0	creature
+49	41	1	credential
+49	42	1	credible	credibility
+50	1	0	credit	creditable
+50	2	0	creep
+50	3	0	crew
+50	4	1	cricket
+50	5	0	crime	criminal
+50	6	1	cripple
+50	7	0	crisis
+50	8	1	crisp
+50	9	0	criterion
+50	10	0	criticize/Ｇise	criticism	critic	critical
+50	11	0	crocodile
+50	12	0	crop
+50	13	0	cross	crossing
+50	14	1	crouch
+50	15	1	crow
+50	16	0	crowd	crowded
+50	17	0	crown
+50	18	0	crucial
+50	19	1	crude
+50	20	0	cruel	cruelty
+50	21	0	cruise	cruiser
+50	22	1	crumble
+50	23	1	crunch
+50	24	0	crush
+50	25	1	crust
+50	26	0	cry
+50	27	0	crystal
+50	28	1	cub
+50	29	0	cube	cubic
+50	30	0	cucumber
+50	31	0	cue
+50	32	1	cuisine
+50	33	1	culminate	culmination
+50	34	1	cult
+50	35	0	cultivate	cultivation
+50	36	0	culture	cultural
+50	37	1	cumulative
+50	38	1	cunning
+50	39	0	cup
+50	40	0	cupboard
+50	41	0	curb
+50	42	0	cure	curable	词
+51	1	1	curfew
+51	2	0	curious	curiosity
+51	3	0	curl
+51	4	0	currency
+51	5	0	current	currently
+51	6	0	curriculum
+51	7	0	curse
+51	8	1	curtail
+51	9	0	curtain
+51	10	0	curve
+51	11	0	cushion
+51	12	1	custody
+51	13	0	custom	customary
+51	14	0	customer
+51	15	0	customs
+51	16	0	cut
+51	17	0	cute
+51	18	0	cyberspace
+51	19	0	cycle	cycling	cyclist
+51	20	1	cylinder
+51	21	1	cynical	cynicism
+51	22	0	dad(dy)
+51	23	0	daily
+51	24	0	dairy
+51	25	0	dam
+51	26	0	damage
+51	27	0	damn
+51	28	0	damp	dampen
+51	29	0	dance
+51	30	0	danger	dangerous
+51	31	0	dare	daring
+51	32	0	dark	darkness	darken
+51	33	0	darling
+51	34	1	dart
+51	35	0	dash
+51	36	0	data	datum
+51	37	0	database
+51	38	0	date１	dating
+51	39	0	date２
+51	40	0	daughter
+51	41	0	dawn
+51	42	0	day	daily
+52	1	0	daylight
+52	2	1	dazzle
+52	3	0	dead
+52	4	0	deadline
+52	5	1	deadlock
+52	6	0	deadly
+52	7	0	deaf
+52	8	0	deal１	dealer	dealing
+52	9	0	deal２
+52	10	0	dean
+52	11	0	dear
+52	12	0	death
+52	13	0	debate
+52	14	1	debris
+52	15	0	debt	debtor
+52	16	1	debut
+52	17	0	decade
+52	18	0	decay
+52	19	0	deceive	deceit	deception	deceptive
+52	20	0	December
+52	21	0	decent
+52	22	0	decide	decision	decisive
+52	23	1	decimal
+52	24	0	deck
+52	25	0	declare	declaration	declarative
+52	26	0	decline
+52	27	0	decorate	decoration	decorative
+52	28	0	decrease
+52	29	1	decree
+52	30	1	dedicate	dedication
+52	31	1	deduce	deducible
+52	32	1	deduct	deduction	deductive	deductible
+52	33	0	deed
+52	34	0	deem
+52	35	0	deep	deeply	depth
+52	36	0	deer
+52	37	1	default
+52	38	0	defeat
+52	39	0	defect１	defective
+52	40	0	defect２	defection
+52	41	0	defend	defense/Ｇce	defensive	defendant
+52	42	1	defer	词
+53	1	0	deficient	deficiency
+53	2	0	deficit
+53	3	0	define	definition
+53	4	0	definite	definitely
+53	5	0	defy	defiance	defiant
+53	6	1	degenerate	degeneration
+53	7	1	degrade	degradation
+53	8	0	degree
+53	9	0	delay
+53	10	0	delegate	delegation
+53	11	0	delete	deletion
+53	12	0	deliberate	deliberation
+53	13	1	delicacy
+53	14	0	delicate
+53	15	0	delicious
+53	16	0	delight	delightful
+53	17	0	deliver	delivery
+53	18	1	delude	delusion
+53	19	0	demand	demanding
+53	20	0	democracy	democratic	democrat
+53	21	1	demographic
+53	22	0	demonstrate	demonstration/demo	demonstrative
+53	23	1	denote	denotation
+53	24	1	denounce	denunciation
+53	25	0	dense	density
+53	26	0	dent
+53	27	0	dental
+53	28	0	dentist
+53	29	0	deny	denial
+53	30	0	depart	departure
+53	31	0	department
+53	32	0	depend	dependent	dependence	dependable
+53	33	1	depict	depiction
+53	34	1	deplete	depletion
+53	35	1	deplore
+53	36	1	deploy	deployment
+53	37	1	deport	deportation
+53	38	0	deposit
+53	39	1	depot
+53	40	1	depreciate	depreciation
+53	41	0	depress	depression
+53	42	0	deprive	deprivation
+54	1	0	depth
+54	2	0	deputy
+54	3	1	derail	derailment
+54	4	1	deregulate	deregulation
+54	5	0	derive	derivative	derivation
+54	6	0	descend	descent	descendant
+54	7	0	describe	description	descriptive
+54	8	0	desert１
+54	9	0	desert２	desertion
+54	10	0	deserve
+54	11	0	design	designer
+54	12	1	designate	designation
+54	13	0	desire	desirable	desirability	desirous
+54	14	0	desk
+54	15	0	desktop
+54	16	1	desolate
+54	17	0	despair	desperate
+54	18	0	despatch
+54	19	1	despise
+54	20	0	despite
+54	21	0	dessert
+54	22	0	destination
+54	23	1	destiny	destined
+54	24	0	destroy	destruction	destructive
+54	25	1	detach	detached	detachment
+54	26	0	detail	detailed
+54	27	1	detain	detention
+54	28	0	detect	detection	detective
+54	29	1	deter	deterrent
+54	30	1	detergent
+54	31	0	deteriorate	deterioration
+54	32	0	determine	determination	determined
+54	33	1	detriment	detrimental
+54	34	1	devastate	devastating	devastation
+54	35	0	develop	development	developmental	developer
+54	36	1	deviate	deviation
+54	37	0	device
+54	38	0	devil
+54	39	0	devise
+54	40	0	devote	devotion
+54	41	1	devour
+54	42	0	dew	词
+55	1	0	diabetes
+55	2	0	diagnose	diagnosis
+55	3	0	diagram
+55	4	0	dial
+55	5	0	dialect
+55	6	0	dialog(ue)
+55	7	0	diameter
+55	8	0	diamond
+55	9	0	diary
+55	10	0	dictate	dictation	dictator
+55	11	0	dictionary
+55	12	0	die	dying
+55	13	1	diesel
+55	14	0	diet	dietary
+55	15	0	differ	difference	different
+55	16	1	differentiate	differentiation
+55	17	0	difficult	difficulty
+55	18	1	diffuse	diffusion
+55	19	0	dig
+55	20	0	digest	digestion	digestive
+55	21	0	digit	digital
+55	22	0	dignity	dignify
+55	23	0	dilemma
+55	24	0	diligent	diligence
+55	25	1	dilute	dilution
+55	26	0	dim
+55	27	0	dime
+55	28	0	dimension	dimensional
+55	29	1	diminish
+55	30	0	dine	diner
+55	31	0	dinner
+55	32	1	dinosaur
+55	33	0	dioxide
+55	34	0	dip
+55	35	0	diploma
+55	36	0	diplomat	diplomatic	diplomacy
+55	37	0	direct	direction	director
+55	38	1	directory
+55	39	0	dirt	dirty
+55	40	0	disable	disabled	disability
+55	41	0	disagree	disagreement
+55	42	0	disappear	disappearance
+56	1	0	disappoint	disappointment	disappointing
+56	2	0	disapprove	disapproval
+56	3	1	disarm	disarmament
+56	4	0	disaster	disastrous
+56	5	0	discard
+56	6	1	discern
+56	7	0	discharge
+56	8	0	discipline	disciplined	disciplinary
+56	9	1	disclose	disclosure
+56	10	0	disco
+56	11	1	discord
+56	12	0	discount
+56	13	0	discourage
+56	14	1	discourse
+56	15	0	discover	discovery
+56	16	1	discreet
+56	17	1	discrepancy
+56	18	0	discriminate	discrimination	discriminatory
+56	19	0	discuss	discussion
+56	20	0	disease
+56	21	0	disguise
+56	22	0	disgust	disgusting
+56	23	0	dish
+56	24	0	disintegrate	disintegration
+56	25	0	disk/disc
+56	26	0	dislike
+56	27	1	dismantle
+56	28	1	dismay
+56	29	0	dismiss	dismissal
+56	30	0	disorder
+56	31	1	dispatch/despatch
+56	32	1	dispense
+56	33	1	disperse
+56	34	1	displace	displacement
+56	35	0	display
+56	36	0	dispose	disposal
+56	37	1	disposition
+56	38	0	dispute	disputable
+56	39	1	disregard
+56	40	0	disrupt	disruptive	disruption
+56	41	1	dissent
+56	42	1	dissertation	词
+57	1	1	dissident
+57	2	0	dissolve
+57	3	0	distance	distant
+57	4	1	distil(l)
+57	5	0	distinct	distinction	distinctive
+57	6	0	distinguish	distinguishable
+57	7	1	distort	distortion
+57	8	0	distract	distraction
+57	9	0	distress	distressful
+57	10	0	distribute	distribution	distributive
+57	11	0	district
+57	12	0	disturb	disturbance
+57	13	0	ditch
+57	14	0	dive
+57	15	0	diverse	diversify	diversity
+57	16	1	divert	diversion
+57	17	0	divide	division	divisive
+57	18	1	dividend
+57	19	1	divine
+57	20	0	divorce
+57	21	0	dizzy
+57	22	0	do
+57	23	0	dock
+57	24	0	doctor	doctorate	doctoral
+57	25	1	doctrine
+57	26	0	document	documentary
+57	27	1	dodge
+57	28	0	dog
+57	29	1	dogma
+57	30	1	dole
+57	31	0	doll
+57	32	0	dollar
+57	33	0	dolphin
+57	34	1	domain
+57	35	1	dome
+57	36	0	domestic
+57	37	0	dominate	domination	dominance	dominant
+57	38	0	donate	donation	donor
+57	39	0	donkey
+57	40	0	doom
+57	41	0	door
+57	42	0	dormitory/dorm
+58	1	0	dose	dosage
+58	2	0	dot
+58	3	0	double
+58	4	0	doubt	doubtful	doubtless
+58	5	1	dough
+58	6	0	dove
+58	7	0	down
+58	8	1	downgrade
+58	9	0	download
+58	10	0	downstairs
+58	11	0	downtown
+58	12	0	downward	downwards
+58	13	1	doze
+58	14	0	dozen
+58	15	0	draft
+58	16	0	drag
+58	17	0	dragon
+58	18	0	drain	drainage
+58	19	0	drama	dramatic	dramatically
+58	20	0	drastic	drastically
+58	21	0	draw	drawing
+58	22	1	drawback
+58	23	0	drawer
+58	24	1	dread	dreadful
+58	25	0	dream	dreamy
+58	26	0	dress
+58	27	1	dressing
+58	28	0	drift
+58	29	0	drill
+58	30	0	drink
+58	31	0	drip
+58	32	0	drive	driver
+58	33	0	drop
+58	34	0	dropout
+58	35	0	drought
+58	36	0	drown
+58	37	0	drug
+58	38	0	drum
+58	39	0	drunk	drunken	drunkard
+58	40	0	dry	dryer
+58	41	0	dual
+58	42	1	dub	词
+59	1	1	dubious
+59	2	0	duck
+59	3	0	due	duly
+59	4	0	dull
+59	5	0	dumb
+59	6	0	dump
+59	7	1	duplicate	duplication
+59	8	0	durable	durability
+59	9	0	duration
+59	10	0	during
+59	11	0	dusk
+59	12	0	dust	dusty
+59	13	0	duty
+59	14	1	dwarf
+59	15	1	dwell	dweller	dwelling
+59	16	0	dye
+59	17	0	dynamic	dynamics
+59	18	0	dynasty
+59	19	0	each
+59	20	0	eager
+59	21	0	eagle
+59	22	0	ear
+59	23	0	early
+59	24	0	earn	earnings
+59	25	0	earnest
+59	26	0	earth
+59	27	0	earthquake
+59	28	0	ease
+59	29	0	east	eastern
+59	30	1	Easter
+59	31	0	easy	easily
+59	32	0	easyＧgoing
+59	33	0	eat
+59	34	1	eccentric
+59	35	0	echo
+59	36	1	eclipse
+59	37	0	ecology	ecological
+59	38	0	economics	economist
+59	39	0	economy	economic	economical
+59	40	1	ecosystem
+59	41	0	edge
+59	42	1	edible
+60	1	0	edit	editor	edition
+60	2	0	editorial
+60	3	0	educate	education	educational	educator
+60	4	0	effect	effective
+60	5	0	efficient	efficiency
+60	6	0	effort
+60	7	0	egg
+60	8	0	eggplant
+60	9	1	ego	egoism	egoist
+60	10	0	eight
+60	11	0	eighteen
+60	12	0	eighth
+60	13	0	eighty
+60	14	0	either
+60	15	1	eject	ejection
+60	16	1	elaborate	elaboration
+60	17	1	elapse
+60	18	1	elastic	elasticity
+60	19	0	elbow
+60	20	0	elder	elderly
+60	21	0	elect	election	elective
+60	22	1	electoral	electorate
+60	23	0	electricity	electric(al)	electrician
+60	24	0	electron	electronic	electronically	electronics
+60	25	0	elegant	elegance
+60	26	0	element
+60	27	0	elementary
+60	28	0	elephant
+60	29	0	elevate	elevation	elevator
+60	30	0	eleven
+60	31	1	elicit
+60	32	1	eligible	eligibility
+60	33	0	eliminate	elimination
+60	34	0	elite
+60	35	1	eloquent	eloquence
+60	36	0	else
+60	37	0	elsewhere
+60	38	0	email
+60	39	1	emancipate	emancipation
+60	40	1	embargo
+60	41	1	embark
+60	42	0	embarrass	embarrassment	词
+61	1	0	embassy
+61	2	1	embed
+61	3	1	embody	embodiment
+61	4	0	embrace
+61	5	1	embroidery
+61	6	0	emerge	emergence
+61	7	0	emergency
+61	8	1	emigrate	emigration	emigrant
+61	9	1	eminent	eminence
+61	10	0	emit	emission
+61	11	0	emotion	emotional
+61	12	0	emperor	empress
+61	13	0	emphasis	emphasize/Ｇise	emphatic
+61	14	0	empire
+61	15	1	empirical
+61	16	0	employ	employment	employer	employee
+61	17	0	empty	emptiness
+61	18	1	emulate	emulation
+61	19	0	enable
+61	20	1	enact	enactment
+61	21	1	enclose	enclosure
+61	22	0	encounter
+61	23	0	encourage	encouragement	encouraging
+61	24	1	encyclop(a)edia
+61	25	0	end	ending	endless
+61	26	0	endanger
+61	27	1	endeavo(u)r
+61	28	1	endorse	endorsement
+61	29	1	endow	endowment
+61	30	0	endure	endurance
+61	31	0	enemy
+61	32	0	energy	energetic	energetically
+61	33	0	enforce	enforcement
+61	34	0	engage	engagement
+61	35	0	engine
+61	36	0	engineer	engineering
+61	37	0	enhance	enhancement
+61	38	0	enjoy	enjoyable	enjoyment
+61	39	0	enlarge
+61	40	0	enlighten	enlightenment	enlightening
+61	41	1	enlist
+61	42	0	enormous
+62	1	0	enough
+62	2	0	enquire	enquiry
+62	3	0	enrich
+62	4	0	enrol(l)	enrol(l)ment
+62	5	1	ensue
+62	6	0	ensure
+62	7	1	entail
+62	8	0	enter	entrance	entry
+62	9	0	enterprise	enterprising
+62	10	0	entertain	entertainment	entertaining
+62	11	0	enthusiasm	enthusiastic	enthusiastically	enthusiast
+62	12	0	entire	entirety
+62	13	0	entitle
+62	14	1	entity
+62	15	0	entrepreneur	entrepreneurial
+62	16	1	entrust
+62	17	1	envelop
+62	18	0	envelope
+62	19	0	environment	environmental	environmentalist
+62	20	1	envisage
+62	21	1	envoy
+62	22	0	envy	envious
+62	23	1	epic
+62	24	1	epidemic
+62	25	0	episode
+62	26	1	epoch
+62	27	0	equal	equally	equality
+62	28	1	equate	equation
+62	29	1	equator
+62	30	0	equip	equipment
+62	31	1	equity	equitable
+62	32	0	equivalent	equivalence
+62	33	0	era
+62	34	1	eradicate	eradication
+62	35	0	erase	eraser
+62	36	1	erect	erection
+62	37	1	erode	erosion	erosive
+62	38	0	err	error	erroneous
+62	39	1	errand
+62	40	1	erupt	eruption
+62	41	1	escalate	escalation	escalator
+62	42	0	escape	词
+63	1	1	escort
+63	2	0	especially
+63	3	0	essay	essayist
+63	4	0	essence	essential
+63	5	0	establish	establishment
+63	6	0	estate
+63	7	1	esteem
+63	8	1	esthetic/aesthetic	esthetics/aesthetics
+63	9	0	estimate	estimation
+63	10	0	eternal	eternity
+63	11	0	ethic	ethics
+63	12	0	ethnic
+63	13	1	etiquette
+63	14	0	euro
+63	15	1	evacuate	evacuation
+63	16	1	evade	evasive	evasion
+63	17	0	evaluate	evaluation
+63	18	1	evaporate	evaporation
+63	19	0	eve
+63	20	0	even	evenly
+63	21	0	evening
+63	22	0	event	eventful
+63	23	0	eventually	eventual	eventuality
+63	24	0	ever
+63	25	0	every
+63	26	0	everybody
+63	27	0	everyday
+63	28	0	everyone
+63	29	0	everything
+63	30	0	everywhere
+63	31	0	evident	evidence
+63	32	0	evil
+63	33	1	evoke
+63	34	0	evolve	evolution	evolutionary
+63	35	0	exact
+63	36	0	exaggerate	exaggeration
+63	37	0	examine	exam(ination)	examiner	examinee
+63	38	0	example	exemplary	exemplify
+63	39	0	exceed	exceedingly
+63	40	0	excel
+63	41	0	excellent	excellence
+63	42	0	except
+64	1	0	exception	exceptional
+64	2	1	excerpt
+64	3	0	excess	excessive
+64	4	0	exchange
+64	5	0	excite	exciting	excitement
+64	6	0	exclaim	exclamation	exclamatory
+64	7	0	exclude	exclusion	exclusive
+64	8	0	excursion
+64	9	0	excuse
+64	10	0	execute	execution	executive
+64	11	1	exempt	exemption
+64	12	0	exercise
+64	13	0	exert	exertion
+64	14	0	exhaust	exhaustion	exhaustive
+64	15	0	exhibit	exhibition
+64	16	0	exile
+64	17	0	exist	existence	existent	existing
+64	18	0	exit
+64	19	1	exotic
+64	20	0	expand	expansion	expansive
+64	21	0	expect	expectation	expectancy
+64	22	1	expedition
+64	23	0	expel
+64	24	0	expend	expenditure
+64	25	0	expense	expensive
+64	26	0	experience	experienced
+64	27	0	experiment	experimental
+64	28	0	expert
+64	29	0	expertise
+64	30	1	expire	expiration
+64	31	0	explain	explanation	explanatory
+64	32	0	explicit
+64	33	0	explode	explosion	explosive
+64	34	0	exploit	exploitation
+64	35	0	explore	exploration
+64	36	1	exponent
+64	37	0	export	exportation
+64	38	0	expose	exposure
+64	39	1	exposition
+64	40	0	express	expression	expressive
+64	41	0	expressway
+64	42	1	exquisite	词
+65	1	0	extend	extension	extensive	extended
+65	2	0	extent
+65	3	0	exterior
+65	4	0	external
+65	5	1	extinct	extinction
+65	6	0	extinguish
+65	7	0	extra
+65	8	1	extract	extraction
+65	9	0	extraordinary
+65	10	1	extravagant	extravagance
+65	11	0	extreme	extremity
+65	12	0	eye
+65	13	0	eyebrow
+65	14	0	eyesight
+65	15	0	fable
+65	16	0	fabric
+65	17	1	fabricate	fabrication
+65	18	1	fabulous
+65	19	0	face	facial
+65	20	1	facet
+65	21	0	facility	facilitate	facilitation
+65	22	0	fact	factual
+65	23	1	faction
+65	24	0	factor
+65	25	0	factory
+65	26	0	faculty
+65	27	0	fade
+65	28	0	fail	failure
+65	29	0	faint
+65	30	0	fair１	fairly
+65	31	0	fair２
+65	32	0	fairy
+65	33	0	faith	faithful
+65	34	0	fake
+65	35	0	fall１
+65	36	0	fall２
+65	37	0	false	falsehood
+65	38	0	fame	famous
+65	39	0	familiar	familiarity	familiarize/Ｇise
+65	40	0	family
+65	41	0	famine
+65	42	0	fan
+66	1	0	fancy
+66	2	0	fantasy	fantastic
+66	3	0	far
+66	4	0	fare
+66	5	0	farewell
+66	6	0	farm	farmer	farming
+66	7	0	farther
+66	8	0	fascinate	fascinating	fascination
+66	9	1	fascist	fascism
+66	10	0	fashion	fashionable
+66	11	0	fast
+66	12	0	fasten
+66	13	0	fat
+66	14	0	fatal	fatality
+66	15	0	fate
+66	16	0	father	fatherly
+66	17	0	fatigue
+66	18	0	fault	faulty
+66	19	0	favo(u)r	favo(u)rable	favo(u)rite
+66	20	0	fax
+66	21	0	fear	fearful
+66	22	0	feasible	feasibility
+66	23	1	feast
+66	24	1	feat
+66	25	0	feather
+66	26	0	feature
+66	27	0	February
+66	28	0	federal
+66	29	0	federation
+66	30	0	fee
+66	31	1	feeble
+66	32	0	feed
+66	33	0	feedback
+66	34	0	feel	feeling
+66	35	0	fellow	fellowship
+66	36	0	female
+66	37	1	feminine	feminism	feminist
+66	38	0	fence
+66	39	0	ferry
+66	40	0	fertile	fertility	fertilizer/Ｇiser
+66	41	0	festival
+66	42	0	fetch	词
+67	1	0	fever	feverish
+67	2	0	few
+67	3	0	fiber/Ｇbre
+67	4	0	fiction	fictional
+67	5	0	field
+67	6	0	fierce
+67	7	0	fifteen
+67	8	0	fifth
+67	9	0	fifty
+67	10	0	fight
+67	11	0	figure	figurative
+67	12	0	file
+67	13	0	fill	filling
+67	14	0	film
+67	15	0	filter
+67	16	0	final	finally	finalize/Ｇise
+67	17	0	finance	financial
+67	18	0	find	finding
+67	19	0	fine１
+67	20	0	fine２
+67	21	0	finger
+67	22	0	fingerprint
+67	23	0	finish
+67	24	1	finite
+67	25	0	fire
+67	26	0	fireman
+67	27	0	fireplace
+67	28	0	fireworks
+67	29	0	firm１
+67	30	0	firm２
+67	31	0	first	firstly
+67	32	1	fiscal
+67	33	0	fish	fishing	fisherman
+67	34	0	fist
+67	35	0	fit
+67	36	0	five
+67	37	0	fix	fixed	fixture	fixation
+67	38	0	flag
+67	39	0	flame
+67	40	1	flank
+67	41	1	flap
+67	42	1	flare
+68	1	0	flash
+68	2	0	flat１
+68	3	0	flat２
+68	4	1	flatter	flattery
+68	5	0	flavo(u)r
+68	6	0	flaw	flawless
+68	7	0	flee
+68	8	0	fleet
+68	9	0	flesh
+68	10	0	flexible	flexibility
+68	11	1	fling
+68	12	1	flip
+68	13	1	flirt	flirtation
+68	14	0	float
+68	15	0	flock
+68	16	0	flood
+68	17	0	floor
+68	18	0	flour
+68	19	0	flourish
+68	20	0	flow
+68	21	0	flower
+68	22	0	fluctuate	fluctuation
+68	23	0	fluent	fluency
+68	24	0	fluid
+68	25	1	flush
+68	26	1	flutter
+68	27	0	fly１	flight
+68	28	0	fly２
+68	29	1	foam
+68	30	0	focus
+68	31	1	foe
+68	32	0	fog	foggy
+68	33	1	foil
+68	34	0	fold
+68	35	0	folk
+68	36	1	folklore
+68	37	0	follow	following
+68	38	0	fond
+68	39	0	food
+68	40	0	fool	foolish
+68	41	0	foot
+68	42	0	football	词
+69	1	0	footprint
+69	2	0	for
+69	3	0	forbid
+69	4	0	force	forceful
+69	5	0	forecast
+69	6	0	forehead
+69	7	0	foreign	foreigner
+69	8	0	foremost
+69	9	0	foresee	foreseeable
+69	10	0	foresight
+69	11	0	forest	forestry
+69	12	1	foretell
+69	13	0	forever
+69	14	1	forfeit
+69	15	0	forge	forgery
+69	16	0	forget	forgetful	forgettable
+69	17	0	forgive	forgiving
+69	18	0	fork
+69	19	0	form	formation
+69	20	0	formal	formality
+69	21	0	format
+69	22	0	former
+69	23	1	formidable
+69	24	0	formula
+69	25	0	formulate	formulation
+69	26	1	fort
+69	27	0	forth
+69	28	0	forthcoming
+69	29	1	fortify	fortification
+69	30	1	fortnight
+69	31	0	fortune	fortunate
+69	32	0	forty
+69	33	0	forum
+69	34	0	forward
+69	35	0	fossil
+69	36	1	foster
+69	37	1	foul
+69	38	0	found	founding	founder
+69	39	0	foundation
+69	40	0	fountain
+69	41	0	four
+69	42	0	fourteen
+70	1	0	fox
+70	2	0	fraction
+70	3	1	fracture
+70	4	1	fragile	fragility
+70	5	0	fragment	fragmentation	fragmentary
+70	6	1	fragrant	fragrance
+70	7	0	frame
+70	8	0	framework
+70	9	1	franchise
+70	10	0	frank
+70	11	1	frantic	frantically
+70	12	1	fraud	fraudulent
+70	13	0	free	freedom
+70	14	0	freeway
+70	15	0	freeze
+70	16	0	freight
+70	17	0	frequent	frequency
+70	18	0	fresh
+70	19	0	freshman
+70	20	1	friction
+70	21	0	Friday
+70	22	0	friend	friendly	friendship
+70	23	0	fright	frighten
+70	24	1	fringe
+70	25	0	frog
+70	26	0	from
+70	27	0	front
+70	28	0	frontier
+70	29	0	frost	frosty
+70	30	1	frown
+70	31	0	fruit	fruitful
+70	32	0	frustrate	frustration	frustrating
+70	33	0	fry
+70	34	0	fuck
+70	35	0	fuel
+70	36	0	fulfil(l)	fulfil(l)ment
+70	37	0	full
+70	38	0	fun	funny
+70	39	0	function	functional
+70	40	0	fund	funding
+70	41	0	fundamental
+70	42	0	funeral	词
+71	1	0	fur
+71	2	0	furnace
+71	3	0	furnish
+71	4	0	furniture
+71	5	0	further
+71	6	0	furthermore
+71	7	1	fury	furious
+71	8	1	fuse
+71	9	1	fusion
+71	10	0	fuss
+71	11	1	futile	futility
+71	12	0	future
+71	13	0	gadget	gadgetry
+71	14	0	gain
+71	15	1	galaxy
+71	16	0	gallery
+71	17	0	gallon
+71	18	0	gamble
+71	19	0	game
+71	20	0	gang	gangster
+71	21	0	gaol
+71	22	0	gap
+71	23	0	garage
+71	24	0	garbage
+71	25	0	garden	gardener	gardening
+71	26	1	garlic
+71	27	0	garment
+71	28	0	gas
+71	29	0	gasoline/petrol
+71	30	1	gasp
+71	31	0	gate
+71	32	0	gather	gathering
+71	33	1	gauge
+71	34	0	gay
+71	35	0	gaze
+71	36	0	gear
+71	37	0	gender
+71	38	0	gene	genetic	genetically
+71	39	0	general	generally	generalize/Ｇise
+71	40	0	generate	generator
+71	41	0	generation
+71	42	0	generous	generosity
+72	1	0	genius
+72	2	1	genre
+72	3	0	gentle
+72	4	0	gentleman
+72	5	0	genuine
+72	6	0	geography	geographic	geographically
+72	7	0	geology	geological	geologically
+72	8	0	geometry	geometric	geometrically
+72	9	0	germ
+72	10	0	gesture
+72	11	0	get
+72	12	0	ghost
+72	13	0	giant	gigantic
+72	14	0	gift	gifted
+72	15	1	giggle
+72	16	0	girl
+72	17	0	give
+72	18	0	given
+72	19	1	glacier
+72	20	0	glad
+72	21	1	glamo(u)r	glamo(u)rous
+72	22	0	glance
+72	23	1	gland
+72	24	1	glare
+72	25	0	glass
+72	26	1	gleam
+72	27	1	glide	glider
+72	28	0	glimpse
+72	29	1	glitter
+72	30	0	globe	global	globalize/Ｇise
+72	31	0	gloom	gloomy
+72	32	0	glory	glorious
+72	33	1	glossary
+72	34	0	glove
+72	35	0	glow
+72	36	0	glue
+72	37	0	go
+72	38	0	goal
+72	39	0	goat
+72	40	0	god
+72	41	0	gold	golden
+72	42	0	golf	词
+73	1	0	good
+73	2	0	goodbye
+73	3	0	goodness
+73	4	0	goods
+73	5	0	goose
+73	6	1	gorge
+73	7	0	gorgeous
+73	8	1	gospel
+73	9	0	gossip
+73	10	0	govern	government	governor
+73	11	0	gown
+73	12	0	grab
+73	13	0	grace	graceful	gracious
+73	14	0	grade
+73	15	0	gradual	gradually
+73	16	0	graduate	graduation
+73	17	0	grain
+73	18	0	gram(me)
+73	19	0	grammar	grammatical
+73	20	0	grand
+73	21	0	grandchild	grandchildren	grandson	granddaughter
+73	22	0	grandparent	grandfather	grandmother
+73	23	0	grant	granted
+73	24	0	grape
+73	25	0	graph	graphic	graphically
+73	26	0	grasp
+73	27	0	grass	grassy
+73	28	0	grateful
+73	29	0	gratitude
+73	30	0	grave
+73	31	0	gravitation
+73	32	0	gravity
+73	33	0	gray/grey
+73	34	1	graze
+73	35	1	grease	greasy
+73	36	0	great
+73	37	1	greed	greedy
+73	38	0	green
+73	39	0	greenhouse
+73	40	0	greet	greeting
+73	41	1	grid
+73	42	0	grief	grieve	grievous
+74	1	1	grill
+74	2	1	grim
+74	3	0	grin
+74	4	0	grind
+74	5	0	grip
+74	6	1	groan
+74	7	0	grocer	grocery
+74	8	1	groove
+74	9	1	grope
+74	10	0	gross
+74	11	0	ground
+74	12	0	group
+74	13	0	grow	growth
+74	14	0	guarantee
+74	15	0	guard	guardian
+74	16	0	guess
+74	17	0	guest
+74	18	0	guide	guidance
+74	19	0	guideline
+74	20	0	guilt	guilty
+74	21	0	guitar	guitarist
+74	22	0	gulf
+74	23	0	gum
+74	24	0	gun
+74	25	0	gut
+74	26	0	guy
+74	27	0	gym(nasium)
+74	28	0	habit	habitual
+74	29	0	habitat
+74	30	0	hack１	hacker
+74	31	0	hack２
+74	32	0	hail１
+74	33	0	hail２
+74	34	0	hair	hairy
+74	35	0	half
+74	36	0	halfway
+74	37	0	hall
+74	38	0	halt
+74	39	0	ham
+74	40	0	hamburger/burger
+74	41	0	hammer
+74	42	1	hamper	词
+75	1	0	hand	handful
+75	2	0	handbook
+75	3	0	handicap	handicapped
+75	4	1	handicraft
+75	5	0	handle
+75	6	0	handsome
+75	7	0	handwriting
+75	8	0	handy
+75	9	0	hang
+75	10	0	happen
+75	11	0	happy	happiness	happily
+75	12	1	harass	harassment
+75	13	0	harbo(u)r
+75	14	0	hard	harden
+75	15	0	hardly
+75	16	0	hardship
+75	17	0	hardware
+75	18	1	hardy
+75	19	0	harm	harmful	harmless
+75	20	0	harmony	harmonious
+75	21	0	harness
+75	22	0	harsh
+75	23	0	harvest
+75	24	0	haste	hasty	hasten
+75	25	0	hat
+75	26	0	hatch
+75	27	0	hate	hatred	hateful
+75	28	0	haul
+75	29	0	haunt
+75	30	0	have
+75	31	1	haven
+75	32	1	havoc
+75	33	1	hawk
+75	34	0	hay
+75	35	0	hazard	hazardous
+75	36	0	haze	hazy
+75	37	0	he
+75	38	0	head
+75	39	0	headache
+75	40	0	heading
+75	41	0	headline
+75	42	0	headmaster	headmistress
+76	1	0	headquarters
+76	2	0	heal
+76	3	0	health	healthy	healthful
+76	4	0	heap
+76	5	0	hear	hearing
+76	6	0	heart	hearty
+76	7	0	heartfelt
+76	8	0	heat	heated	heating
+76	9	1	heave
+76	10	0	heaven
+76	11	0	heavy
+76	12	0	hectare
+76	13	1	hectic
+76	14	0	hedge
+76	15	0	heel
+76	16	0	height	heighten
+76	17	0	heir	heiress
+76	18	0	helicopter
+76	19	0	hell
+76	20	0	hello
+76	21	1	helmet
+76	22	0	help	helpful	helpless	helplessly
+76	23	1	hemisphere
+76	24	0	hen
+76	25	0	hence
+76	26	1	henceforth
+76	27	0	her
+76	28	1	herald
+76	29	1	herb	herbal
+76	30	0	herd
+76	31	0	here
+76	32	0	hereby
+76	33	0	heritage
+76	34	0	hero/heroine	heroic	heroism
+76	35	1	heroin
+76	36	0	hers
+76	37	0	herself
+76	38	0	hesitate	hesitation	hesitant
+76	39	0	hi
+76	40	1	hibernate	hibernation
+76	41	0	hide	hiding
+76	42	1	hierarchy	hierarchical	词
+77	1	0	high	highly
+77	2	0	highlight
+77	3	0	highＧtech
+77	4	0	highway
+77	5	0	hijack
+77	6	1	hike
+77	7	0	hill	hilly
+77	8	0	him
+77	9	0	himself
+77	10	0	hinder	hindrance
+77	11	1	hinge
+77	12	0	hint
+77	13	0	hip
+77	14	0	hire
+77	15	0	his
+77	16	0	history	historic	historical	historian
+77	17	0	hit
+77	18	1	hitherto
+77	19	1	hive
+77	20	0	hobby
+77	21	1	hockey
+77	22	1	hoist
+77	23	0	hold
+77	24	0	hole
+77	25	0	holiday
+77	26	0	hollow
+77	27	0	holy	holiness
+77	28	0	home	homeless	homely
+77	29	0	homeland
+77	30	0	homework
+77	31	1	homogeneous
+77	32	0	homosexual/homo
+77	33	0	honest	honesty
+77	34	0	honey
+77	35	0	honeymoon
+77	36	0	hono(u)r	hono(u)rable	hono(u)rary
+77	37	0	hook
+77	38	1	hop
+77	39	0	hope	hopeful	hopeless
+77	40	0	horizon	horizontal
+77	41	0	horn
+77	42	0	horror	horrible	horrify
+78	1	0	horse
+78	2	0	horsepower
+78	3	1	hose
+78	4	0	hospital	hospitalize
+78	5	0	hospitable	hospitality
+78	6	0	host１	hostess
+78	7	0	host２
+78	8	1	hostage
+78	9	0	hostile	hostility
+78	10	0	hot
+78	11	0	hotdog
+78	12	0	hotel
+78	13	1	hound
+78	14	0	hour	hourly
+78	15	0	house	housing
+78	16	0	household
+78	17	0	housewife
+78	18	0	housework
+78	19	1	hover
+78	20	0	how
+78	21	0	however
+78	22	1	howl
+78	23	1	huddle
+78	24	0	hug
+78	25	0	huge
+78	26	1	hum
+78	27	0	human	humanity
+78	28	1	humane	humanism	humanist	humanitarian
+78	29	0	humble	humbly
+78	30	1	humid	humidity
+78	31	1	humiliate	humiliation
+78	32	0	humo(u)r	humo(u)rous
+78	33	0	hundred
+78	34	0	hunger	hungry
+78	35	0	hunt	hunting	hunter
+78	36	1	hurdle
+78	37	1	hurl
+78	38	1	hurricane
+78	39	0	hurry	hurriedly
+78	40	0	hurt	hurtful
+78	41	0	husband
+78	42	0	hut	词
+79	1	1	hybrid
+79	2	0	hydrogen
+79	3	1	hygiene	hygienic
+79	4	0	hyphen
+79	5	1	hypocrisy	hypocritical	hypocrite
+79	6	1	hypothesis	hypothetical
+79	7	1	hysterical	hysteria
+79	8	0	I
+79	9	0	ice	icy
+79	10	1	iceberg
+79	11	0	iceＧcream
+79	12	1	icon
+79	13	0	idea
+79	14	0	ideal	idealistic	idealism
+79	15	0	identify	identification
+79	16	0	identity	identical
+79	17	1	ideology	ideological
+79	18	0	idiom	idiomatic
+79	19	1	idiot	idiotic
+79	20	0	idle	idly
+79	21	1	idol
+79	22	0	if
+79	23	1	ignite	ignition
+79	24	0	ignorant	ignorance
+79	25	0	ignore
+79	26	0	ill	illness
+79	27	0	illegal
+79	28	1	illicit
+79	29	1	illiterate	illiteracy
+79	30	1	illuminate	illumination
+79	31	0	illusion	illusory
+79	32	0	illustrate	illustration	illustrative
+79	33	0	image	imaging
+79	34	0	imagine	imagination	imaginative	imaginary
+79	35	0	imitate	imitation	imitative
+79	36	0	immediate	immediately
+79	37	0	immense	immensely	immensity
+79	38	1	immerse	immersion
+79	39	0	immigrate	immigration	immigrant
+79	40	1	imminent
+79	41	0	immune	immunity	immunize/Ｇise
+79	42	0	impact
+80	1	1	impair
+80	2	1	impart
+80	3	0	impatient	impatience
+80	4	1	imperative
+80	5	0	imperial	imperialism	imperialist
+80	6	1	impetus
+80	7	0	implement１	implementation
+80	8	0	implement２
+80	9	0	implicit
+80	10	0	imply	implication
+80	11	0	import	importation
+80	12	0	important	importance
+80	13	0	impose	imposition	imposing
+80	14	0	impossible	impossibility
+80	15	0	impress	impression	impressive
+80	16	1	imprison	imprisonment
+80	17	1	impromptu
+80	18	0	improve	improvement
+80	19	0	impulse	impulsive
+80	20	0	in
+80	21	1	inaugurate	inauguration
+80	22	1	inborn
+80	23	0	incentive
+80	24	0	inch
+80	25	0	incidence
+80	26	0	incident	incidental	incidentally
+80	27	0	incline	inclined	inclination
+80	28	0	include	inclusion	inclusive	including
+80	29	0	income
+80	30	1	incorporate	incorporation
+80	31	0	increase	increasingly
+80	32	0	incredible	incredibly
+80	33	1	incumbent
+80	34	1	incur
+80	35	1	indebted
+80	36	0	indeed
+80	37	1	indefinite
+80	38	0	independent	independence
+80	39	0	index
+80	40	0	indicate	indication	indicative	indicator
+80	41	1	indict	indictment
+80	42	0	indifferent	indifference	词
+81	1	1	indigenous
+81	2	1	indignant	indignation
+81	3	0	indispensable
+81	4	0	individual	individualism
+81	5	0	indoor	indoors
+81	6	0	induce	inducement
+81	7	1	indulge	indulgence	indulgent
+81	8	0	industry	industrial	industrialize/Ｇise	industrious
+81	9	1	inertia
+81	10	0	inevitable
+81	11	0	infant
+81	12	0	infect	infection	infectious
+81	13	0	infer	inference
+81	14	0	inferior	inferiority
+81	15	0	infinite	infinity	infinitive
+81	16	0	inflate	inflation
+81	17	1	inflict	infliction
+81	18	0	influence	influential
+81	19	0	influenza/flu
+81	20	0	inform	information	informative	informant
+81	21	0	infrastructure
+81	22	1	infringe	infringement
+81	23	1	ingenious	ingenuity
+81	24	0	ingredient
+81	25	0	inhabit	inhabitant
+81	26	1	inherent
+81	27	0	inherit	inheritance
+81	28	1	inhibit	inhibition
+81	29	0	initial	initially
+81	30	0	initiate	initiation	initiative
+81	31	1	inject	injection
+81	32	0	injure	injury	injurious
+81	33	0	ink
+81	34	0	inland
+81	35	1	inmate
+81	36	0	inn
+81	37	0	inner
+81	38	0	innocent	innocence
+81	39	0	innovate	innovation	innovative
+81	40	1	innumerable
+81	41	0	input
+81	42	0	inquire/enquire	inquiry/enquiry	inquisitive
+82	1	0	insane	insanity
+82	2	0	insect
+82	3	0	insert	insertion
+82	4	0	inside	insider
+82	5	0	insight	insightful
+82	6	0	insist	insistence	insistent
+82	7	0	inspect	inspection	inspector
+82	8	0	inspire	inspiration	inspirational
+82	9	0	instal(l)	instal(l)ation
+82	10	0	instal(l)ment
+82	11	0	instance
+82	12	0	instant	instantaneous
+82	13	0	instead
+82	14	0	instinct	instinctive
+82	15	0	institute
+82	16	0	institution	institutional
+82	17	0	instruct	instruction	instructor	instructive
+82	18	0	instrument	instrumental
+82	19	1	insulate	insulation	insulator
+82	20	0	insult
+82	21	0	insure/ensure	insurance
+82	22	0	intact
+82	23	0	intake
+82	24	0	intangible
+82	25	1	integral
+82	26	0	integrate	integration
+82	27	0	integrity
+82	28	1	intellect
+82	29	0	intellectual
+82	30	0	intelligent	intelligence
+82	31	1	intelligible
+82	32	0	intend	intention	intent	intentional
+82	33	0	intense	intensity	intensify
+82	34	0	intensive
+82	35	0	interact	interaction	interactive
+82	36	1	intercourse
+82	37	0	interest	interesting	interested
+82	38	0	interfere	interference
+82	39	1	interim
+82	40	0	interior
+82	41	0	intermediate	intermediary
+82	42	1	intermittent	词
+83	1	0	internal
+83	2	0	international
+83	3	0	Internet/internet
+83	4	0	interpret	interpretation	interpreter
+83	5	1	interrogate	interrogation
+83	6	0	interrupt	interruption
+83	7	0	interval
+83	8	1	intervene	intervention
+83	9	0	interview	interviewer	interviewee
+83	10	0	intimate	intimacy
+83	11	1	intimidate	intimidation
+83	12	0	into
+83	13	1	intricate	intricacy
+83	14	1	intrigue
+83	15	1	intrinsic	intrinsically
+83	16	0	introduce	introduction	introductory
+83	17	0	intrude	intrusion	intruder
+83	18	1	intuition	intuitive
+83	19	0	invade	invasion	invader	invasive
+83	20	1	invalid１
+83	21	0	invalid２
+83	22	0	invaluable
+83	23	0	invariably
+83	24	0	invent	invention	inventor
+83	25	1	inventory
+83	26	1	invert	inversion
+83	27	0	invest	investment	investor
+83	28	0	investigate	investigation	investigator
+83	29	0	invisible
+83	30	0	invite	invitation	inviting
+83	31	0	involve	involvement	involved
+83	32	0	inward
+83	33	0	iron
+83	34	0	irony	ironic(al)	ironically
+83	35	0	irrational
+83	36	0	irregular
+83	37	1	irrespective
+83	38	0	irrigate	irrigation
+83	39	1	irritate	irritation	irritating	irritable
+83	40	0	island
+83	41	1	isle
+83	42	0	isolate	isolation
+84	1	0	issue
+84	2	0	it
+84	3	0	item
+84	4	0	its
+84	5	0	itself
+84	6	1	ivory
+84	7	1	jack
+84	8	0	jacket
+84	9	0	jail/gaol
+84	10	0	jam１
+84	11	0	jam２
+84	12	0	January
+84	13	0	jar１
+84	14	0	jar２
+84	15	1	jargon
+84	16	0	jaw
+84	17	0	jazz
+84	18	0	jealous	jealousy
+84	19	0	jeans
+84	20	0	jeep
+84	21	1	jelly
+84	22	1	jeopardize/Ｇise	jeopardy
+84	23	1	jerk
+84	24	0	jet
+84	25	0	jetlag
+84	26	0	jewel	jewel(l)ery
+84	27	0	job
+84	28	1	jockey
+84	29	0	jog
+84	30	0	join
+84	31	0	joint
+84	32	0	joke
+84	33	1	jolly
+84	34	0	journal
+84	35	0	journalism	journalist
+84	36	0	journey
+84	37	0	joy	joyous	joyful
+84	38	0	judge	judg(e)ment
+84	39	1	judicial
+84	40	1	judiciary
+84	41	0	juice	juicy
+84	42	0	July	词
+85	1	0	jump
+85	2	1	junction
+85	3	0	June
+85	4	0	jungle
+85	5	0	junior
+85	6	0	junk
+85	7	1	jurisdiction
+85	8	0	jury	juror
+85	9	0	just１
+85	10	0	just２
+85	11	0	justice
+85	12	0	justify	justification
+85	13	1	juvenile
+85	14	0	keen
+85	15	0	keep
+85	16	0	kettle
+85	17	0	key
+85	18	0	keyboard
+85	19	0	kick
+85	20	0	kid
+85	21	1	kidnap
+85	22	1	kidney
+85	23	0	kill
+85	24	0	kilogram(me)/kilo
+85	25	0	kilometer/Ｇtre
+85	26	0	kin
+85	27	0	kind	kindness
+85	28	0	kindergarten
+85	29	0	king
+85	30	0	kingdom
+85	31	0	kiss
+85	32	0	kit
+85	33	0	kitchen
+85	34	0	kite
+85	35	0	knee
+85	36	0	kneel
+85	37	0	knife
+85	38	1	knight
+85	39	0	knit
+85	40	1	knob
+85	41	0	knock
+85	42	0	knot	knotty
+86	1	0	know	knowledge	knowledgeable
+86	2	0	knowhow
+86	3	0	label
+86	4	0	labo(u)r	laborious
+86	5	0	laboratory/lab
+86	6	0	lace
+86	7	0	lack
+86	8	1	lad
+86	9	0	ladder
+86	10	0	lady
+86	11	0	lag
+86	12	0	lake
+86	13	0	lamb
+86	14	0	lame
+86	15	0	lamp
+86	16	0	land	landing
+86	17	0	landlord/landlady
+86	18	1	landmark
+86	19	0	landscape
+86	20	0	lane
+86	21	0	language
+86	22	0	lap
+86	23	0	laptop
+86	24	0	large	largely
+86	25	0	laser
+86	26	1	lash
+86	27	0	lass
+86	28	0	last	lastly
+86	29	0	late	later
+86	30	0	lately
+86	31	1	latitude
+86	32	0	latter
+86	33	0	laugh	laughter
+86	34	0	launch
+86	35	0	laundry
+86	36	0	lavatory
+86	37	1	lavish
+86	38	0	law	lawful
+86	39	0	lawn
+86	40	1	lawsuit
+86	41	0	lawyer
+86	42	0	lay	词
+87	1	0	layer
+87	2	1	layman
+87	3	0	layoff
+87	4	0	layout
+87	5	0	lazy	laziness
+87	6	0	lead１	leader	leadership	leading
+87	7	0	lead２
+87	8	0	leaf
+87	9	1	leaflet
+87	10	0	league
+87	11	0	leak
+87	12	0	lean
+87	13	0	leap
+87	14	0	learn	learned	learning	learner
+87	15	0	lease
+87	16	0	least
+87	17	0	leather
+87	18	0	leave
+87	19	0	lecture	lecturer
+87	20	0	left	leftist
+87	21	0	leg
+87	22	1	legacy
+87	23	0	legal	legalize/Ｇise
+87	24	0	legend	legendary
+87	25	0	legislate	legislation	legislative	legislator
+87	26	1	legitimate	legitimacy
+87	27	0	leisure	leisurely
+87	28	0	lemon	lemonade
+87	29	0	lend
+87	30	1	lenient	leniency
+87	31	0	lens
+87	32	1	lesbian
+87	33	0	less
+87	34	0	lesson
+87	35	0	lest
+87	36	0	let
+87	37	0	letter
+87	38	0	level
+87	39	1	lever	leverage
+87	40	1	levy
+87	41	0	liable	liability
+87	42	0	liberal
+88	1	0	liberate	liberation
+88	2	0	liberty
+88	3	0	library	librarian
+88	4	0	license/Ｇce
+88	5	0	lick
+88	6	0	lid
+88	7	0	lie１	liar
+88	8	0	lie２
+88	9	1	lieutenant
+88	10	0	life
+88	11	0	lift
+88	12	0	light１	lighting
+88	13	0	light２
+88	14	0	lightning
+88	15	0	like１
+88	16	0	like２	likely	likelihood
+88	17	0	likewise
+88	18	0	lily
+88	19	0	limb
+88	20	1	lime
+88	21	1	limelight
+88	22	0	limit	limitation	limited
+88	23	1	limp
+88	24	0	line	linear
+88	25	1	linen
+88	26	1	liner
+88	27	1	linger
+88	28	1	linguistic	linguistics
+88	29	0	link	linkage
+88	30	0	lion	lioness
+88	31	0	lip
+88	32	1	lipstick
+88	33	0	liquid
+88	34	0	liquor
+88	35	0	list
+88	36	0	listen	listener
+88	37	0	liter/Ｇtre
+88	38	0	literal	literally
+88	39	0	literary	literature	literate	literacy
+88	40	0	litter
+88	41	0	little
+88	42	0	live１	living	词
+89	1	0	live２
+89	2	0	livelihood
+89	3	0	lively
+89	4	0	liver
+89	5	1	livestock
+89	6	0	livingＧroom
+89	7	0	load
+89	8	0	loaf
+89	9	0	loan
+89	10	0	lobby	lobbyist
+89	11	0	local	locality
+89	12	0	locate	location
+89	13	0	lock	locker
+89	14	1	locomotive
+89	15	0	lodge	lodging
+89	16	1	lofty
+89	17	0	log
+89	18	0	logic	logical
+89	19	1	logistics	logistic(al)
+89	20	0	logo
+89	21	0	lonely	loneliness
+89	22	0	long１	length	lengthy
+89	23	0	long２
+89	24	1	longevity
+89	25	1	longitude	longitudinal
+89	26	0	look
+89	27	1	loom
+89	28	1	loop
+89	29	0	loophole
+89	30	0	loose	loosen
+89	31	1	loot
+89	32	0	lord
+89	33	0	lorry
+89	34	0	lose	loss
+89	35	0	lot
+89	36	1	lotion
+89	37	1	lottery
+89	38	0	loud	loudly
+89	39	1	lounge
+89	40	0	love	lovely	lover
+89	41	0	low	lower
+89	42	0	loyal	loyalty
+90	1	1	lubricate	lubrication
+90	2	0	luck	lucky
+90	3	1	lucrative
+90	4	0	luggage
+90	5	1	luminous
+90	6	0	lump
+90	7	0	lunar
+90	8	0	lunch	luncheon
+90	9	0	lung
+90	10	1	lure
+90	11	0	luxury	luxurious
+90	12	1	lyric	lyrical
+90	13	0	machine	machinery
+90	14	0	mad	madden
+90	15	0	madam
+90	16	0	magazine
+90	17	0	magic	magical
+90	18	1	magistrate
+90	19	0	magnet	magnetic
+90	20	0	magnificent	magnificence
+90	21	1	magnify
+90	22	1	magnitude
+90	23	0	maid
+90	24	0	maiden
+90	25	0	mail
+90	26	0	main
+90	27	0	mainland
+90	28	0	mainstream
+90	29	0	maintain	maintenance
+90	30	1	majesty	majestic
+90	31	0	major	majority
+90	32	0	make
+90	33	0	makeup
+90	34	0	male
+90	35	1	malice	malicious
+90	36	1	malignant
+90	37	0	mall
+90	38	1	malpractice
+90	39	0	mammal
+90	40	0	man	manly	manhood
+90	41	0	manage	management	manager	managerial
+90	42	1	mandate	mandatory	词
+91	1	1	maneuver/manoeuvre
+91	2	1	manifest	manifestation
+91	3	0	manipulate	manipulation	manipulative
+91	4	0	mankind
+91	5	0	manner
+91	6	1	mansion
+91	7	0	manual
+91	8	0	manufacture	manufacturer
+91	9	1	manuscript
+91	10	0	many
+91	11	0	map
+91	12	1	mar
+91	13	0	marathon
+91	14	1	marble
+91	15	0	March
+91	16	0	march
+91	17	0	margin	marginal
+91	18	0	marine
+91	19	1	maritime
+91	20	0	mark
+91	21	0	market	marketing
+91	22	0	marry	marriage	marital
+91	23	0	marsh
+91	24	0	marshal
+91	25	1	martyr	martyrdom
+91	26	0	marvel	marvel(l)ous
+91	27	0	Marxism	Marxist
+91	28	1	masculine	masculinity
+91	29	0	mask
+91	30	0	mass	massive
+91	31	1	massacre
+91	32	0	massage
+91	33	0	master	mastery
+91	34	0	masterpiece
+91	35	0	mat
+91	36	0	match
+91	37	0	mate
+91	38	0	material	materialism	materialist	materialize/Ｇise
+91	39	1	maternal	maternity
+91	40	0	math(ematics)/maths	mathematical
+91	41	0	matter
+91	42	0	mature	maturity
+92	1	0	maximum	maximize/Ｇise	maximal
+92	2	0	May
+92	3	0	may
+92	4	0	maybe
+92	5	0	mayor
+92	6	0	me
+92	7	1	meadow
+92	8	0	meal
+92	9	0	mean１	meaning	meaningful
+92	10	0	mean２
+92	11	0	mean３
+92	12	0	means
+92	13	0	meantime
+92	14	0	meanwhile
+92	15	0	measure	measurement	measurable
+92	16	0	meat	meaty
+92	17	0	mechanic	mechanical	mechanics	mechanism
+92	18	0	mechanize/Ｇise	mechanization/Ｇsation
+92	19	0	medal
+92	20	1	mediate	mediation	mediator
+92	21	0	medical
+92	22	0	Medicare
+92	23	1	medication
+92	24	0	medicine	medicinal
+92	25	1	medieval
+92	26	0	medium	media
+92	27	0	meet
+92	28	0	meeting
+92	29	1	melody	melodious
+92	30	0	melon
+92	31	0	melt
+92	32	0	member	membership
+92	33	0	memorandum/memo
+92	34	0	memorial
+92	35	0	memory	memorize/Ｇise
+92	36	1	menace
+92	37	0	mend
+92	38	0	mental	mentality
+92	39	0	mention
+92	40	1	mentor
+92	41	0	menu
+92	42	1	merchandise	词
+93	1	0	merchant
+93	2	1	mercury
+93	3	0	mercy	merciful
+93	4	0	mere	merely
+93	5	1	merge	merger
+93	6	0	merit	meritorious
+93	7	0	merry	merriment
+93	8	0	mess	messy
+93	9	0	message	messenger
+93	10	1	metabolism	metabolic
+93	11	0	metal	metallic
+93	12	1	metaphor	metaphorical
+93	13	0	meter/Ｇtre	metric
+93	14	0	method	methodical	methodology
+93	15	1	meticulous
+93	16	0	metro
+93	17	1	metropolitan
+93	18	0	microphone
+93	19	0	microscope	microscopic
+93	20	0	microwave	microwavable
+93	21	0	midday
+93	22	0	middle
+93	23	0	middleＧclass
+93	24	0	midnight
+93	25	1	midst
+93	26	1	midwife
+93	27	0	might	mighty
+93	28	0	migrate	migration	migrant
+93	29	0	mild
+93	30	0	mile	mileage
+93	31	1	milestone
+93	32	1	militant	militancy
+93	33	0	military
+93	34	1	militia
+93	35	0	milk	milky
+93	36	0	mill
+93	37	0	millimeter/Ｇtre
+93	38	0	million	millionaire
+93	39	0	mind
+93	40	1	mindset
+93	41	0	mine１
+93	42	0	mine２	mineral	mining
+94	1	0	mine３
+94	2	1	mingle
+94	3	1	miniature
+94	4	0	minimum	minimal	minimize/Ｇise
+94	5	0	minister	ministry	ministerial
+94	6	0	minor	minority
+94	7	1	mint
+94	8	0	minus
+94	9	0	minute１
+94	10	0	minute２
+94	11	0	miracle	miraculous
+94	12	0	mirror
+94	13	0	miserable	misery
+94	14	0	misfortune
+94	15	0	mislead	misleading
+94	16	0	miss１
+94	17	0	miss２
+94	18	0	missile
+94	19	0	missing
+94	20	0	mission
+94	21	1	missionary
+94	22	0	mist	misty
+94	23	0	mistake	mistaken
+94	24	0	mister
+94	25	0	mistress
+94	26	0	misunderstand	misunderstanding
+94	27	0	mix	mixture	mixer
+94	28	1	moan
+94	29	0	mobile
+94	30	1	mobilize/Ｇise
+94	31	1	mock
+94	32	0	mode
+94	33	0	model
+94	34	0	moderate	moderation	moderator
+94	35	0	modern	modernize/Ｇise	modernization/Ｇsation
+94	36	0	modest	modesty
+94	37	0	modify	modification	modifier
+94	38	0	moist	moisture
+94	39	0	mo(u)ld	mo(u)ldy
+94	40	1	molecule	molecular
+94	41	0	mom(my)
+94	42	0	moment	momentary	momentarily	词
+95	1	1	momentum	momentous
+95	2	1	monarchy	monarch
+95	3	0	Monday
+95	4	0	money	monetary
+95	5	0	monitor
+95	6	0	monkey
+95	7	1	monopoly	monopolize/Ｇise
+95	8	1	monotony	monotonous
+95	9	0	monster	monstrous
+95	10	0	month	monthly
+95	11	0	monument	monumental
+95	12	0	mood	moody
+95	13	0	moon
+95	14	0	mop
+95	15	0	moral	morality
+95	16	1	morale
+95	17	0	more
+95	18	0	moreover
+95	19	0	morning
+95	20	1	mortal	mortality
+95	21	0	mortgage
+95	22	1	mosquito
+95	23	0	most	mostly
+95	24	0	motel
+95	25	0	mother	motherly
+95	26	0	motion
+95	27	0	motivate	motivation
+95	28	0	motive
+95	29	0	motor
+95	30	0	motorway
+95	31	0	mount１	mounting
+95	32	0	mount２
+95	33	0	mountain	mountainous
+95	34	1	mourn	mourning
+95	35	0	mouse
+95	36	0	mouth	mouthful
+95	37	0	move	movement
+95	38	0	movie
+95	39	1	mow
+95	40	0	much
+95	41	0	mud	muddy
+95	42	0	mug
+96	1	0	mule
+96	2	1	multilateral
+96	3	0	multiple	multiply	multiplication
+96	4	1	multitude
+96	5	0	municipal	municipality
+96	6	0	murder	murderous
+96	7	1	murmur
+96	8	0	muscle	muscular
+96	9	0	museum
+96	10	0	mushroom
+96	11	0	music	musical	musician
+96	12	0	must
+96	13	1	mute
+96	14	1	mutter
+96	15	0	mutual
+96	16	0	my
+96	17	0	myself
+96	18	0	mystery	mysterious
+96	19	0	myth	mythical	mythology
+96	20	0	nail
+96	21	1	naive	naivety
+96	22	0	naked
+96	23	0	name
+96	24	0	namely
+96	25	0	nap
+96	26	0	napkin
+96	27	0	narrate	narration	narrative	narrator
+96	28	0	narrow	narrowly
+96	29	0	nasty
+96	30	0	nation	national	nationality	nationalist	nationalism
+96	31	0	nationwide
+96	32	0	native
+96	33	0	nature	natural	naturally
+96	34	0	naughty
+96	35	1	navigate	navigation
+96	36	0	navy	naval
+96	37	0	near	nearly
+96	38	0	nearby
+96	39	0	neat
+96	40	0	necessary	necessarily
+96	41	0	necessity	necessitate
+96	42	0	neck	词
+97	1	0	necklace
+97	2	0	need	needy
+97	3	0	needle
+97	4	0	negate	negation	negative
+97	5	0	neglect	neglectful
+97	6	1	negligent	negligence
+97	7	1	negligible
+97	8	0	negotiate	negotiation	negotiable
+97	9	0	neighbo(u)r	neighbo(u)rhood
+97	10	0	neither
+97	11	0	nephew
+97	12	0	nerve	nervous
+97	13	0	nest
+97	14	0	net
+97	15	0	network	networking
+97	16	0	neutral	neutrality	neutralize/Ｇise
+97	17	0	never
+97	18	0	nevertheless
+97	19	0	new
+97	20	0	news
+97	21	0	newspaper
+97	22	0	next
+97	23	0	nice	nicety
+97	24	0	nickel
+97	25	1	nickname
+97	26	0	niece
+97	27	0	night	nightly
+97	28	0	nightmare
+97	29	1	nil
+97	30	0	nine
+97	31	0	nineteen
+97	32	0	ninety
+97	33	0	ninth
+97	34	1	nitrogen
+97	35	0	no
+97	36	0	noble	nobility
+97	37	0	nobody
+97	38	0	nod
+97	39	0	noise	noisy
+97	40	1	nominal
+97	41	1	nominate	nomination	nominee
+97	42	0	none
+98	1	1	nonetheless
+98	2	0	nonsense
+98	3	0	noodle
+98	4	0	noon
+98	5	0	nor
+98	6	0	norm
+98	7	0	normal	normally	normalize/Ｇise	normalization/Ｇsation
+98	8	0	north	northern
+98	9	0	northeast	northeastern
+98	10	0	northwest	northwestern
+98	11	0	nose	nosy
+98	12	0	not
+98	13	0	note	notation	notable
+98	14	0	notebook
+98	15	1	noteworthy
+98	16	0	nothing
+98	17	0	notice	noticeable
+98	18	0	notify	notification
+98	19	0	notion	notional
+98	20	1	notorious	notoriety
+98	21	1	notwithstanding
+98	22	0	noun
+98	23	0	nourish	nourishment
+98	24	0	novel１	novelist
+98	25	0	novel２	novelty
+98	26	0	November
+98	27	0	now
+98	28	0	nowadays
+98	29	0	nowhere
+98	30	0	nuclear	nucleus
+98	31	0	nude	nudity
+98	32	0	nuisance
+98	33	1	numb
+98	34	0	number
+98	35	1	numerical
+98	36	0	numerous
+98	37	0	nurse
+98	38	0	nursery
+98	39	1	nurture
+98	40	0	nut
+98	41	0	nutrition	nutrient
+98	42	1	oak	词
+99	1	1	oar
+99	2	1	oath
+99	3	0	obese	obesity
+99	4	0	obey	obedient	obedience
+99	5	0	object１
+99	6	0	object２	objection
+99	7	0	objective
+99	8	0	oblige	obligation	obliged	obligatory
+99	9	1	obscene	obscenity
+99	10	1	obscure	obscurity
+99	11	1	observatory
+99	12	0	observe	observation	observer	observant
+99	13	1	obsess	obsession	obsessive
+99	14	0	obstacle
+99	15	1	obstruct	obstruction
+99	16	0	obtain	obtainment
+99	17	0	obvious	obviously
+99	18	0	occasion	occasional	occasionally
+99	19	0	occupation	occupational
+99	20	0	occupy	occupancy	occupant
+99	21	0	occur	occurrence
+99	22	0	ocean	oceanic
+99	23	0	o��clock
+99	24	0	October
+99	25	0	odd	oddity
+99	26	0	odds
+99	27	0	odo(u)r	odorous
+99	28	0	of
+99	29	0	off
+99	30	0	offend	offense/Ｇce	offensive	offender
+99	31	0	offer	offering
+99	32	0	office
+99	33	0	officer
+99	34	0	official
+99	35	1	offset
+99	36	1	offspring
+99	37	0	often/oftentimes
+99	38	0	oil	oily
+99	39	0	okay
+99	40	0	old
+99	41	0	oldＧfashioned
+99	42	1	olive
+100	1	0	Olympic	Olympics	Olympiad
+100	2	0	omit	omission
+100	3	0	on
+100	4	0	once
+100	5	0	one
+100	6	0	oneself
+100	7	0	ongoing
+100	8	0	onion
+100	9	0	online
+100	10	0	only
+100	11	1	onset
+100	12	0	onto
+100	13	0	onward
+100	14	1	opaque
+100	15	0	open	opener	opening	openly
+100	16	0	opera
+100	17	0	operate	operation	operational	operator
+100	18	1	operative
+100	19	0	opinion
+100	20	0	opportunity
+100	21	0	oppose	opposition	opponent
+100	22	0	opposite
+100	23	1	oppress	oppression	oppressive
+100	24	0	opt	option	optional
+100	25	1	optic	optical
+100	26	0	optimism	optimistic	optimist
+100	27	1	optimum	optimal
+100	28	0	or
+100	29	0	oral
+100	30	0	orange
+100	31	0	orbit	orbital
+100	32	0	orchestra
+100	33	1	ordeal
+100	34	0	order	orderly
+100	35	0	ordinary
+100	36	0	ore
+100	37	0	organ
+100	38	0	organic
+100	39	0	organism
+100	40	0	organize/Ｇise	organization/Ｇsation	organizational/Ｇsational
+100	41	0	orient１	orientation
+100	42	0	orient２	oriental	词
+101	1	0	origin	original	originality	originate
+101	2	0	ornament	ornamental
+101	3	0	orphan	orphanage
+101	4	1	orthodox
+101	5	0	other
+101	6	0	otherwise
+101	7	0	oughtto
+101	8	0	ounce
+101	9	0	our
+101	10	0	ours
+101	11	0	ourselves
+101	12	0	out
+101	13	0	outbreak
+101	14	0	outcome
+101	15	0	outdated
+101	16	0	outdoor	outdoors
+101	17	0	outer
+101	18	1	outfit
+101	19	0	outgoing
+101	20	0	outing
+101	21	1	outlaw
+101	22	0	outlet
+101	23	0	outline
+101	24	0	outlook
+101	25	0	output
+101	26	1	outrage	outrageous
+101	27	0	outset
+101	28	0	outside	outsider
+101	29	0	outskirts
+101	30	0	outstanding
+101	31	0	outward	outwards
+101	32	0	oval
+101	33	0	oven
+101	34	0	over
+101	35	0	overall
+101	36	0	overcoat
+101	37	0	overcome
+101	38	0	overdue
+101	39	1	overflow
+101	40	1	overhaul
+101	41	0	overhead
+101	42	0	overhear
+102	1	1	overlap
+102	2	0	overlook
+102	3	0	overnight
+102	4	1	override
+102	5	0	overseas
+102	6	0	oversee
+102	7	0	oversight
+102	8	1	overstate
+102	9	1	overt
+102	10	0	overtake
+102	11	0	overthrow
+102	12	0	overtime
+102	13	1	overturn
+102	14	0	overwhelm	overwhelming	overwhelmingly
+102	15	0	owe	owingto
+102	16	1	owl
+102	17	0	own	owner	ownership
+102	18	0	ox
+102	19	1	oxide
+102	20	0	oxygen
+102	21	0	ozone
+102	22	0	pace
+102	23	0	pack
+102	24	0	package
+102	25	0	packet
+102	26	1	pact
+102	27	0	pad
+102	28	0	paddy
+102	29	0	page
+102	30	0	pain	painful
+102	31	0	paint	painting	painter
+102	32	0	pair
+102	33	0	palace
+102	34	0	pale
+102	35	0	palm
+102	36	1	pamphlet
+102	37	0	pan
+102	38	0	panda
+102	39	0	panel
+102	40	0	panic
+102	41	1	panorama	panoramic
+102	42	1	pant	词
+103	1	0	pants
+103	2	0	paper
+103	3	0	paperback
+103	4	1	parachute
+103	5	0	parade
+103	6	1	paradigm
+103	7	1	paradise
+103	8	0	paradox	paradoxical
+103	9	0	paragraph
+103	10	0	parallel
+103	11	1	paralyze/Ｇyse	paralysis
+103	12	1	parameter
+103	13	1	parasite
+103	14	0	parcel
+103	15	0	pardon
+103	16	0	parent	parental	parenting
+103	17	1	parish
+103	18	0	park１
+103	19	0	park２	parking
+103	20	0	parliament	parliamentary
+103	21	1	parole
+103	22	1	parrot
+103	23	0	part	partial	partially
+103	24	0	participate	participation	participant
+103	25	0	particle
+103	26	0	particular	particularly
+103	27	1	partisan
+103	28	1	partition
+103	29	0	partly
+103	30	0	partner	partnership
+103	31	0	party
+103	32	0	pass
+103	33	0	passage
+103	34	0	passenger
+103	35	1	passerby
+103	36	0	passion	passionate
+103	37	0	passive
+103	38	0	passport
+103	39	0	password
+103	40	0	past
+103	41	1	pasta
+103	42	0	paste
+104	1	0	pastime
+104	2	1	pastry
+104	3	1	pasture
+104	4	0	pat
+104	5	0	patch
+104	6	0	patent
+104	7	0	path
+104	8	1	pathetic
+104	9	0	patient１	patience
+104	10	0	patient２
+104	11	1	patriot	patriotic	patriotism
+104	12	1	patrol
+104	13	1	patron	patronize/Ｇise	patronage
+104	14	0	pattern
+104	15	0	pause
+104	16	0	pave	pavement
+104	17	0	paw
+104	18	0	pay	payment
+104	19	0	payroll
+104	20	0	pea
+104	21	0	peace	peaceful
+104	22	0	peach
+104	23	0	peak
+104	24	0	peanut
+104	25	0	pear
+104	26	0	pearl
+104	27	0	peasant
+104	28	1	peck
+104	29	0	peculiar	peculiarity
+104	30	1	pedal
+104	31	1	peddle
+104	32	0	pedestrian
+104	33	1	peel
+104	34	1	peep
+104	35	0	peer
+104	36	1	peg
+104	37	0	pen
+104	38	0	penalty	penalize/Ｇise
+104	39	0	pencil
+104	40	1	pending
+104	41	1	pendulum
+104	42	0	penetrate	penetration	词
+105	1	1	penguin
+105	2	1	peninsula
+105	3	0	penny
+105	4	0	pension	pensioner
+105	5	0	people
+105	6	0	pepper
+105	7	0	per
+105	8	0	perceive	perception	perceptive
+105	9	0	percent	percentage
+105	10	1	perch
+105	11	0	perfect	perfection
+105	12	0	perform	performance	performer
+105	13	1	perfume
+105	14	0	perhaps
+105	15	0	peril	perilous
+105	16	0	period	periodic	periodical
+105	17	1	perish
+105	18	0	permanent	permanence
+105	19	1	permeate	permeation
+105	20	0	permit	permission	permissible	permissive
+105	21	1	perpetual	perpetuate
+105	22	1	perplex	perplexity
+105	23	1	persecute	persecution
+105	24	0	persevere	perseverance
+105	25	0	persist	persistent	persistence
+105	26	0	person	personal	personally	personality
+105	27	0	personnel
+105	28	0	perspective
+105	29	0	persuade	persuasion	persuasive
+105	30	0	pessimism	pessimistic	pessimist
+105	31	1	pest
+105	32	1	pesticide
+105	33	0	pet
+105	34	1	petition	petitioner
+105	35	1	petrochemical
+105	36	0	petrol
+105	37	0	petroleum
+105	38	0	petty
+105	39	1	pharmacy	pharmaceutical
+105	40	0	phase
+105	41	0	phenomenon
+105	42	0	philosophy	philosophical	philosopher
+106	1	0	photo(graph)	photographic	photographer	photography
+106	2	0	phrase	phrasal
+106	3	0	physical
+106	4	0	physician
+106	5	0	physics	physicist
+106	6	1	physiological
+106	7	0	piano	pianist
+106	8	0	pick	picky
+106	9	0	picnic
+106	10	0	picture	picturesque
+106	11	0	pie
+106	12	0	piece
+106	13	0	pierce
+106	14	0	pig
+106	15	0	pigeon
+106	16	0	pile
+106	17	1	pilgrim	pilgrimage
+106	18	0	pill
+106	19	0	pillar
+106	20	0	pillow
+106	21	0	pilot
+106	22	0	pin
+106	23	0	pinch
+106	24	0	pine
+106	25	0	pink
+106	26	0	pint
+106	27	0	pioneer
+106	28	0	pipe
+106	29	0	pirate	piracy
+106	30	0	pistol
+106	31	0	pit
+106	32	0	pitch
+106	33	0	pity
+106	34	0	pizza
+106	35	0	place	placement
+106	36	0	plague
+106	37	0	plain
+106	38	1	plaintiff
+106	39	0	plan	planning	planner
+106	40	0	plane
+106	41	0	planet	planetary
+106	42	0	plant	plantation	词
+107	1	0	plastic
+107	2	0	plate
+107	3	1	plateau
+107	4	0	platform
+107	5	1	plausible
+107	6	0	play	player
+107	7	0	playground
+107	8	1	plaza
+107	9	1	plea
+107	10	1	plead
+107	11	0	please	pleasure	pleasant	pleasing
+107	12	0	pledge
+107	13	0	plenty	plentiful
+107	14	1	plight
+107	15	0	plot
+107	16	0	plough/plow
+107	17	0	plug
+107	18	1	plumber
+107	19	1	plumbing
+107	20	0	plunge
+107	21	0	plural
+107	22	0	plus
+107	23	0	pocket
+107	24	0	podcast
+107	25	0	poem	poetry
+107	26	0	poet	poetic
+107	27	0	point	pointless
+107	28	1	poise	poised
+107	29	0	poison	poisonous
+107	30	1	poke
+107	31	0	pole	polar
+107	32	0	police	policeman
+107	33	0	policy
+107	34	0	polish
+107	35	0	polite	politeness
+107	36	0	politics	political	politician
+107	37	0	poll	pollster
+107	38	0	pollute	pollution	pollutant
+107	39	1	polytechnic
+107	40	0	pond
+107	41	1	ponder
+107	42	0	pool
+108	1	0	poor	poverty
+108	2	0	pop
+108	3	0	popular	popularity
+108	4	0	population	populous	populate
+108	5	1	porcelain
+108	6	1	porch
+108	7	0	pork
+108	8	1	porridge
+108	9	0	port	portable	porter
+108	10	1	portfolio
+108	11	0	portion
+108	12	1	portray	portrayal	portrait
+108	13	0	pose	posture
+108	14	0	position
+108	15	0	positive
+108	16	0	possess	possession	possessive
+108	17	0	possible	possibility	possibly
+108	18	0	post１	postage	postman
+108	19	0	post２
+108	20	0	postcard
+108	21	0	poster
+108	22	0	postpone	postponement
+108	23	0	pot
+108	24	0	potato
+108	25	1	potent
+108	26	0	potential	potentiality
+108	27	1	pottery
+108	28	1	poultry
+108	29	0	pound１
+108	30	0	pound２
+108	31	0	pour
+108	32	0	powder
+108	33	0	power	powerful
+108	34	0	practise/Ｇice	practicable
+108	35	0	practical	practicality
+108	36	1	practitioner
+108	37	0	praise
+108	38	0	pray	prayer１	prayer２
+108	39	0	preach	preacher
+108	40	0	precaution	precautionary
+108	41	1	precede	preceding	precedent
+108	42	0	precious	词
+109	1	0	precise	precision	precisely
+109	2	1	predator	predatory
+109	3	1	predecessor
+109	4	0	predict	prediction	predictable
+109	5	1	predominate	predominance	predominant
+109	6	0	preface
+109	7	0	prefer	preferable	preference	preferential
+109	8	0	pregnant	pregnancy
+109	9	0	prejudice
+109	10	0	preliminary
+109	11	1	premature
+109	12	0	premier
+109	13	1	premise
+109	14	1	premium
+109	15	1	preoccupy	preoccupied
+109	16	0	prepare	preparation	preparatory
+109	17	0	preposition
+109	18	1	prerequisite
+109	19	0	prescribe	prescription
+109	20	0	present１	presence
+109	21	0	present２	presentation
+109	22	0	present３	presently
+109	23	0	preserve	preservation	preservative
+109	24	1	preside
+109	25	0	president	presidency	presidential
+109	26	0	press１
+109	27	0	press２	pressure	pressing
+109	28	1	prestige	prestigious
+109	29	1	presume	presumption	presumably
+109	30	0	pretend	pretense/Ｇce
+109	31	1	pretext
+109	32	0	pretty
+109	33	0	prevail	prevalence	prevalent
+109	34	0	prevent	prevention	preventive
+109	35	0	preview
+109	36	0	previous
+109	37	1	prey
+109	38	0	price	priceless
+109	39	0	pride	proud
+109	40	0	priest
+109	41	0	primary	primarily
+109	42	0	prime
+110	1	0	primitive
+110	2	0	prince/princess
+110	3	0	principal
+110	4	0	principle
+110	5	0	print	printer	printing
+110	6	0	prior	priority
+110	7	0	prison	prisoner
+110	8	0	private	privacy	privatize/Ｇise	privatization/Ｇsation
+110	9	0	privilege	privileged
+110	10	0	prize
+110	11	0	probable	probability	probably
+110	12	1	probe
+110	13	0	problem	problematic
+110	14	0	procedure
+110	15	0	proceed	proceedings
+110	16	0	process	processor
+110	17	0	procession
+110	18	0	proclaim	proclamation
+110	19	0	produce	production	productive	productivity
+110	20	0	product
+110	21	0	profession	professional
+110	22	0	professor
+110	23	0	proficient	proficiency
+110	24	1	profile
+110	25	0	profit	profitable
+110	26	0	profound
+110	27	0	program(me)
+110	28	0	progress	progressive	progression
+110	29	0	prohibit	prohibition	prohibitive
+110	30	0	project１
+110	31	0	project２	projector	projection
+110	32	1	prolong
+110	33	0	prominent	prominence
+110	34	0	promise	promising
+110	35	0	promote	promotion
+110	36	0	prompt
+110	37	1	prone
+110	38	0	pronoun
+110	39	0	pronounce	pronunciation
+110	40	0	proof
+110	41	1	proofread
+110	42	1	prop	词
+111	1	1	propaganda
+111	2	1	propagate	propagation
+111	3	1	propel	propeller
+111	4	0	proper
+111	5	0	property
+111	6	0	proportion	proportional
+111	7	0	propose	proposal	proposition
+111	8	0	prose
+111	9	1	prosecute	prosecution
+111	10	0	prospect	prospective
+111	11	1	prosper	prosperity	prosperous
+111	12	0	protect	protection	protective
+111	13	0	protein
+111	14	0	protest
+111	15	1	protocol
+111	16	1	prototype
+111	17	0	prove
+111	18	0	proverb	proverbial
+111	19	0	provide	provision
+111	20	0	provided
+111	21	0	province	provincial
+111	22	0	provoke	provocation	provocative
+111	23	1	proximate	proximity
+111	24	1	psychiatry	psychiatric	psychiatrist
+111	25	0	psychology	psychological	psychologist
+111	26	0	pub
+111	27	0	public	publicize/Ｇise	publicity	publicly
+111	28	0	publish	publication
+111	29	1	pudding
+111	30	0	pull
+111	31	0	pulse
+111	32	0	pump
+111	33	1	pumpkin
+111	34	0	punch
+111	35	0	punctual	punctuality
+111	36	0	punish	punishment
+111	37	0	pupil
+111	38	0	purchase
+111	39	0	pure	purity	purify
+111	40	0	purple
+111	41	0	purpose	purposeful
+111	42	0	purse
+112	1	0	pursue	pursuit
+112	2	0	push	pushy
+112	3	0	put
+112	4	0	puzzle	puzzlement
+112	5	1	pyramid
+112	6	0	quake
+112	7	0	qualify	qualification
+112	8	0	quality	qualitative
+112	9	0	quantify	quantification
+112	10	0	quantity	quantitative
+112	11	0	quarrel	quarrelsome
+112	12	1	quart
+112	13	0	quarter	quarterly
+112	14	0	queen
+112	15	1	query
+112	16	1	quest
+112	17	0	question	questionnaire
+112	18	0	queue
+112	19	0	quick
+112	20	0	quiet
+112	21	0	quit
+112	22	0	quite
+112	23	1	quiver
+112	24	0	quiz
+112	25	0	quota
+112	26	0	quote	quotation
+112	27	0	rabbit
+112	28	0	race１	racial	racism	racist
+112	29	0	race２
+112	30	0	rack
+112	31	0	radar
+112	32	1	radiate	radiation	radiator	radiant
+112	33	0	radical
+112	34	0	radio
+112	35	1	radioactive	radioactivity
+112	36	0	rag	ragged	raggedly
+112	37	0	rage	raging
+112	38	0	raid
+112	39	0	rail
+112	40	0	railway/railroad
+112	41	0	rain	rainy
+112	42	0	rainbow	词
+113	1	0	raincoat
+113	2	0	raise
+113	3	0	rally
+113	4	1	ranch
+113	5	1	random
+113	6	0	range
+113	7	0	rank
+113	8	1	rap
+113	9	1	rape
+113	10	0	rapid	rapidity
+113	11	0	rare	rarely	rarity
+113	12	1	rash
+113	13	0	rat
+113	14	0	rate	rating
+113	15	0	rather
+113	16	1	ratify	ratification
+113	17	0	ratio
+113	18	1	ration
+113	19	0	rational
+113	20	1	rattle
+113	21	0	raw
+113	22	0	ray
+113	23	0	reach
+113	24	0	react	reaction	reactionary
+113	25	0	read	reading	reader
+113	26	0	ready	readily
+113	27	0	real	really	reality
+113	28	0	realistic	realism
+113	29	0	realize/Ｇise	realization/Ｇsation
+113	30	0	realm
+113	31	0	reap
+113	32	0	rear
+113	33	0	reason	reasonable
+113	34	1	reassure	reassurance
+113	35	0	rebel	rebellion	rebellious
+113	36	0	recall
+113	37	1	recede
+113	38	0	receive	receipt	recipient	receptive	receiver
+113	39	0	recent	recently
+113	40	0	reception	receptionist
+113	41	0	recession
+113	42	1	recipe
+114	1	1	reciprocal
+114	2	0	recite	recitation
+114	3	1	reckless
+114	4	0	reckon
+114	5	0	recognize/Ｇise	recognition
+114	6	0	recommend	recommendation
+114	7	1	reconcile	reconciliation	reconciliatory
+114	8	0	record	recorder	recording
+114	9	0	recover	recovery
+114	10	0	recreation	recreational
+114	11	0	recruit	recruitment
+114	12	1	rectify	rectification
+114	13	1	recur	recurrence
+114	14	0	recycle	recyclable
+114	15	0	red
+114	16	0	reduce	reduction
+114	17	1	redundant	redundancy
+114	18	1	reel
+114	19	0	refer	reference
+114	20	1	referee
+114	21	1	referendum
+114	22	0	refine	refinery	refinement
+114	23	0	reflect	reflection	reflective
+114	24	0	reform	reformation	reformist
+114	25	0	refrain
+114	26	0	refresh
+114	27	0	refreshment
+114	28	0	refrigerator/fridge	refrigeration
+114	29	1	refuge	refugee
+114	30	1	refund
+114	31	0	refuse	refusal
+114	32	1	refute	refutation
+114	33	0	regard
+114	34	0	regarding
+114	35	0	regardless
+114	36	1	regime
+114	37	1	regiment	regimental
+114	38	0	region	regional
+114	39	0	register	registration	registrar
+114	40	0	regret	regrettable	regretful
+114	41	0	regular	regularity
+114	42	0	regulate	regulation	regulatory	regulator	词
+115	1	1	rehabilitate	rehabilitation
+115	2	1	rehearse	rehearsal
+115	3	1	reign
+115	4	1	rein
+115	5	0	reinforce	reinforcement
+115	6	0	reject	rejection
+115	7	1	rejoice	rejoicing
+115	8	0	relate	relation	relationship
+115	9	0	relative	relativity
+115	10	0	relax	relaxation
+115	11	0	relay
+115	12	0	release
+115	13	1	relentless
+115	14	0	relevant	relevance
+115	15	1	relic
+115	16	0	relieve	relief
+115	17	0	religion	religious
+115	18	1	relish
+115	19	0	reluctant	reluctance
+115	20	0	rely	reliance	reliable
+115	21	0	remain	remainder
+115	22	0	remark	remarkable
+115	23	0	remedy	remedial
+115	24	0	remember	remembrance
+115	25	0	remind	reminder
+115	26	1	reminiscent	reminiscence
+115	27	1	remnant
+115	28	0	remote
+115	29	0	remove	removal
+115	30	1	renaissance
+115	31	0	render	rendering
+115	32	0	renew	renewal	renewable
+115	33	0	renovate	renovation
+115	34	1	renown	renowned
+115	35	0	rent	rental
+115	36	0	repair	reparable
+115	37	0	repay	repayment
+115	38	0	repeat	repetition	repetitive	repeatedly
+115	39	1	repel
+115	40	1	repertoire
+115	41	0	replace	replacement
+115	42	0	reply
+116	1	0	report	reporter
+116	2	0	represent	representation	representative
+116	3	1	repress	repression	repressive
+116	4	1	reproach
+116	5	0	reproduce	reproduction	reproductive
+116	6	0	republic	republican
+116	7	0	reputation
+116	8	1	repute	reputable
+116	9	0	request
+116	10	0	require	requirement
+116	11	0	rescue
+116	12	0	research	researcher
+116	13	0	resemble	resemblance
+116	14	0	resent	resentment
+116	15	0	reserve	reservation	reserved
+116	16	1	reservoir
+116	17	1	reshuffle
+116	18	0	reside	residence	resident	residential
+116	19	0	resign	resignation
+116	20	0	resist	resistance	resistant
+116	21	0	resolve	resolution	resolute
+116	22	0	resort１
+116	23	0	resort２
+116	24	0	resource	resourceful
+116	25	0	respect	respectable	respectful
+116	26	0	respective	respectively
+116	27	0	respond	response	responsive	respondent
+116	28	0	responsible	responsibility
+116	29	0	rest１
+116	30	0	rest２
+116	31	0	restaurant
+116	32	1	restless
+116	33	0	restore	restoration
+116	34	0	restrain	restraint
+116	35	0	restrict	restriction	restrictive
+116	36	0	result	resultant
+116	37	0	resume	resumption
+116	38	0	résumé
+116	39	0	retail	retailer
+116	40	0	retain	retention
+116	41	1	retaliate	retaliation
+116	42	1	retarded	词
+117	1	0	retell	retelling
+117	2	0	retire	retirement	retired
+117	3	1	retort
+117	4	0	retreat
+117	5	1	retrieve	retrieval
+117	6	1	retrospect	retrospective
+117	7	0	return
+117	8	0	reunite	reunification	reunion
+117	9	0	reveal	revelation
+117	10	1	revenge	revengeful
+117	11	0	revenue
+117	12	0	reverse	reversal	reversible
+117	13	0	review	reviewer
+117	14	0	revise	revision
+117	15	1	revive	revival
+117	16	1	revolt
+117	17	0	revolution	revolutionary
+117	18	0	revolve
+117	19	0	reward	rewarding
+117	20	1	rhetoric	rhetorical
+117	21	0	rhythm	rhythmic
+117	22	0	rib
+117	23	0	ribbon
+117	24	0	rice
+117	25	0	rich
+117	26	0	rid
+117	27	0	riddle
+117	28	0	ride	rider
+117	29	1	ridge
+117	30	0	ridicule	ridiculous
+117	31	0	rifle
+117	32	1	rig
+117	33	0	right
+117	34	1	rigid	rigidity
+117	35	1	rigo(u)r	rigorous
+117	36	1	rim
+117	37	0	ring
+117	38	0	riot	riotous
+117	39	0	rip
+117	40	0	ripe	ripen
+117	41	0	rise
+117	42	0	risk	risky
+118	1	1	ritual
+118	2	0	rival	rivalry
+118	3	0	river
+118	4	0	road
+118	5	0	roar
+118	6	0	roast
+118	7	0	rob	robbery
+118	8	0	robot	robotic
+118	9	1	robust
+118	10	0	rock	rocky
+118	11	0	rocket
+118	12	0	rod
+118	13	0	role
+118	14	0	roll	roller
+118	15	0	romance	romantic
+118	16	0	roof
+118	17	0	room
+118	18	0	root
+118	19	0	rope
+118	20	0	rose	rosy
+118	21	1	rot	rotten
+118	22	1	rotate	rotation
+118	23	0	rough	roughly
+118	24	0	round
+118	25	0	rouse
+118	26	0	route
+118	27	0	routine
+118	28	0	row１
+118	29	0	row２
+118	30	0	royal	royalty
+118	31	0	rub
+118	32	0	rubber
+118	33	0	rubbish
+118	34	0	rude
+118	35	0	rug
+118	36	0	ruin	ruinous
+118	37	0	rule	ruler	ruling
+118	38	0	rumo(u)r
+118	39	0	run	runner	running
+118	40	0	runway
+118	41	0	rural
+118	42	0	rush	词
+119	1	1	rust	rusty
+119	2	1	ruthless
+119	3	0	sack
+119	4	1	sacred
+119	5	0	sacrifice	sacrificial
+119	6	0	sad	sadness	sadden
+119	7	1	saddle
+119	8	0	safe	safety
+119	9	1	safeguard
+119	10	0	sail	sailing	sailor
+119	11	0	saint
+119	12	0	sake
+119	13	0	salad
+119	14	0	salary
+119	15	0	sale
+119	16	0	salesman
+119	17	1	salmon
+119	18	1	salon
+119	19	0	salt	salty
+119	20	1	salute	salutation
+119	21	1	salvage
+119	22	1	salvation
+119	23	0	same
+119	24	0	sample
+119	25	1	sanction
+119	26	1	sanctuary
+119	27	0	sand
+119	28	0	sandwich
+119	29	1	sanitation	sanitary
+119	30	1	sarcasm	sarcastic
+119	31	0	satellite
+119	32	1	satire	satirical	satirist
+119	33	0	satisfy	satisfaction	satisfactory
+119	34	1	saturate	saturation
+119	35	0	Saturday
+119	36	0	sauce
+119	37	0	sausage
+119	38	1	savage
+119	39	0	save	saving
+119	40	0	say	saying
+119	41	0	scale
+119	42	0	scan	scanner
+120	1	0	scandal	scandalous
+120	2	0	scar
+120	3	0	scarce	scarcity	scarcely
+120	4	0	scare	scary
+120	5	0	scatter
+120	6	1	scenario
+120	7	0	scene	scenery	scenic
+120	8	0	scent
+120	9	0	schedule
+120	10	0	scheme
+120	11	0	scholar	scholarly	scholarship	scholastic
+120	12	0	school	schooling
+120	13	0	science	scientific	scientist
+120	14	0	scissors
+120	15	0	scold
+120	16	0	scope
+120	17	0	score
+120	18	1	scorn	scornful
+120	19	0	scout
+120	20	1	scramble
+120	21	1	scrap
+120	22	1	scrape
+120	23	0	scratch
+120	24	0	scream
+120	25	0	screen
+120	26	0	screw
+120	27	0	script	scripture
+120	28	1	scrub
+120	29	1	scrutiny	scrutinize/Ｇise
+120	30	1	sculpture
+120	31	0	sea
+120	32	0	seal
+120	33	0	search
+120	34	0	season	seasonal
+120	35	0	seat
+120	36	0	second１
+120	37	0	second２
+120	38	0	secondary
+120	39	0	secondＧhand
+120	40	0	secret	secrecy	secretive
+120	41	0	secretary	secretarial
+120	42	0	section	词
+121	1	0	sector
+121	2	1	secular
+121	3	0	secure	security
+121	4	1	seduce	seduction	seductive
+121	5	0	see
+121	6	0	seed	seedling
+121	7	0	seek
+121	8	0	seem	seeming	seemingly
+121	9	0	segment	segmental
+121	10	1	segregate	segregation
+121	11	0	seize	seizure
+121	12	0	seldom
+121	13	0	select	selection	selective
+121	14	0	self	selfish	selfless
+121	15	0	sell
+121	16	0	semester
+121	17	0	seminar
+121	18	0	senate	senator
+121	19	0	send
+121	20	0	senior	seniority
+121	21	1	sensation	sensational
+121	22	0	sense	sensible	sensor
+121	23	0	sensitive	sensitivity
+121	24	0	sentence
+121	25	1	sentiment	sentimental
+121	26	0	separate	separation	separatist
+121	27	0	September
+121	28	0	sequence	sequential
+121	29	1	sergeant
+121	30	1	serial
+121	31	0	series
+121	32	0	serious
+121	33	0	servant
+121	34	0	serve	service	serving
+121	35	0	session
+121	36	0	set
+121	37	0	setback
+121	38	0	setting
+121	39	0	settle	settlement
+121	40	0	seven
+121	41	0	seventeen
+121	42	0	seventy
+122	1	0	several
+122	2	0	severe	severity
+122	3	0	sew
+122	4	0	sex	sexy	sexual
+122	5	1	shabby
+122	6	0	shade	shady
+122	7	0	shadow
+122	8	1	shaft
+122	9	0	shake	shaky
+122	10	0	shall
+122	11	0	shallow
+122	12	0	shame	shameful	shameless
+122	13	0	shape
+122	14	0	share
+122	15	1	shark
+122	16	0	sharp	sharpen
+122	17	1	shatter
+122	18	0	shave	shaver
+122	19	0	she
+122	20	0	shed
+122	21	0	sheep
+122	22	0	sheer
+122	23	0	sheet
+122	24	0	shelf
+122	25	0	shell
+122	26	0	shelter
+122	27	1	shepherd
+122	28	1	shield
+122	29	0	shift
+122	30	0	shine	shiny
+122	31	0	ship	shipping	shipment
+122	32	1	shipyard
+122	33	0	shirt
+122	34	0	shit
+122	35	0	shiver
+122	36	0	shock
+122	37	0	shoe
+122	38	0	shoot
+122	39	0	shop	shopping
+122	40	0	shore
+122	41	0	short	shortage	shorts
+122	42	0	shortcoming	词
+123	1	1	shorthand
+123	2	0	shortly
+123	3	0	shot
+123	4	0	should
+123	5	0	shoulder
+123	6	0	shout
+123	7	1	shove
+123	8	0	show	showy
+123	9	1	showcase
+123	10	0	shower
+123	11	1	shred
+123	12	1	shrewd
+123	13	0	shrimp
+123	14	0	shrink
+123	15	1	shrub	shrubbery
+123	16	0	shrug
+123	17	0	shut
+123	18	0	shuttle
+123	19	0	shy	shyness	shyly
+123	20	0	sick	sicken
+123	21	0	side
+123	22	0	sideways
+123	23	0	siege
+123	24	0	sigh
+123	25	0	sight
+123	26	0	sightseeing
+123	27	0	sign	signature
+123	28	0	signal
+123	29	0	significant	significance
+123	30	1	signify
+123	31	0	silent	silence
+123	32	0	silicon
+123	33	0	silk	silky
+123	34	0	silver	silvery
+123	35	0	similar	similarity
+123	36	0	simple	simplicity	simplify	simply
+123	37	1	simulate	simulation
+123	38	1	simultaneous
+123	39	0	sin
+123	40	0	since
+123	41	0	sincere	sincerity
+123	42	0	sing	singer
+124	1	0	single
+124	2	0	singular	singularity
+124	3	1	sinister
+124	4	0	sink
+124	5	0	sip
+124	6	0	sir
+124	7	0	sister
+124	8	0	sit	sitting
+124	9	0	site
+124	10	0	situation
+124	11	0	situate
+124	12	0	six
+124	13	0	sixteen
+124	14	0	sixty
+124	15	0	size	sizable
+124	16	0	skate	skating
+124	17	0	skeleton
+124	18	1	skeptical/sceptical	skeptic/sceptic	skepticism/scepticism
+124	19	0	sketch	sketchy
+124	20	0	ski	skiing
+124	21	0	skill	skil(l)ful	skilled
+124	22	1	skim
+124	23	0	skin	skinny
+124	24	0	skip
+124	25	0	skirt
+124	26	1	skull
+124	27	0	sky
+124	28	0	skyline
+124	29	0	skyscraper
+124	30	1	slack
+124	31	1	slam
+124	32	0	slap
+124	33	1	slash
+124	34	1	slaughter
+124	35	0	slave	slavery
+124	36	0	sleep	sleepy	sleepiness
+124	37	0	sleeve
+124	38	0	slender
+124	39	0	slice
+124	40	0	slide
+124	41	0	slight	slightly
+124	42	0	slim	词
+125	1	0	slip	slippery	slipper
+125	2	0	slogan
+125	3	0	slope
+125	4	1	slot
+125	5	0	slow
+125	6	1	slum
+125	7	1	slump
+125	8	0	small
+125	9	0	smart
+125	10	0	smartphone
+125	11	0	smash
+125	12	0	smell	smelly
+125	13	0	smile
+125	14	0	smog	smoggy
+125	15	0	smoke	smoky
+125	16	0	smooth
+125	17	1	smuggle	smuggling	smuggler
+125	18	0	snack
+125	19	1	snail
+125	20	0	snake
+125	21	1	snap
+125	22	1	snatch
+125	23	1	sneak
+125	24	1	sniff
+125	25	1	snob	snobbish
+125	26	0	snow	snowy
+125	27	0	so
+125	28	0	soak
+125	29	0	soap
+125	30	0	soar
+125	31	1	sob
+125	32	1	sober/Ｇre
+125	33	0	soＧcalled
+125	34	0	soccer
+125	35	0	society	social	socialize/Ｇise	sociable
+125	36	0	socialism	socialist
+125	37	0	sociology	sociologist
+125	38	0	sock
+125	39	1	socket
+125	40	0	soda
+125	41	1	sodium
+125	42	0	sofa
+126	1	0	soft	soften
+126	2	0	software
+126	3	0	soil
+126	4	0	solar
+126	5	0	soldier
+126	6	0	sole	solely
+126	7	0	solemn	solemnity
+126	8	1	solicit	solicitor
+126	9	0	solid	solidity	solidify
+126	10	1	solidarity
+126	11	1	solitary	solitude
+126	12	1	solo
+126	13	0	solve	solution	solvent	soluble
+126	14	0	some
+126	15	0	somebody
+126	16	0	somehow
+126	17	0	someone
+126	18	0	something
+126	19	0	sometime
+126	20	0	sometimes
+126	21	0	somewhat
+126	22	0	somewhere
+126	23	0	son
+126	24	0	song
+126	25	0	soon
+126	26	1	soothe
+126	27	0	sophisticated	sophistication
+126	28	0	sore
+126	29	0	sorrow	sorrowful
+126	30	0	sorry
+126	31	0	sort
+126	32	0	soul
+126	33	0	sound１
+126	34	0	sound２
+126	35	0	soup
+126	36	0	sour
+126	37	0	source
+126	38	0	south	southern
+126	39	0	southeast	southeastern
+126	40	0	southwest	southwestern
+126	41	0	souvenir
+126	42	1	sovereign	sovereignty	词
+127	1	0	sow
+127	2	0	space	spacious	spatial
+127	3	0	spaceship/spacecraft
+127	4	0	spade
+127	5	1	spaghetti
+127	6	0	span
+127	7	0	spare	sparingly
+127	8	0	spark
+127	9	0	sparkle
+127	10	0	speak	speaker
+127	11	1	spear
+127	12	0	special	specialize/Ｇise	specialization/Ｇsation	specialist
+127	13	1	specialty/speciality
+127	14	0	species
+127	15	0	specific	specifically
+127	16	0	specify	specification
+127	17	0	specimen
+127	18	1	spectacle	spectacular
+127	19	1	spectator
+127	20	1	spectrum
+127	21	0	speculate	speculation	speculative
+127	22	0	speech	speechless
+127	23	0	speed	speedy	speeding
+127	24	0	spell	spelling
+127	25	0	spend	spending
+127	26	0	sphere	spherical
+127	27	1	spice	spicy
+127	28	1	spider
+127	29	0	spill
+127	30	0	spin
+127	31	1	spine	spinal
+127	32	1	spiral
+127	33	0	spirit	spiritual
+127	34	0	spit
+127	35	0	spite
+127	36	0	splash
+127	37	0	splendid	splendo(u)r
+127	38	0	split
+127	39	0	spoil
+127	40	0	spokesman/spokeswoman	spokesperson
+127	41	1	sponge	spongy
+127	42	0	sponsor	sponsorship
+128	1	0	spontaneous	spontaneity
+128	2	0	spoon	spoonful
+128	3	0	sport
+128	4	0	sportsman/sportswoman
+128	5	0	spot
+128	6	1	spotlight
+128	7	0	spouse
+128	8	1	sprawl
+128	9	0	spray
+128	10	0	spread
+128	11	0	spring
+128	12	1	sprinkle
+128	13	0	spur
+128	14	0	spy
+128	15	1	squad
+128	16	0	square
+128	17	0	squeeze
+128	18	1	stab
+128	19	0	stable	stability	stabilize/Ｇise
+128	20	0	stack
+128	21	0	stadium
+128	22	0	staff
+128	23	0	stage
+128	24	1	stagger
+128	25	1	stagnate	stagnation	stagnant
+128	26	0	stain	stainless
+128	27	0	stair
+128	28	0	staircase
+128	29	0	stake
+128	30	0	stale
+128	31	1	stalk
+128	32	1	stall
+128	33	1	stammer
+128	34	0	stamp１
+128	35	0	stamp２
+128	36	1	stance
+128	37	0	stand
+128	38	0	standard	standardize/Ｇise	standardization/Ｇsation
+128	39	1	standby
+128	40	0	standpoint
+128	41	0	staple１
+128	42	1	staple２	stapler	词
+129	1	0	star	starry
+129	2	0	stare
+129	3	1	stark
+129	4	0	start	starter
+129	5	0	startle
+129	6	0	starve	starvation
+129	7	0	state	statement
+129	8	0	statesman
+129	9	1	static
+129	10	0	station	stationary
+129	11	1	stationery
+129	12	0	statistic	statistical
+129	13	0	statue
+129	14	0	status
+129	15	1	statute	statutory
+129	16	0	stay
+129	17	0	steady	steadily
+129	18	0	steak
+129	19	0	steal
+129	20	0	steam	steamy	steamer
+129	21	0	steel
+129	22	0	steep
+129	23	0	steer
+129	24	0	stem１
+129	25	0	stem２
+129	26	0	step
+129	27	1	stereotype
+129	28	1	stern
+129	29	1	steward(ess)
+129	30	0	stick１
+129	31	0	stick２	sticky
+129	32	0	stiff	stiffen
+129	33	1	stifle
+129	34	1	stigma
+129	35	0	still１
+129	36	0	still２
+129	37	0	stimulate	stimulation	stimulus	stimulant
+129	38	0	sting
+129	39	1	stipulate	stipulation
+129	40	0	stir
+129	41	1	stitch
+129	42	0	stock
+130	1	0	stocking
+130	2	0	stomach
+130	3	0	stone	stony
+130	4	0	stool
+130	5	1	stoop
+130	6	0	stop	stoppage
+130	7	0	store１
+130	8	0	store２	storage
+130	9	0	storm	stormy
+130	10	0	story１
+130	11	0	stor(e)y２
+130	12	1	stout
+130	13	0	stove
+130	14	0	straight	straighten
+130	15	0	straightforward
+130	16	0	strain１
+130	17	0	strain２
+130	18	1	strait
+130	19	1	strand
+130	20	0	strange	stranger
+130	21	1	strangle
+130	22	0	strap
+130	23	0	strategy	strategic
+130	24	0	straw
+130	25	1	stray
+130	26	1	streak
+130	27	0	stream
+130	28	1	streamline
+130	29	0	street
+130	30	0	stress	stressful
+130	31	0	stretch
+130	32	0	strict
+130	33	0	stride
+130	34	0	strike	striking
+130	35	0	string
+130	36	0	strip
+130	37	0	stripe
+130	38	0	strive
+130	39	0	stroke１
+130	40	0	stroke２
+130	41	1	stroll
+130	42	0	strong	strength	strengthen	词
+131	1	0	structure	structural
+131	2	0	struggle
+131	3	1	stubborn
+131	4	0	student
+131	5	0	studio
+131	6	0	study
+131	7	0	stuff	stuffy	stuffing
+131	8	1	stumble
+131	9	1	stump
+131	10	1	stun	stunning
+131	11	0	stupid	stupidity
+131	12	1	sturdy
+131	13	0	style	stylish
+131	14	0	subject１
+131	15	0	subject２
+131	16	0	subjective
+131	17	1	submarine
+131	18	1	submerge
+131	19	0	submit	submission	submissive
+131	20	1	subordinate	subordination
+131	21	1	subscribe	subscription	subscriber
+131	22	0	subsequent
+131	23	1	subsidy	subsidize/Ｇise
+131	24	1	subsistence
+131	25	0	substance	substantial
+131	26	0	substitute	substitution
+131	27	1	subtle	subtlety
+131	28	0	subtract	subtraction
+131	29	0	suburb	suburban
+131	30	0	subway
+131	31	0	succeed	successor	succession	successive
+131	32	0	success	successful
+131	33	0	such
+131	34	0	suck
+131	35	0	sudden	suddenly
+131	36	1	sue
+131	37	0	suffer	suffering
+131	38	1	suffice
+131	39	0	sufficient
+131	40	0	sugar
+131	41	0	suggest	suggestion	suggestive
+131	42	1	suicide	suicidal
+132	1	0	suit１	suitable
+132	2	0	suit２
+132	3	0	suitcase
+132	4	1	suite
+132	5	1	sulfur/sulphur
+132	6	0	sum
+132	7	0	summary	summarize/Ｇise
+132	8	0	summer
+132	9	0	summit
+132	10	1	summon
+132	11	0	sun	sunny
+132	12	0	Sunday
+132	13	0	sunlight
+132	14	0	sunrise
+132	15	0	sunset
+132	16	0	sunshine
+132	17	0	super
+132	18	0	superb
+132	19	0	superficial
+132	20	1	superintendent
+132	21	0	superior	superiority
+132	22	0	supermarket
+132	23	1	superstition	superstitious
+132	24	0	supervise	supervision	supervisor
+132	25	0	supper
+132	26	0	supplement	supplementary
+132	27	0	supply	supplier
+132	28	0	support	supportive	supporter
+132	29	0	suppose	supposition	supposedly
+132	30	1	suppress	suppression	suppressive
+132	31	0	supreme	supremacy
+132	32	0	sure
+132	33	0	surf	surfing
+132	34	0	surface
+132	35	0	surge
+132	36	0	surgery	surgical	surgeon
+132	37	0	surname
+132	38	1	surpass
+132	39	0	surplus
+132	40	0	surprise
+132	41	0	surrender
+132	42	0	surround	surroundings	词
+133	1	1	surveillance
+133	2	0	survey
+133	3	0	survive	survival	survivor
+133	4	1	susceptible
+133	5	0	suspect
+133	6	0	suspend	suspension	suspense
+133	7	0	suspicion	suspicious
+133	8	0	sustain	sustainable	sustainability
+133	9	0	swallow１
+133	10	0	swallow２
+133	11	1	swamp
+133	12	1	swap
+133	13	0	sway
+133	14	0	swear
+133	15	0	sweat	sweater
+133	16	0	sweep
+133	17	0	sweet
+133	18	0	swell
+133	19	0	swift
+133	20	0	swim	swimming	swimmer
+133	21	0	swing
+133	22	0	swipe
+133	23	0	switch
+133	24	0	sword
+133	25	0	symbol	symbolic(al)
+133	26	1	symmetry	symmetric(al)
+133	27	0	sympathy	sympathetic	sympathize/Ｇise
+133	28	1	symphony
+133	29	1	symposium
+133	30	0	symptom
+133	31	1	syndicate
+133	32	1	syndrome
+133	33	1	synonym
+133	34	1	synthesis	synthetic	synthesize/Ｇise
+133	35	0	system	systematic	systematically
+133	36	0	table
+133	37	0	tablet
+133	38	1	taboo
+133	39	1	tack
+133	40	0	tackle
+133	41	1	tact	tactful
+133	42	1	tactic
+134	1	0	tag
+134	2	0	tail
+134	3	0	tailor
+134	4	0	take
+134	5	0	takeoff
+134	6	0	tale
+134	7	0	talent	talented
+134	8	0	talk	talkative
+134	9	0	tall
+134	10	0	tame
+134	11	1	tan
+134	12	0	tangible
+134	13	1	tangle
+134	14	0	tank
+134	15	1	tanker
+134	16	0	tap
+134	17	0	tape
+134	18	0	target
+134	19	1	tariff
+134	20	0	task
+134	21	0	taste	tasty
+134	22	0	tax	taxation
+134	23	0	taxi
+134	24	0	tea
+134	25	0	teach	teacher	teaching
+134	26	0	team
+134	27	0	tear１
+134	28	0	tear２
+134	29	1	tease
+134	30	0	technical	technician
+134	31	0	technique
+134	32	0	technology/tech	technological
+134	33	0	tedious
+134	34	0	teen
+134	35	0	teenager
+134	36	0	telecommunications
+134	37	0	telephone/phone
+134	38	0	telescope	telescopic
+134	39	0	television/TV
+134	40	0	tell	telling
+134	41	0	teller
+134	42	0	temper	词
+135	1	1	temperament
+135	2	0	temperature
+135	3	0	temple
+135	4	1	tempo
+135	5	1	temporal
+135	6	0	temporary	temporarily
+135	7	1	tempt	temptation
+135	8	0	ten
+135	9	1	tenant
+135	10	0	tend	tendency
+135	11	0	tender
+135	12	0	tennis
+135	13	0	tense１	tension
+135	14	0	tense２
+135	15	0	tent
+135	16	1	tentative
+135	17	1	tenure
+135	18	0	term
+135	19	0	terminal
+135	20	1	terminate	termination
+135	21	1	terrace
+135	22	1	terrain
+135	23	0	terrible	terribly
+135	24	0	terrific
+135	25	0	territory	territorial
+135	26	0	terror	terrify	terrorism	terrorist
+135	27	1	tertiary
+135	28	0	test
+135	29	1	testify
+135	30	1	testimony
+135	31	0	text
+135	32	0	textbook
+135	33	0	textile
+135	34	1	texture
+135	35	0	than
+135	36	0	thank	thankful
+135	37	0	Thanksgiving
+135	38	0	that
+135	39	0	the
+135	40	0	theater/Ｇtre	theatrical
+135	41	0	theft
+135	42	0	their
+136	1	0	theirs
+136	2	0	them
+136	3	0	theme
+136	4	0	themselves
+136	5	0	then
+136	6	0	theory	theoretical
+136	7	0	therapy	therapist	therapeutic(al)
+136	8	0	there
+136	9	0	thereby
+136	10	0	therefore
+136	11	1	thermal
+136	12	0	thermometer
+136	13	0	these
+136	14	0	thesis
+136	15	0	they
+136	16	0	thick
+136	17	0	thief
+136	18	1	thigh
+136	19	0	thin
+136	20	0	thing
+136	21	0	think	thinking
+136	22	0	third
+136	23	0	thirst	thirsty
+136	24	0	thirteen
+136	25	0	thirty
+136	26	0	this
+136	27	1	thorn	thorny
+136	28	0	thorough
+136	29	0	those
+136	30	0	though
+136	31	0	thought	thoughtful
+136	32	0	thousand
+136	33	0	thread
+136	34	0	threat	threaten
+136	35	0	three
+136	36	1	threshold
+136	37	1	thrift	thrifty
+136	38	1	thrill	thriller
+136	39	0	thrive
+136	40	0	throat
+136	41	1	throne
+136	42	0	through	词
+137	1	0	throughout
+137	2	0	throw
+137	3	0	thrust
+137	4	0	thumb
+137	5	0	thunder	thunderous
+137	6	0	Thursday
+137	7	0	thus
+137	8	0	tick
+137	9	0	ticket
+137	10	1	tickle
+137	11	0	tide	tidal
+137	12	0	tidy
+137	13	0	tie
+137	14	0	tiger	tigress
+137	15	0	tight	tighten
+137	16	1	tile
+137	17	0	till
+137	18	1	tilt
+137	19	0	timber
+137	20	0	time	timely	timing
+137	21	1	timid
+137	22	0	tin
+137	23	0	tiny
+137	24	0	tip
+137	25	0	tire	tired	tiring	tireless	tiresome
+137	26	0	tissue
+137	27	0	title
+137	28	0	to
+137	29	0	toast
+137	30	0	tobacco
+137	31	0	today
+137	32	0	toe
+137	33	0	together
+137	34	1	toil
+137	35	0	toilet
+137	36	0	token
+137	37	0	tolerate	tolerance	tolerant	tolerable
+137	38	0	toll
+137	39	0	tomato
+137	40	0	tomorrow
+137	41	0	ton	tonnage
+137	42	0	tone
+138	1	0	tongue
+138	2	0	tonight
+138	3	0	too
+138	4	0	tool
+138	5	0	tooth
+138	6	0	top
+138	7	0	topic	topical
+138	8	1	topple
+138	9	0	torch
+138	10	1	tornado
+138	11	0	torture
+138	12	0	toss
+138	13	0	total
+138	14	0	touch
+138	15	0	tough
+138	16	0	tour	tourism	tourist
+138	17	1	tournament
+138	18	1	tow
+138	19	0	toward(s)
+138	20	0	towel
+138	21	0	tower
+138	22	0	town	township
+138	23	1	toxic
+138	24	0	toy
+138	25	0	trace
+138	26	0	track
+138	27	1	tract
+138	28	0	tractor
+138	29	0	trade
+138	30	0	trademark
+138	31	0	tradition	traditional
+138	32	0	traffic	trafficking
+138	33	0	tragedy	tragic	tragically
+138	34	0	trail	trailer
+138	35	0	train	trainer	trainee	training
+138	36	1	trait
+138	37	0	tram
+138	38	1	tranquil	tranquility
+138	39	0	transaction
+138	40	1	transcend
+138	41	0	transcript
+138	42	0	transfer	transference	词
+139	1	0	transform	transformation
+139	2	1	transient
+139	3	1	transistor
+139	4	0	transit
+139	5	1	transition	transitional
+139	6	0	translate	translation	translator
+139	7	0	transmit	transmission	transmitter
+139	8	0	transparent	transparency
+139	9	0	transplant	transplantation
+139	10	0	transport	transportation
+139	11	0	trap
+139	12	0	trash
+139	13	1	trauma	traumatic
+139	14	0	travel
+139	15	0	tray
+139	16	1	tread
+139	17	0	treasure
+139	18	1	treasury	treasurer
+139	19	0	treat	treatment
+139	20	0	treaty
+139	21	0	tree
+139	22	1	trek
+139	23	0	tremble
+139	24	0	tremendous
+139	25	1	trench
+139	26	0	trend
+139	27	0	trial
+139	28	0	triangle	triangular
+139	29	1	tribe	tribal
+139	30	1	tribune
+139	31	1	tribute
+139	32	0	trick	tricky
+139	33	1	trickle
+139	34	0	trifle
+139	35	0	trigger
+139	36	1	trillion
+139	37	1	trim
+139	38	0	trip
+139	39	0	triple
+139	40	0	triumph	triumphant
+139	41	1	trivial
+139	42	0	trolley
+140	1	0	troop
+140	2	1	trophy
+140	3	1	tropic	tropical
+140	4	0	trouble	troublesome
+140	5	0	trousers
+140	6	0	truck
+140	7	0	true	truly
+140	8	1	trumpet
+140	9	0	trunk
+140	10	0	trust	trustee
+140	11	0	truth	truthful
+140	12	0	try	trial	trying
+140	13	1	tub
+140	14	0	tube
+140	15	1	tuck
+140	16	0	Tuesday
+140	17	1	tug
+140	18	0	tuition
+140	19	1	tumble
+140	20	0	tumo(u)r
+140	21	0	tune
+140	22	0	tunnel
+140	23	1	turbulent	turbulence
+140	24	0	turkey
+140	25	1	turmoil
+140	26	0	turn
+140	27	1	turnout
+140	28	1	turnover
+140	29	1	turtle
+140	30	0	tutor	tutorial
+140	31	0	twelve	twelfth
+140	32	0	twenty	twentieth
+140	33	0	twice
+140	34	0	twin
+140	35	0	twist
+140	36	0	two
+140	37	0	type	typist
+140	38	0	typewriter
+140	39	0	typical
+140	40	0	tyre/tire
+140	41	0	ugly	ugliness
+140	42	0	ultimate	ultimately	词
+141	1	1	ultra
+141	2	0	umbrella
+141	3	1	unanimous
+141	4	0	uncertain	uncertainty
+141	5	0	uncle
+141	6	0	uncover
+141	7	0	under
+141	8	0	underdeveloped
+141	9	0	underestimate
+141	10	0	undergo
+141	11	0	undergraduate
+141	12	0	underground
+141	13	1	underlie	underlying
+141	14	0	underline
+141	15	0	undermine
+141	16	0	underneath
+141	17	0	understand	understanding
+141	18	0	undertake	undertaking
+141	19	0	underwear
+141	20	0	undo
+141	21	0	undoubtedly
+141	22	0	uneasy
+141	23	0	unemployed	unemployment
+141	24	1	unfold
+141	25	0	uniform	uniformity
+141	26	1	unify	unification
+141	27	1	unilateral
+141	28	0	union
+141	29	0	unique
+141	30	0	unit
+141	31	0	unite	unity
+141	32	0	universe	universal
+141	33	0	university
+141	34	1	unleash
+141	35	0	unless
+141	36	1	unprecedented
+141	37	0	until
+141	38	1	unveil
+141	39	0	up
+141	40	0	update
+141	41	0	upgrade
+141	42	1	uphold
+142	1	0	upload
+142	2	0	upon
+142	3	0	upper
+142	4	0	upright
+142	5	1	uprising
+142	6	0	upset
+142	7	0	upstairs
+142	8	0	upＧtoＧdate
+142	9	0	upward	upwards
+142	10	1	uranium
+142	11	0	urban	urbanize/Ｇise	urbanization/Ｇsation
+142	12	0	urge
+142	13	0	urgent	urgency
+142	14	1	urine	urinate
+142	15	0	us
+142	16	0	usage
+142	17	0	use	user	useful	useless
+142	18	0	used
+142	19	0	usual	usually
+142	20	0	utility
+142	21	0	utilize/Ｇise	utilization/Ｇsation
+142	22	0	utmost
+142	23	0	utter１
+142	24	0	utter２	utterly
+142	25	0	vacant	vacancy
+142	26	0	vacation
+142	27	1	vaccine	vaccinate	vaccination
+142	28	0	vacuum
+142	29	0	vague
+142	30	0	vain	vanity
+142	31	0	valid	validate	validity
+142	32	0	valley
+142	33	0	value	valuable
+142	34	1	valve
+142	35	0	van
+142	36	0	vanish
+142	37	0	vapo(u)r
+142	38	0	various	variety
+142	39	0	vary	variation	variable	variant
+142	40	0	vast
+142	41	0	vegetable	vegetarian
+142	42	1	vegetation	词
+143	1	0	vehicle
+143	2	0	veil
+143	3	1	vein
+143	4	1	velocity
+143	5	1	velvet
+143	6	0	vendor
+143	7	1	vent
+143	8	1	ventilate	ventilation
+143	9	0	venture
+143	10	1	venue
+143	11	0	verb	verbal
+143	12	1	verdict
+143	13	1	verge
+143	14	0	verify	verification
+143	15	1	versatile
+143	16	1	verse
+143	17	0	version
+143	18	0	versus
+143	19	0	vertical
+143	20	0	very
+143	21	0	vessel
+143	22	1	vest
+143	23	0	veteran
+143	24	0	veto
+143	25	0	via
+143	26	1	viable
+143	27	1	vibrate	vibration
+143	28	1	vice
+143	29	1	vicinity
+143	30	1	vicious
+143	31	0	victim	victimize
+143	32	0	victory	victorious
+143	33	0	video
+143	34	0	view
+143	35	0	viewpoint
+143	36	0	vigor	vigorous
+143	37	0	village	villager
+143	38	0	vinegar
+143	39	0	violate	violation
+143	40	0	violent	violence
+143	41	0	violin	violinist
+143	42	1	virgin	virginity
+144	1	0	virtual	virtually
+144	2	0	virtue	virtuous
+144	3	0	virus
+144	4	0	visa
+144	5	0	visible	visibility
+144	6	0	vision	visionary
+144	7	0	visit	visitor
+144	8	0	visual	visualize/Ｇise
+144	9	0	vital	vitality
+144	10	0	vitamin
+144	11	0	vivid
+144	12	0	vocabulary
+144	13	1	vocal
+144	14	0	vocation	vocational
+144	15	1	vogue
+144	16	0	voice
+144	17	1	void
+144	18	1	volatile	volatility
+144	19	0	volcano	volcanic
+144	20	0	volleyball
+144	21	0	volt	voltage
+144	22	0	volume	voluminous
+144	23	0	volunteer	voluntary
+144	24	0	vote	voter
+144	25	1	voucher
+144	26	1	vow
+144	27	0	voyage
+144	28	1	vulgar
+144	29	0	vulnerable	vulnerability
+144	30	0	wage
+144	31	0	wag(g)on
+144	32	0	waist
+144	33	0	wait	waiter/waitress
+144	34	1	waive	waiver
+144	35	0	wake	waken
+144	36	0	walk
+144	37	0	wall
+144	38	0	wallet
+144	39	0	wander
+144	40	0	want
+144	41	0	war
+144	42	0	ward	词
+145	1	1	wardrobe
+145	2	0	ware
+145	3	0	warehouse
+145	4	0	warfare
+145	5	0	warm	warmth
+145	6	0	warn	warning
+145	7	1	warrant
+145	8	1	warranty
+145	9	0	warrior
+145	10	0	wary
+145	11	0	wash	washing
+145	12	0	waste	wasteful
+145	13	0	watch	watchful
+145	14	0	water
+145	15	0	waterproof
+145	16	0	watertight
+145	17	1	watt
+145	18	0	wave	wavy
+145	19	0	wax
+145	20	0	way
+145	21	0	we
+145	22	0	weak	weaken	weakness
+145	23	0	wealth	wealthy
+145	24	0	weapon
+145	25	0	wear
+145	26	1	weary	weariness
+145	27	0	weather
+145	28	0	weave
+145	29	0	web
+145	30	0	webcast
+145	31	0	website
+145	32	0	wed	wedding
+145	33	1	wedge
+145	34	0	Wednesday
+145	35	0	weed
+145	36	0	week	weekly
+145	37	0	weekday
+145	38	0	weekend
+145	39	0	weep
+145	40	0	weigh	weight
+145	41	0	weird
+145	42	0	welcome
+146	1	0	welfare
+146	2	0	well１
+146	3	0	well２
+146	4	0	wellＧbeing
+146	5	0	wellＧknown
+146	6	0	wellＧoff
+146	7	0	west	western	westerner
+146	8	0	wet
+146	9	0	whale
+146	10	1	wharf
+146	11	0	what	whatever	whatsoever
+146	12	0	wheat
+146	13	0	wheel
+146	14	0	when	whenever
+146	15	0	where	wherever
+146	16	1	whereabouts
+146	17	0	whereas
+146	18	1	whereby
+146	19	0	whether
+146	20	0	which	whichever
+146	21	0	while/whilst
+146	22	0	whip
+146	23	1	whirl
+146	24	0	whisky
+146	25	0	whisper
+146	26	0	whistle
+146	27	0	white
+146	28	0	who	whoever
+146	29	0	whole	wholly
+146	30	1	wholesale
+146	31	1	wholesome
+146	32	0	whom
+146	33	0	whose
+146	34	0	why
+146	35	1	wicked
+146	36	0	wide	width	widen
+146	37	0	widespread
+146	38	0	widow	widower
+146	39	1	wield
+146	40	0	wife
+146	41	0	wild
+146	42	0	wilderness	词
+147	1	0	wildlife
+147	2	0	will	willing	willingness
+147	3	0	willpower
+147	4	0	win	winner
+147	5	0	wind１	windy
+147	6	0	wind２
+147	7	0	window
+147	8	0	wine	winery
+147	9	0	wing
+147	10	1	wink
+147	11	0	winter
+147	12	0	wipe
+147	13	0	wire	wireless
+147	14	0	wise	wisdom
+147	15	0	wish
+147	16	0	wit	witty
+147	17	1	witch
+147	18	0	with
+147	19	0	withdraw	withdrawal
+147	20	1	wither
+147	21	1	withhold
+147	22	0	within
+147	23	0	without
+147	24	0	withstand
+147	25	0	witness
+147	26	0	wolf
+147	27	0	woman
+147	28	0	wonder	wonderful
+147	29	0	wood	wooden
+147	30	0	wool	wool(l)en
+147	31	0	word	wording
+147	32	0	work	worker
+147	33	0	workforce
+147	34	0	workout
+147	35	0	workshop
+147	36	0	world
+147	37	0	worldwide
+147	38	0	worm
+147	39	0	worry	worried
+147	40	0	worse
+147	41	0	worship
+147	42	0	worst
+148	1	0	worth	worthless
+148	2	0	worthwhile
+148	3	0	worthy	worthiness
+148	4	0	would
+148	5	0	wound
+148	6	0	wrap	wrapping
+148	7	0	wreck	wreckage
+148	8	1	wrench
+148	9	1	wrestle	wrestling
+148	10	1	wretched
+148	11	0	wrinkle
+148	12	0	wrist
+148	13	0	write	writer	writing
+148	14	0	wrong
+148	15	0	xＧray
+148	16	1	yacht
+148	17	0	yard
+148	18	1	yawn
+148	19	0	year	yearly
+148	20	1	yearn	yearning
+148	21	0	yell
+148	22	0	yellow
+148	23	0	yes	yeah
+148	24	0	yesterday
+148	25	0	yet
+148	26	0	yield
+148	27	0	yoga
+148	28	0	yoghurt
+148	29	0	you
+148	30	0	young
+148	31	0	youngster
+148	32	0	your
+148	33	0	yours
+148	34	0	yourself	yourselves
+148	35	0	youth	youthful
+148	36	1	zeal	zealous
+148	37	0	zero
+148	38	1	zigzag
+148	39	1	zip	zipper
+148	40	0	zone
+148	41	0	zoo
+148	42	0	zoology	zoological	词
+149	1	1	zoom

@@ -1,0 +1,13 @@
+import {DatabaseSync,backup} from "node:sqlite";
+import {existsSync} from "node:fs";
+process.umask(0o077);
+const file=process.env.ZUNO_DB,out=process.argv[2];
+if(!file||!existsSync(file)||!out||existsSync(out))throw Error("需要源数据库和未使用的备份路径");
+const db=new DatabaseSync(file,{readOnly:true});
+await backup(db,out);
+db.close();
+const saved=new DatabaseSync(out);
+saved.exec("DELETE FROM sessions; DELETE FROM admins; VACUUM;");
+if(saved.prepare("pragma integrity_check").get().integrity_check!=="ok")throw Error("备份未通过完整性检查");
+saved.close();
+console.log("备份完成，已去除登录会话和管理员会话（学习数据、试用码摘要与事件记录保留）");

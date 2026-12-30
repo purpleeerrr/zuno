@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f8f7fe;
+  color: #2c2147;
+  margin: auto;
+  max-width: 940px;
+  padding: 24px 5%;
+  font: 16px/1.65 system-ui;
+}
+a,
+small {
+  color: #693ed5;
+}
+header,
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+h1,
+h2 {
+  line-height: 1.4;
+  margin: 16px 0;
+}
+section,
+article {
+  background: white;
+  border: 1px solid #e6e1f3;
+  border-radius: 18px;
+  margin: 14px 0;
+  padding: 20px;
+}
+button {
+  font: inherit;
+  text-align: left;
+  border: 1px solid #e6e1f3;
+  border-radius: 12px;
+  background: #fff;
+  color: inherit;
+  padding: 10px 14px;
+  cursor: pointer;
+  margin: 4px 0;
+}
+button:hover,
+button.on,
+button.go {
+  background: #693ed5;
+  color: white;
+}
+button.wide {
+  width: 100%;
+}
+button.line {
+  font: 19px/1.65 Georgia;
+  display: inline;
+  border: 0;
+  padding: 2px;
+  margin: 0;
+  border-radius: 4px;
+}
+mark {
+  background: #ffecad;
+}
+aside {
+  border-left: 4px solid #d39734;
+  background: #fff7df;
+  padding: 12px;
+  margin: 12px 0;
+}
+progress {
+  width: 100%;
+  accent-color: #693ed5;
+}
+summary {
+  cursor: pointer;
+}
+b {
+  color: #95601b;
+}
+footer {
+  margin: 24px 0;
+  font-size: 14px;
+}
+label {
+  display: block;
+  padding: 8px;
+}
+input {
+  accent-color: #693ed5;
+}
+
+.return-plan {
+  display: block;
+  padding: 12px;
+  text-align: center;
+  color: white;
+  background: #693ed5;
+  border-radius: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.chapter {background:white;border:1px solid #e6e1f3;border-radius:16px;margin:10px 0;padding:14px 16px}
+.chapter summary {font-weight:700}
+.chapter summary small {float:right;color:#655d7e;font-weight:500}
+.chapter[open] summary {margin-bottom:12px}
+#answer details {padding:12px 0;border-top:1px solid #e6e1f3}
+#answer summary {color:#594978;font-weight:600}
+#answer .mistake {padding:12px;background:#fff7df;border-radius:12px}
+#answer .go {display:block;text-align:center;width:100%;margin-top:12px}
+footer details {color:#655d7e}

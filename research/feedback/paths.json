@@ -1,0 +1,2999 @@
+[
+  {
+    "mode": "独立",
+    "skill": "费用由谁承担",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "next",
+        "help": 0,
+        "phase": "自己试",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 0,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 0,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "独立",
+    "skill": "分清下降和拒绝",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "next",
+        "help": 0,
+        "phase": "自己试",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 1,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 1,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "独立",
+    "skill": "找到主句的执行者",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "next",
+        "help": 0,
+        "phase": "自己试",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 2,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 2,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "独立",
+    "skill": "读懂被动关系",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "next",
+        "help": 0,
+        "phase": "自己试",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 3,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 3,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "独立",
+    "skill": "找出转折后的结论",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "next",
+        "help": 0,
+        "phase": "自己试",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 4,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 4,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "独立",
+    "skill": "分清作者与他人观点",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "next",
+        "help": 0,
+        "phase": "自己试",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 5,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 5,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "独立",
+    "skill": "找出例外条件",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "next",
+        "help": 0,
+        "phase": "自己试",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 6,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 6,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "独立",
+    "skill": "定位截止时间",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "next",
+        "help": 0,
+        "phase": "自己试",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 7,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 7,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "独立",
+    "skill": "判断结论适用范围",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "next",
+        "help": 0,
+        "phase": "自己试",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 8,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 8,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "独立",
+    "skill": "区分相关与因果",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "next",
+        "help": 0,
+        "phase": "自己试",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 9,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 9,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "线索",
+    "skill": "费用由谁承担",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "outcome": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "next",
+        "help": 1,
+        "phase": "自己试",
+        "before": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "需提示",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 0,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 0,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "线索",
+    "skill": "分清下降和拒绝",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "outcome": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "next",
+        "help": 1,
+        "phase": "自己试",
+        "before": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "需提示",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 1,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 1,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "线索",
+    "skill": "找到主句的执行者",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "outcome": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "next",
+        "help": 1,
+        "phase": "自己试",
+        "before": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "需提示",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 2,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 2,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "线索",
+    "skill": "读懂被动关系",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "outcome": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "next",
+        "help": 1,
+        "phase": "自己试",
+        "before": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "需提示",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 3,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 3,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "线索",
+    "skill": "找出转折后的结论",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "outcome": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "next",
+        "help": 1,
+        "phase": "自己试",
+        "before": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "需提示",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 4,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 4,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "线索",
+    "skill": "分清作者与他人观点",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "outcome": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "next",
+        "help": 1,
+        "phase": "自己试",
+        "before": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "需提示",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 5,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 5,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "线索",
+    "skill": "找出例外条件",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "outcome": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "next",
+        "help": 1,
+        "phase": "自己试",
+        "before": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "需提示",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 6,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 6,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "线索",
+    "skill": "定位截止时间",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "outcome": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "next",
+        "help": 1,
+        "phase": "自己试",
+        "before": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "需提示",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 7,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 7,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "线索",
+    "skill": "判断结论适用范围",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "outcome": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "next",
+        "help": 1,
+        "phase": "自己试",
+        "before": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "需提示",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 8,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 8,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "线索",
+    "skill": "区分相关与因果",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "outcome": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "next",
+        "help": 1,
+        "phase": "自己试",
+        "before": "需提示"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "需提示",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 9,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 9,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "基础",
+    "skill": "费用由谁承担",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false,
+        "outcome": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 0,
+        "op": "next",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "补基础",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 0,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 0,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 0,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "基础",
+    "skill": "分清下降和拒绝",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": true
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false,
+        "outcome": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 0,
+        "op": "next",
+        "help": 2,
+        "probe": 1,
+        "phase": "自己试",
+        "before": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "补基础",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 1,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 1,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 1,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "基础",
+    "skill": "找到主句的执行者",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false,
+        "outcome": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 0,
+        "op": "next",
+        "help": 2,
+        "probe": 2,
+        "phase": "自己试",
+        "before": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "补基础",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 2,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 2,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 2,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "基础",
+    "skill": "读懂被动关系",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false,
+        "outcome": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 0,
+        "op": "next",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "补基础",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 3,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 3,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 3,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "基础",
+    "skill": "找出转折后的结论",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false,
+        "outcome": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 0,
+        "op": "next",
+        "help": 2,
+        "probe": 1,
+        "phase": "自己试",
+        "before": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "补基础",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 4,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 4,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 4,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "基础",
+    "skill": "分清作者与他人观点",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": true
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": true
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false,
+        "outcome": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 0,
+        "op": "next",
+        "help": 2,
+        "probe": 2,
+        "phase": "自己试",
+        "before": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "补基础",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 5,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 5,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 5,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "基础",
+    "skill": "找出例外条件",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false,
+        "outcome": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 0,
+        "op": "next",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "补基础",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 6,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 6,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 6,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "基础",
+    "skill": "定位截止时间",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 0,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": true
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false,
+        "outcome": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 0,
+        "op": "next",
+        "help": 2,
+        "probe": 1,
+        "phase": "自己试",
+        "before": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "补基础",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 7,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 7,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 7,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 0,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "基础",
+    "skill": "判断结论适用范围",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": true
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false,
+        "outcome": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 0,
+        "op": "next",
+        "help": 2,
+        "probe": 2,
+        "phase": "自己试",
+        "before": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "补基础",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 8,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 8,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 8,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  },
+  {
+    "mode": "基础",
+    "skill": "区分相关与因果",
+    "events": [
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "answer",
+        "help": 0,
+        "phase": "自己试",
+        "before": "未测",
+        "value": 1,
+        "ok": false,
+        "first": true,
+        "outcome": "待定位"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "answer",
+        "help": 1,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 1,
+        "ok": false
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "answer",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "待验证",
+        "value": 0,
+        "ok": false,
+        "outcome": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 1,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 0,
+        "op": "next",
+        "help": 2,
+        "probe": 0,
+        "phase": "自己试",
+        "before": "补基础"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 1,
+        "op": "answer",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "补基础",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767229200000,
+        "i": 9,
+        "scene": 1,
+        "op": "next",
+        "help": 0,
+        "phase": "撤提示",
+        "before": "待验证"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 9,
+        "scene": 2,
+        "op": "shown"
+      },
+      {
+        "version": 1,
+        "at": 1767315600000,
+        "i": 9,
+        "scene": 2,
+        "op": "answer",
+        "help": 0,
+        "phase": "隔日验证",
+        "before": "待验证",
+        "value": 1,
+        "ok": true,
+        "first": true,
+        "outcome": "独立通过"
+      }
+    ]
+  }
+]

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zuno · 一周计划（v2 原型）</title>
+<link rel="icon" href="../../public/reader.svg">
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand"><img src="../../public/reader.svg" alt="Zumi">Zuno <small>Grow at your own pace.</small></div>
+  <span class="proto-tag">v2 流程原型 · 一周计划</span>
+</div></header>
+<main id="app"></main>
+<script>
+const LS = "zuno-v2-diagnostic", LP = "zuno-v2-plan-progress", LR = "zuno-v2-plan-review", LL = "zuno-v2-plan-log";
+let S = null;
+try { S = JSON.parse(localStorage.getItem(LS) || "null"); } catch (e) {}
+const app = document.getElementById("app");
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function read(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
+function write(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+let done = read(LP, {}), reviews = read(LR, {}), log = read(LL, []);
+
+if (!S || !S.hypotheses || !S.hypotheses.length) {
+  app.innerHTML = `<section class="card empty"><h1>还没有诊断结果</h1>
+    <p class="muted">一周计划由个人假设生成，先完成首次诊断。</p>
+    <div class="actions" style="justify-content:center"><a class="btn" href="diagnostic.html">去做首次诊断</a></div></section>`;
+} else {
+  start();
+}
+function daysLeft() {
+  const d = new Date(S.goal.date + "T00:00:00");
+  return isNaN(d) ? "—" : Math.max(0, Math.ceil((d - Date.now()) / 86400000));
+}
+function dayLabel(i) {
+  const d = new Date(); d.setDate(d.getDate() + i);
+  const w = "日一二三四五六"[d.getDay()];
+  return { title: i === 0 ? "今天" : i === 1 ? "明天" : "周" + w, date: (d.getMonth() + 1) + "/" + d.getDate() };
+}
+function t(id, tag, title, mins, steps, hypo, prio = 5) { return { id, tag, title, mins, steps, hypo, prio }; }
+function profile(daily) {
+  return daily <= 15
+    ? { retrieve: 2, teach: 3, transfer: 4, review: 4, migrate: 6, mix: 8, timed: 6, write: 8, probe: 5, exam: 10, wrev: 3, extra: 0 }
+    : { retrieve: 3, teach: 5, transfer: 7, review: 8, migrate: 10, mix: 12, timed: 10, write: 12, probe: 8, exam: 20, wrev: 5, extra: 10 };
+}
+function cycle(h, prefix, m) {
+  return [
+    t(prefix + "-retrieve", "无提示提取", h.kind + "：先做 2 题", m.retrieve,
+      ["不给线索，直接作答", "每题标信心：确定 / 不确定 / 猜", "答错也先提交，解析在后面"], h.id, 8),
+    t(prefix + "-teach", "最小示范", "看 1 个示范，马上撤掉", m.teach,
+      ["只看与本错因相关的一步", "看完立刻关掉示范", "若提取已独立答对，跳过本步"], h.id, 7),
+    t(prefix + "-transfer", "换题独立", "同目标、新情境 2 题", m.transfer,
+      ["换全新句子或文章", "全程无查词、无提示", "结果写入 24h / 72h 复测队列"], h.id, 8)
+  ];
+}
+function reviewTask(r, title, m) {
+  return t(r.id, "复测", title, m.review,
+    ["陌生材料、陌生设问，首次独立作答", "通过：降频，7 天后复查", "未通过：明日改回最小示范，并做错因最小探测"], r.hypo, 9);
+}
+function buildWeek() {
+  const F = S.hypotheses.slice(0, 2), A = F[0], B = F[1] || F[0], R = reviewDefs();
+  const daily = Math.max(5, parseInt(S.goal.minutes, 10) || 30);
+  const days = Math.min(7, Math.max(5, parseInt(S.goal.days, 10) || 7));
+  const m = profile(daily);
+  const rest = days >= 7 ? [] : days === 6 ? [5] : [2, 5];
+  const raw = [
+    [...cycle(A, "d0-a", m)],
+    [reviewTask(R[0], A.kind + "：24h 陌生题复测", m), ...cycle(B, "d1-b", m)],
+    [t("d2-a2", "迁移", A.kind + "：换一篇文章再用一次", m.migrate,
+      ["材料与前两天都不同", "限时 " + m.migrate + " 分钟", "记录耗时与信心"], A.id, 5), reviewTask(R[2], B.kind + "：24h 陌生题复测", m)],
+    [reviewTask(R[1], A.kind + "：72h 陌生题复测", m),
+     t("d3-mix", "交错混合", "旧目标 + 本周目标混排 6 题", m.mix,
+      ["本周两个目标与已独立通过的旧目标混排", "目的是辨认适用条件", "错题回写错因，不直接升级"], A.id, 5)],
+    [reviewTask(R[3], B.kind + "：72h 陌生题复测", m),
+     t("d4-timed", "限时小模块", "仔细阅读 1 篇，" + m.timed + " 分钟", m.timed,
+      ["严格计时，结束即停笔", "记录时间分配与未完成题号", "对照「限时待验」目标"], A.id, 6)],
+    [t("d5-write", "写译", "诊断中的汉译英，按评分要点自改一遍", m.write,
+      ["先不看参考译文自改", "再按主干 / 比较结构 / 搭配 / 语法核对", "状态仍为待评，复核后才入假设"], null, 5),
+     t("d5-probe", "错因探测", "本周主要错因的最小探测 2 题", m.probe,
+      ["只测一个变量：词义、句法或定位", "结果用于支持或作废假设"], A.id, 5)],
+    [t("d6-exam", "限时模块", "仔细阅读 2 篇 + 时间分配记录", m.exam,
+      ["按考场节奏连续完成", "记录每篇用时与信心", "与诊断基线对比，只看本人的变化"], null, 12),
+     t("d6-review", "周回顾", "确认假设变化，重排下周", m.wrev,
+      ["哪条假设被支持，哪条作废", "下周只保留 1–2 个主目标", "保留全部历史版本"], null, 6)]
+  ];
+  const dropped = [], reviewDay = {};
+  let carry = [];
+  const pack = (list) => {
+    let sum = list.reduce((a, b) => a + b.mins, 0);
+    while (sum > daily) {
+      const cand = list.map((x, j) => ({ x, j })).filter(o => o.x.tag !== "复测")
+        .sort((a, b) => (a.x.prio - b.x.prio) || (b.j - a.j))[0];
+      if (!cand) break;
+      dropped.push(cand.x); list.splice(cand.j, 1); sum -= cand.x.mins;
+    }
+    return list;
+  };
+  const week = raw.map((tasks, i) => {
+    let list = [...tasks];
+    if (rest.includes(i)) { carry = carry.concat(list.map(x => Object.assign({}, x, { moved: true }))); return []; }
+    if (carry.length) {
+      list = [...carry.filter(x => x.tag === "复测"), ...list, ...carry.filter(x => x.tag !== "复测")];
+      carry = [];
+    }
+    list = pack(list);
+    const sum = list.reduce((a, b) => a + b.mins, 0);
+    if (daily >= 30 && i < 5 && sum < daily - 5) {
+      const add = Math.min(m.extra, daily - sum);
+      if (add > 0) list.push(t("d" + i + "-extra", "交错复习", "已独立通过目标：低强度回顾", add,
+        ["只取已独立通过的目标", "有陌生题就用陌生题", "错误目标重新进入复测队列"], null, 2));
+    }
+    return list;
+  });
+  if (carry.length) dropped.push(...carry);
+  week.forEach((list, i) => list.forEach(x => { if (x.tag === "复测") reviewDay[x.id] = i; }));
+  return { days: week, dropped, rest, reviewDay, daily, studyDays: days };
+}
+function planNote(p) {
+  const restTxt = p.rest.length ? " · 休息：" + p.rest.map(i => dayLabel(i).title).join("、") : "";
+  const dropTxt = p.dropped.length ? " · 预算未排：" + [...new Set(p.dropped.map(x => x.title))].join("、") : "";
+  return "按每天 " + p.daily + " 分钟、每周 " + p.studyDays + " 天排程" + restTxt + dropTxt;
+}
+function reviewDefs() {
+  const F = S.hypotheses.slice(0, 2), A = F[0], B = F[1] || F[0];
+  return [
+    { id: "a24", hypo: A.id, name: A.kind + " · 24h", day: 1 },
+    { id: "a72", hypo: A.id, name: A.kind + " · 72h", day: 3 },
+    { id: "b24", hypo: B.id, name: B.kind + " · 24h", day: 2 },
+    { id: "b72", hypo: B.id, name: B.kind + " · 72h", day: 4 },
+    { id: "a7d", hypo: A.id, name: A.kind + " · 7d", day: 7 },
+    { id: "b7d", hypo: B.id, name: B.kind + " · 7d", day: 7 }
+  ];
+}
+function start() {
+  const F = S.hypotheses.slice(0, 2), plan = buildWeek(), week = plan.days, R = reviewDefs();
+  const total = week.reduce((a, ts) => a + ts.reduce((x, y) => x + y.mins, 0), 0);
+  app.innerHTML = `
+  <section class="card">
+    <h1>这一周，只追 ${F.length} 个缺口</h1>
+    <p class="muted small">计划由个人假设生成；复测结果会改任务，也会改假设。题量只作过程记录，掌握看隔日陌生题。</p>
+    <div class="grid3" style="margin-top:14px">
+      <div class="stat"><b>${daysLeft()}</b><span>距考试天数（${S.goal.date}）</span></div>
+      <div class="stat"><b>${S.goal.target}</b><span>目标分 · 每天 ${S.goal.minutes} 分钟 · 每周 ${S.goal.days} 天</span></div>
+      <div class="stat"><b>${total}<span style="font-size:14px"> 分钟</span></b><span>本周计划总时长</span></div>
+    </div>
+    <div class="actions"><a class="btn ghost" href="diagnostic.html">← 返回诊断</a><span class="spacer"></span>
+      <button class="btn ghost" onclick="exportPlan()">导出计划 JSON</button></div>
+  </section>
+  ${F.map((h, i) => `<section class="card"><div class="top" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+      <span class="tag">主目标 ${i + 1}</span><span class="tag gray">${h.kind}</span><span class="tag warn">待验证</span></div>
+    <h2 style="margin-top:10px">${h.title}</h2>
+    <details><summary>为什么这周练这个</summary>
+      <ul class="small">${h.evidence.map(e => `<li>${esc(e)}</li>`).join("")}</ul>
+      <p class="small"><b>可证伪指标：</b>${h.metric}</p>
+      <p class="small"><b>任务类型：</b>${h.task}</p></details></section>`).join("")}
+  <section class="card"><h2>7 天任务</h2>
+    <p class="muted small">${planNote(plan)}。展开任务看步骤；完成后可标记。每天先无提示提取，需要帮助时再看示范。</p>
+    <div class="week">${week.map((tasks, i) => {
+      const d = dayLabel(i);
+      return `<div class="day ${i === 0 ? "today" : ""} ${!tasks.length ? "rest" : ""}"><h3>${d.title}</h3><div class="date">${d.date} · ${tasks.length ? tasks.reduce((a, b) => a + b.mins, 0) + " 分钟" : "休息"}</div>
+        ${tasks.map(x => `<details class="${done[x.id] ? "done" : ""}" id="task-${x.id}">
+          <summary><span class="mins">${x.mins}′</span><span class="tag ${x.tag === "复测" ? "warn" : ""}">${x.tag}</span> ${x.moved ? '<span class="tag gray">顺延</span> ' : ""}${x.title}${done[x.id] ? " ✓" : ""}</summary>
+          <ol>${x.steps.map(s => `<li>${s}</li>`).join("")}</ol>
+          <button class="btn ghost" onclick="toggleDone('${x.id}')">${done[x.id] ? "取消完成" : "标记完成"}</button>
+        </details>`).join("")}</div>`;
+    }).join("")}</div></section>
+  <section class="card"><h2>复测队列与计划修订</h2>
+    <p class="muted small">下面的按钮模拟复测结果，用来看计划如何变化；正式版由真实作答触发。</p>
+    <table><thead><tr><th>复测</th><th>到期</th><th>通过条件</th><th>结果</th></tr></thead><tbody>
+      ${R.map(r => `<tr><td>${r.name}</td><td>${r.day === 7 ? "下周" : plan.reviewDay[r.id] === undefined ? dayLabel(r.day).title : dayLabel(plan.reviewDay[r.id]).title + (plan.reviewDay[r.id] !== r.day ? "（顺延）" : "")}</td>
+        <td class="small">陌生材料首次独立答对，无查词、无提示</td>
+        <td id="rv-${r.id}">${reviewCell(r)}</td></tr>`).join("")}
+    </tbody></table>
+    <div id="logbox">${logHtml()}</div></section>
+  <p class="footer-note">原型数据保存在本机浏览器；示例假设来自诊断页的作答或演示数据。</p>`;
+}
+function reviewCell(r) {
+  const v = reviews[r.id];
+  if (v === "pass") return `<span class="tag ok">已通过 · 降频</span> <button class="btn text" onclick="setReview('${r.id}',null)">重置</button>`;
+  if (v === "fail") return `<span class="tag warn">未通过 · 回到示范</span> <button class="btn text" onclick="setReview('${r.id}',null)">重置</button>`;
+  return `<button class="btn ghost" onclick="setReview('${r.id}','pass')">模拟通过</button><button class="btn ghost" onclick="setReview('${r.id}','fail')">模拟未通过</button>`;
+}
+function logHtml() {
+  if (!log.length) return "";
+  return `<h3 style="margin-top:18px">修订记录</h3><ul class="log">${log.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
+}
+function setReview(id, v) {
+  const r = reviewDefs().find(x => x.id === id);
+  if (v) reviews[id] = v; else delete reviews[id];
+  if (v === "pass") log.unshift(`${r.name} 复测通过：目标降频，7 天后用陌生题复查；关联假设记一次支持证据。`);
+  if (v === "fail") log.unshift(`${r.name} 复测未通过：明日该目标改回最小示范，先做一次错因最小探测；关联假设保持待验证。`);
+  write(LR, reviews); write(LL, log.slice(0, 20)); log = log.slice(0, 20);
+  document.getElementById("rv-" + id).innerHTML = reviewCell(r);
+  document.getElementById("logbox").innerHTML = logHtml();
+}
+function toggleDone(id) { done[id] = !done[id]; if (!done[id]) delete done[id]; write(LP, done); start(); }
+function exportPlan() {
+  const plan = buildWeek();
+  const data = { exportedAt: new Date().toISOString(), goal: S.goal, hypotheses: S.hypotheses,
+    week: plan.days, dropped: plan.dropped, reviews, revisionLog: log };
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "zuno-week-plan.json"; a.click();
+  URL.revokeObjectURL(a.href);
+}
+</script>
+</body>
+</html>

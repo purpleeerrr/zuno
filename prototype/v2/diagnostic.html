@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zuno · 首次诊断（v2 原型）</title>
+<link rel="icon" href="../../public/reader.svg">
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand"><img src="../../public/reader.svg" alt="Zumi">Zuno <small>Grow at your own pace.</small></div>
+  <span class="proto-tag">v2 流程原型 · 首次诊断</span>
+</div></header>
+<main>
+  <div class="steps" id="steps"></div>
+  <div id="app"></div>
+  <p class="footer-note">数据只保存在本机浏览器；示例题均为自编，不推算四级报道分；听写用合成语音演示，正式版使用真题原声。</p>
+</main>
+<script>
+const LS = "zuno-v2-diagnostic";
+const STEP_NAMES = ["目标", "词汇", "阅读", "听力", "写译", "假设"];
+const LISTEN_SENTENCE = "Regular review helps students remember new words for a longer time.";
+
+const VOCAB = [
+  { s: "The scholarship will <b>cover</b> the cost of her textbooks.", w: "cover", o: ["承担（费用）", "覆盖", "报道", "封面"], a: 0 },
+  { s: "We need to <b>address</b> the problem before it grows.", w: "address", o: ["地址", "处理、应对", "演讲", "称呼"], a: 1 },
+  { s: "The team proposed a <b>novel</b> approach to the problem.", w: "novel", o: ["小说", "奇怪的", "新颖的", "复杂的"], a: 2 },
+  { s: "The hotel will <b>charge</b> guests for extra towels.", w: "charge", o: ["负责", "充电", "指控", "收费"], a: 3 },
+  { s: "Poor weather may <b>account</b> for the low attendance.", w: "account", o: ["解释……的原因", "账户", "描述", "计算"], a: 0 },
+  { s: "She could not <b>figure</b> out why the device stopped.", w: "figure", o: ["数字", "人物", "弄清楚", "身材"], a: 2 }
+];
+
+const PASSAGE = [
+  ["S1", "Many students believe that studying for hours without a break is a sign of effort."],
+  ["S2", "Yet a small experiment at a language school suggests that the way study time is divided may matter as much as its length."],
+  ["S3", "Two groups of learners were given the same list of forty unfamiliar words and the same total of thirty minutes."],
+  ["S4", "One group studied the list in a single session, while the other divided the time into three shorter sessions spread over three days."],
+  ["S5", "A week later, both groups were asked to use the words in new sentences rather than to recognise them in the original list."],
+  ["S6", "The second group produced more correct sentences, and they also reported greater confidence when facing unfamiliar contexts."],
+  ["S7", "The result does not show that long study sessions are useless; it shows that when practice is distributed, learners are more likely to retrieve words without support."],
+  ["S8", "For learners with limited time, dividing practice into smaller, repeated attempts may therefore be a more realistic plan than occasional intensive study."]
+];
+const READING = [
+  { q: "According to the passage, how did the two groups differ?",
+    o: ["They studied different word lists.", "They had different amounts of total study time.", "They divided the same study time in different ways.", "They were tested on different days."], a: 2 },
+  { q: "What can be inferred from the experiment?",
+    o: ["Intensive study never improves vocabulary.", "Distributed practice may help learners use words in new situations.", "Confidence guarantees correct answers in any test.", "Three days is the perfect interval for every learner."], a: 1 },
+  { q: "Which sentence is closest in meaning to S7?",
+    o: ["Long study sessions should be abandoned completely.", "Retrieval without help is more likely when practice is spread out.", "Learners should only study words they already know.", "Confidence matters more than practice."], a: 1 }
+];
+
+function blank() {
+  return {
+    goal: { date: "2027-06-12", target: "425", minutes: "30", days: "6" },
+    vocab: {}, reading: { answers: {}, conf: {}, evidence: "", left: 480, overtime: false },
+    listening: { text: "", accuracy: null }, writing: { translation: "" },
+    hypotheses: [], createdAt: null, step: 0
+  };
+}
+let S = blank();
+try { const raw = localStorage.getItem(LS); if (raw) S = Object.assign(blank(), JSON.parse(raw)); } catch (e) {}
+let step = Number.isInteger(S.step) && S.step >= 0 && S.step <= 5 ? S.step : 0;
+if (step === 5 && !S.hypotheses.length) step = 0;
+let timerId = null;
+
+function save() { S.step = step; try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} }
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function daysLeft() {
+  const d = new Date(S.goal.date + "T00:00:00");
+  if (isNaN(d)) return "—";
+  return Math.max(0, Math.ceil((d - Date.now()) / 86400000));
+}
+function radio(name, val, cur, label) {
+  return `<label class="${cur === val ? "sel" : ""}"><input type="radio" name="${name}" value="${val}" ${cur === val ? "checked" : ""} onchange="goalSet('${name}','${val}',this)">${label}</label>`;
+}
+function goalSet(name, val, el) {
+  S.goal[name] = val; save();
+  el.closest(".choices").querySelectorAll("label").forEach(l => l.classList.remove("sel"));
+  el.closest("label").classList.add("sel");
+}
+function drawSteps() {
+  document.getElementById("steps").innerHTML = STEP_NAMES.map((n, i) =>
+    `<span class="${i === step ? "on" : i < step ? "done" : ""}">${i + 1} ${n}</span>`).join("");
+}
+function nav(opts) {
+  return `<div class="actions">
+    ${step > 0 && !opts.hideBack ? '<button class="btn ghost" onclick="go(' + (step - 1) + ')">上一步</button>' : '<span class="spacer"></span>'}
+    <span class="spacer"></span>
+    ${opts.next === false ? "" : `<button class="btn" id="nextBtn" onclick="next()">${opts.label || "下一步"}</button>`}
+  </div>`;
+}
+function go(i) {
+  stopTimer(); step = i; save(); render();
+  window.scrollTo({ top: 0 });
+}
+function render() {
+  drawSteps();
+  const app = document.getElementById("app");
+  if (step === 0) app.innerHTML = viewGoal();
+  if (step === 1) app.innerHTML = viewVocab();
+  if (step === 2) { app.innerHTML = viewReading(); startTimer(); }
+  if (step === 3) app.innerHTML = viewListening();
+  if (step === 4) app.innerHTML = viewWriting();
+  if (step === 5) app.innerHTML = viewResult();
+}
+function next() {
+  if (step === 1 && Object.keys(S.vocab).length < VOCAB.length) return toast("还有词汇题未作答");
+  if (step === 2) {
+    if (Object.keys(S.reading.answers).length < READING.length || !S.reading.evidence)
+      return toast("请完成 3 道阅读题和依据句选择");
+  }
+  if (step === 3 && S.listening.accuracy === null) return toast("请先提交一次听写");
+  if (step === 4) { S.createdAt = Date.now(); S.hypotheses = buildHypotheses(); save(); }
+  go(step + 1);
+}
+function toast(msg) {
+  let t = document.getElementById("toast");
+  if (!t) { t = document.createElement("p"); t.id = "toast"; t.className = "note"; }
+  t.textContent = msg;
+  document.getElementById("app").prepend(t);
+  setTimeout(() => t.remove(), 2600);
+}
+
+/* 目标 */
+function viewGoal() {
+  return `<section class="card">
+    <h1>先定目标，再测起点</h1>
+    <p class="muted">诊断约 30–40 分钟，可分两次做完；中途退出会保留已完成部分。</p>
+    <div class="field"><label for="gdate">考试日期</label>
+      <input id="gdate" type="date" value="${S.goal.date}" onchange="S.goal.date=this.value;save()"></div>
+    <div class="field"><span class="label">目标分</span><div class="choices">
+      ${radio("target", "425", S.goal.target, "425 过线")}${radio("target", "500", S.goal.target, "500")}${radio("target", "550", S.goal.target, "550")}</div></div>
+    <div class="field"><span class="label">每天可用时间</span><div class="choices">
+      ${radio("minutes", "15", S.goal.minutes, "15 分钟")}${radio("minutes", "30", S.goal.minutes, "30 分钟")}${radio("minutes", "45", S.goal.minutes, "45 分钟")}</div></div>
+    <div class="field"><span class="label">每周可学天数</span><div class="choices">
+      ${radio("days", "5", S.goal.days, "5 天")}${radio("days", "6", S.goal.days, "6 天")}${radio("days", "7", S.goal.days, "7 天")}</div></div>
+    <p class="note small">距考试约 <b>${daysLeft()}</b> 天。计划按「考试权重 × 可修复缺口 × 你的时间」排序，目标分只影响节奏，不生成达分承诺。</p>
+    ${nav({ label: "开始词汇诊断" })}
+    <div class="actions"><button class="btn text" onclick="demo()">直接看演示数据 →</button></div>
+  </section>`;
+}
+
+/* 词汇 */
+function viewVocab() {
+  return `<section class="card"><h1>词汇：句子里的意思</h1>
+    <p class="muted small">每题选出划线词在这句话里的意思，再标一下把握。正式版会分「识义 / 句中义 / 产出」三层，本页演示句中义。</p>
+    ${VOCAB.map((v, i) => {
+      const st = S.vocab[i] || {};
+      return `<div class="qblock"><p class="en">${i + 1}. ${v.s}</p>
+      <div class="opts">${v.o.map((o, j) =>
+        `<button class="opt ${st.choice === j ? "sel" : ""}" onclick="vocabPick(${i},${j},this)"><span class="k">${"ABCD"[j]}</span><span>${o}</span></button>`).join("")}</div>
+      <div class="choices small" data-conf="${i}">${["确定", "不确定", "猜的"].map(c =>
+        `<label class="${st.conf === c ? "sel" : ""}"><input type="radio" name="vc${i}" ${st.conf === c ? "checked" : ""} onchange="vocabConf(${i},'${c}',this)">${c}</label>`).join("")}</div>
+      </div>`;
+    }).join("")}
+    ${nav({})}</section>`;
+}
+function vocabPick(i, j, el) {
+  const st = S.vocab[i] || {}; st.choice = j; if (!st.conf) st.conf = "不确定";
+  S.vocab[i] = st; save();
+  el.parentElement.querySelectorAll(".opt").forEach(b => b.classList.remove("sel"));
+  el.classList.add("sel");
+  const conf = document.querySelector(`[data-conf="${i}"]`);
+  conf.querySelectorAll("label").forEach(l => l.classList.toggle("sel", l.textContent.trim() === st.conf));
+  conf.querySelectorAll("input").forEach(inp => inp.checked = inp.parentElement.textContent.trim() === st.conf);
+}
+function vocabConf(i, c, el) {
+  const st = S.vocab[i] || {}; st.conf = c; S.vocab[i] = st; save();
+  el.closest(".choices").querySelectorAll("label").forEach(l => l.classList.remove("sel"));
+  el.closest("label").classList.add("sel");
+}
+
+/* 阅读 */
+function fmt(s) { return String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); }
+function viewReading() {
+  return `<section class="card"><h1>限时仔细阅读</h1>
+    <p class="muted small">建议 8 分钟。先独立作答；超时可以做完，系统会记录。</p>
+    <p>剩余时间 <span class="timer ${S.reading.overtime ? "over" : ""}" id="rtime">${S.reading.overtime ? "已超时" : fmt(S.reading.left)}</span></p>
+    <div class="passage en">${PASSAGE.map(([id, t]) => `<p><span class="sid">${id}</span>${t}</p>`).join("")}</div>
+    ${READING.map((q, i) => `<div class="qblock"><p class="en"><b>Q${i + 1}.</b> ${q.q}</p>
+      <div class="opts">${q.o.map((o, j) => `<button class="opt ${S.reading.answers[i] === j ? "sel" : ""}" onclick="rPick(${i},${j},this)"><span class="k">${"ABCD"[j]}</span><span class="en">${o}</span></button>`).join("")}</div>
+      <div class="choices small" data-rconf="${i}">${["确定", "不确定", "猜的"].map(c =>
+        `<label class="${S.reading.conf[i] === c ? "sel" : ""}"><input type="radio" name="rc${i}" ${S.reading.conf[i] === c ? "checked" : ""} onchange="rConf(${i},'${c}',this)">${c}</label>`).join("")}</div>
+    </div>`).join("")}
+    <div class="qblock"><span class="label">Q1 的依据句是哪一句？</span>
+      <select onchange="S.reading.evidence=this.value;save()">
+        <option value="">请选择</option>
+        ${PASSAGE.map(([id]) => `<option value="${id}" ${S.reading.evidence === id ? "selected" : ""}>${id}</option>`).join("")}
+      </select></div>
+    ${nav({ label: "进入听力抽样" })}</section>`;
+}
+function rPick(i, j, el) {
+  S.reading.answers[i] = j; if (!S.reading.conf[i]) S.reading.conf[i] = "不确定"; save();
+  el.parentElement.querySelectorAll(".opt").forEach(b => b.classList.remove("sel"));
+  el.classList.add("sel");
+  const conf = document.querySelector(`[data-rconf="${i}"]`);
+  conf.querySelectorAll("label").forEach(l => l.classList.toggle("sel", l.textContent.trim() === S.reading.conf[i]));
+  conf.querySelectorAll("input").forEach(inp => inp.checked = inp.parentElement.textContent.trim() === S.reading.conf[i]);
+}
+function rConf(i, c, el) { S.reading.conf[i] = c; save();
+  el.closest(".choices").querySelectorAll("label").forEach(l => l.classList.remove("sel"));
+  el.closest("label").classList.add("sel"); }
+function startTimer() {
+  stopTimer();
+  if (S.reading.left <= 0) return;
+  timerId = setInterval(() => {
+    S.reading.left--;
+    const el = document.getElementById("rtime");
+    if (S.reading.left <= 0) {
+      S.reading.overtime = true; S.reading.left = 0;
+      if (el) { el.textContent = "已超时"; el.classList.add("over"); }
+      stopTimer();
+    } else if (el) el.textContent = fmt(S.reading.left);
+    if (S.reading.left % 10 === 0) save();
+  }, 1000);
+}
+function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } save(); }
+
+/* 听力 */
+function viewListening() {
+  return `<section class="card"><h1>听力：短句听写</h1>
+    <p class="muted small">播放后把听到的英文写下来。这里用合成语音演示流程，辨音与拼写会分开记录。</p>
+    <div class="actions"><button class="btn ghost" onclick="speak(0.85)">▶ 正常语速</button>
+      <button class="btn ghost" onclick="speak(0.6)">▶ 较慢语速</button></div>
+    <div class="field"><label for="dict">你的听写</label>
+      <textarea id="dict" class="en" oninput="S.listening.text=this.value;S.listening.accuracy=null;save()" placeholder="Type what you hear...">${esc(S.listening.text)}</textarea></div>
+    <div class="actions"><button class="btn" onclick="gradeDictation()">提交听写</button></div>
+    <div id="dictResult">${S.listening.accuracy === null ? "" : dictResultHtml()}</div>
+    ${nav({})}</section>`;
+}
+function speak(rate) {
+  if (!("speechSynthesis" in window)) return toast("当前浏览器不支持语音播放，请手动输入一句听写后提交");
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(LISTEN_SENTENCE);
+  u.lang = "en-US"; u.rate = rate; speechSynthesis.speak(u);
+}
+function words(s) { return s.toLowerCase().replace(/[^a-z0-9' ]/g, " ").split(/\s+/).filter(Boolean); }
+function lcs(a, b) {
+  const m = a.length, n = b.length, dp = Array.from({ length: m + 1 }, () => Array(n + 1).fill(0));
+  for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++)
+    dp[i][j] = a[i - 1] === b[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
+  return dp[m][n];
+}
+function gradeDictation() {
+  const target = words(LISTEN_SENTENCE), got = words(S.listening.text);
+  if (!got.length) return toast("先写下你听到的内容");
+  S.listening.accuracy = Math.round(100 * lcs(target, got) / target.length); save();
+  document.getElementById("dictResult").innerHTML = dictResultHtml();
+}
+function dictResultHtml() {
+  return `<p class="note small">词级匹配 <b>${S.listening.accuracy}%</b>。原句：<span class="en">${LISTEN_SENTENCE}</span><br>这个结果只说明本次听写表现，是否构成缺口由后续抽样再确认。</p>`;
+}
+
+/* 写译 */
+function viewWriting() {
+  return `<section class="card"><h1>写译抽样</h1>
+    <p class="muted small">把下面的中文译成英文。写译在原型里不自动评分，状态为「待评」；正式版按评分要点复核后才进入个人假设。</p>
+    <p class="note">越来越多的人开始意识到，规律复习比临时突击更有效。</p>
+    <div class="field"><label for="trans">你的译文</label>
+      <textarea id="trans" class="en" oninput="S.writing.translation=this.value;save()" placeholder="Write your translation...">${esc(S.writing.translation)}</textarea></div>
+    <details><summary>评分要点（提交后由评阅者核对）</summary>
+      <ul class="small"><li>主干完整：越来越多的人 / 意识到 / 规律复习更有效</li>
+      <li>比较结构：more effective than ...</li>
+        <li>搭配：regular review / spaced review；cramming</li>
+        <li>语法：主谓一致、时态、单复数</li></ul></details>
+    ${nav({ label: "生成个人假设" })}</section>`;
+}
+
+/* 假设 */
+function buildHypotheses() {
+  const out = [];
+  const vc = VOCAB.filter((v, i) => S.vocab[i] && S.vocab[i].choice === v.a).length;
+  const highWrong = [];
+  VOCAB.forEach((v, i) => { const st = S.vocab[i]; if (st && st.conf === "确定" && st.choice !== v.a) highWrong.push(v.w); });
+  READING.forEach((q, i) => { if (S.reading.conf[i] === "确定" && S.reading.answers[i] !== q.a) highWrong.push("阅读 Q" + (i + 1)); });
+
+  const rOK = i => S.reading.answers[i] === READING[i].a;
+  const evidenceOK = S.reading.evidence === "S4";
+  if (vc <= 3) out.push({ id: "vocab", kind: "词汇句中义", weight: 60 + (VOCAB.length - vc) * 4,
+    title: "句中词义可能是基础缺口",
+    evidence: [`词汇 6 题答对 ${vc} 题`, "错误若集中在熟词僻义，阅读与写译都会受影响"],
+    metric: "下周 6 个陌生句中，句中义选择 ≥5 题正确则支持；若词汇全对而长句题仍错，改查句法。",
+    task: "句中义提取 + 换句迁移" });
+  if (!rOK(0) || !evidenceOK) out.push({ id: "locate", kind: "定位与依据", weight: 85,
+    title: "失分可能发生在定位与依据确认",
+    evidence: [`Q1 作答${rOK(0) ? "正确" : "错误"}，依据句选择${evidenceOK ? "正确" : "错误"}（S4 描述两组的时间分配）`],
+    metric: "下周 3 道陌生细节题中，若答案正确但依据句选错 ≥2 次，说明仍在凭印象作答。",
+    task: "先定位再作答 + 依据句指认" });
+  if (!rOK(2)) out.push({ id: "syntax", kind: "句法切分", weight: rOK(0) && evidenceOK ? 80 : 65,
+    title: "长句改写题提示句法切分缺口",
+    evidence: [`Q3 作答错误，信心为「${S.reading.conf[2] || "未标"}」`, "Q1 与依据句用于排除定位因素"],
+    metric: "下周 3 道陌生句法题中，若错误主要在词义或定位，本假设作废。",
+    task: "句子切分小示范 → 撤提示换句" });
+  if (!rOK(1)) out.push({ id: "infer", kind: "推理边界", weight: 70,
+    title: "推断题可能把「可能」读成「一定」",
+    evidence: [`Q2 作答错误；干扰项含 never / guarantees / perfect 等绝对化表述`],
+    metric: "下周 4 道推断题中，绝对化选项再错 ≥2 次则支持；否则回到词汇或句法排查。",
+    task: "选项边界对照 + 新题独立验证" });
+  if (S.listening.accuracy !== null && S.listening.accuracy < 70) out.push({ id: "listen", kind: "听力辨音", weight: 70,
+    title: "短句听写完整度偏低",
+    evidence: [`本次词级匹配 ${S.listening.accuracy}%`],
+    metric: "换 2 句陌生材料仍低于 70%，再区分辨音与拼写；达到则不占本周主任务。",
+    task: "短句听写 + 跟读比对" });
+  if (S.reading.overtime) out.push({ id: "time", kind: "时间分配", weight: 50,
+    title: "单篇阅读超出建议时间",
+    evidence: ["8 分钟限时内未完成作答"],
+    metric: "下周限时模块中，若正确率保持且用时进入 8 分钟内，此假设关闭。",
+    task: "限时模块 + 分段计时" });
+  if (highWrong.length) out.push({ id: "calib", kind: "稳定误解", weight: 55,
+    title: "存在高信心错题，需要优先澄清",
+    evidence: ["高信心错误：" + highWrong.join("、")],
+    metric: "同名目标隔天陌生题仍高信心答错，则安排一次最小示范并追查误解来源。",
+    task: "依据追问 + 隔日再测" });
+  out.sort((a, b) => b.weight - a.weight);
+  const top = out.slice(0, 3);
+  if (!top.length) top.push({ id: "mixed", kind: "限时综合", weight: 10,
+    title: "本次客观题未暴露明显缺口",
+    evidence: ["词汇、阅读与听写均达到原型阈值"],
+    metric: "用一套更难的限时模块复验；出现新错因再建假设。",
+    task: "限时综合模块 + 写译评阅" });
+  return top;
+}
+function viewResult() {
+  const H = S.hypotheses.length ? S.hypotheses : buildHypotheses();
+  S.hypotheses = H; save();
+  return `<section class="card"><h1>你的个人假设（最多 3 条）</h1>
+    <p class="muted small">每条都带证据和可证伪指标。下周新证据与假设冲突时，先改假设，再改任务。</p>
+    ${H.map((h, i) => `<div class="hypo"><div class="top"><span class="tag">假设 ${i + 1}</span><span class="tag gray">${h.kind}</span><span class="tag warn">待验证</span></div>
+      <h3 style="margin-top:10px">${h.title}</h3>
+      <details open><summary>证据</summary><ul class="small">${h.evidence.map(e => `<li>${e}</li>`).join("")}</ul></details>
+      <p class="small"><b>可证伪指标：</b>${h.metric}</p>
+      <p class="small"><b>对应任务：</b>${h.task}</p></div>`).join("")}
+    <p class="note small">写译状态：待评。评分要点复核前，不进入假设与计划。</p>
+    <div class="actions"><button class="btn ghost" onclick="go(4)">上一步</button><span class="spacer"></span>
+      <a class="btn" href="plan.html" style="display:inline-flex;align-items:center;text-decoration:none">生成一周计划 →</a></div>
+    <div class="actions"><button class="btn text" onclick="resetAll()">清空并重新诊断</button></div>
+  </section>`;
+}
+function resetAll() { S = blank(); save(); go(0); }
+function demo() {
+  S = blank();
+  S.vocab = { 0: { choice: 0, conf: "确定" }, 1: { choice: 3, conf: "确定" }, 2: { choice: 2, conf: "确定" },
+    3: { choice: 1, conf: "不确定" }, 4: { choice: 1, conf: "确定" }, 5: { choice: 2, conf: "不确定" } };
+  S.reading = { answers: { 0: 2, 1: 0, 2: 0 }, conf: { 0: "确定", 1: "确定", 2: "确定" },
+    evidence: "S4", left: 0, overtime: true };
+  S.listening = { text: "Regular review help student remember new word for longer time.", accuracy: 55 };
+  S.writing = { translation: "More and more people realize regular review is better." };
+  S.createdAt = Date.now(); S.hypotheses = buildHypotheses(); save();
+  go(5);
+}
+render();
+</script>
+</body>
+</html>

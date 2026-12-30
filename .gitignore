@@ -1,0 +1,15 @@
+# 依赖与系统文件
+node_modules/
+.DS_Store
+__pycache__/
+
+# 个人学习存档、备份与部署凭据（不进入仓库）
+progress.json*
+private/study.json*
+private/backups/
+private/feedback/
+release/.zuno-admin-token
+release/内测上线信息.md
+release/Zuno-worker/.wrangler/
+
+# 题库资产在 private/ 与 research/ 中，随仓库分发

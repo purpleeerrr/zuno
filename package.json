@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "bank:check": "node checks/bank.mjs",
+    "worker:build": "python3 release/build_cloudflare.py",
+    "worker:dev": "cd release/Zuno-worker && wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

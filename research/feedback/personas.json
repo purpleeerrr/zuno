@@ -1,0 +1,418 @@
+{
+  "simulated": true,
+  "date": "2026-12-24",
+  "personas": [
+    {
+      "name": "p1-newcomer",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "label": "390px 首屏无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth <= innerWidth"
+        },
+        {
+          "label": "首屏只有一个主行动",
+          "pass": true,
+          "detail": "主按钮数量=1（可跳过基础检查）"
+        },
+        {
+          "label": "任务区无解释性小字",
+          "pass": true,
+          "detail": "计数 0"
+        },
+        {
+          "label": "移动端固定底栏存在",
+          "pass": true,
+          "detail": "底栏入口 4"
+        },
+        {
+          "label": "掌握度可一步查看证据",
+          "pass": true,
+          "detail": "10 条目标"
+        },
+        {
+          "label": "词表可按页溯源",
+          "pass": true,
+          "detail": "39 个词条"
+        },
+        {
+          "label": "只看不学不产生学习证据",
+          "pass": true,
+          "detail": "events=0 growth.log=0 results=0"
+        },
+        {
+          "label": "控制台 0 报错",
+          "pass": true,
+          "detail": "0"
+        }
+      ],
+      "errors": [],
+      "screenshots": [
+        "persona-p1-newcomer-first.png"
+      ]
+    },
+    {
+      "name": "p2-struggler",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "label": "基础检查与直接前测均可用",
+          "pass": true,
+          "detail": "能直接前测"
+        },
+        {
+          "label": "低分前测进入练弱项",
+          "pass": true,
+          "detail": "前测 2/10"
+        },
+        {
+          "label": "答错有文字回应与高亮线索",
+          "pass": true,
+          "detail": "文案出现"
+        },
+        {
+          "label": "答错与暂停不升级独立通过",
+          "pass": true,
+          "detail": "独立通过=0"
+        },
+        {
+          "label": "查词加词可撤销",
+          "pass": true,
+          "detail": "pin → unpin 恢复"
+        },
+        {
+          "label": "查词不升级独立通过",
+          "pass": true,
+          "detail": "first=0"
+        },
+        {
+          "label": "控制台 0 报错",
+          "pass": true,
+          "detail": "0"
+        }
+      ],
+      "errors": [],
+      "screenshots": [
+        "persona-p2-struggler-state.png"
+      ]
+    },
+    {
+      "name": "p3-midway",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "label": "中等前测进入 7 天路径",
+          "pass": true,
+          "detail": "前测 6/10"
+        },
+        {
+          "label": "两首页掌握度一致",
+          "pass": true,
+          "detail": "逐字相同"
+        },
+        {
+          "label": "撤提示后隔日可独立通过",
+          "pass": true,
+          "detail": "首次独立通过=2"
+        },
+        {
+          "label": "第 7 天复测卷不重叠",
+          "pass": true,
+          "detail": "前测 202506-1-1,202312-1-0 / 复测 202312-3-0,202412-1-1"
+        },
+        {
+          "label": "复测 10/10 达到 +2 目标",
+          "pass": true,
+          "detail": "score=10"
+        },
+        {
+          "label": "控制台 0 报错",
+          "pass": true,
+          "detail": "0"
+        }
+      ],
+      "errors": [],
+      "screenshots": [
+        "persona-p3-midway-day2.png"
+      ]
+    },
+    {
+      "name": "p4-high",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "label": "前测 ≥8 自动换难卷",
+          "pass": true,
+          "detail": "needHard=true"
+        },
+        {
+          "label": "难卷高分标记为量程上限",
+          "pass": true,
+          "detail": "ceiling=true"
+        },
+        {
+          "label": "高分用户有可读的进阶提示",
+          "pass": true,
+          "detail": "面板含「难卷上限」"
+        },
+        {
+          "label": "掌握度面板给出高分下一步动作",
+          "pass": true,
+          "detail": "已到难卷上限 换一套新卷 →"
+        },
+        {
+          "label": "面板换卷按钮可点",
+          "pass": true,
+          "detail": "button[data-c=again]"
+        },
+        {
+          "label": "换卷后进入新一卷起点",
+          "pass": true,
+          "detail": "显示新卷起点与开始按钮"
+        },
+        {
+          "label": "控制台 0 报错",
+          "pass": true,
+          "detail": "0"
+        }
+      ],
+      "errors": [],
+      "screenshots": [
+        "persona-p4-high-ceiling.png",
+        "persona-p4-high-newround.png"
+      ]
+    },
+    {
+      "name": "v2-all-wrong",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "label": "个人假设 ≤3 条",
+          "pass": true,
+          "detail": "生成 3 条"
+        },
+        {
+          "label": "每条带证据与可证伪指标",
+          "pass": true,
+          "detail": "含证据/指标/写译待评"
+        },
+        {
+          "label": "低分画像命中词汇缺口假设",
+          "pass": true,
+          "detail": "含词汇句中义"
+        },
+        {
+          "label": "生成 7 天计划",
+          "pass": true,
+          "detail": "7 天"
+        },
+        {
+          "label": "复测队列含 24h/72h/7d",
+          "pass": true,
+          "detail": "6 行"
+        },
+        {
+          "label": "复测失败生成修订记录",
+          "pass": true,
+          "detail": "定位与依据 · 24h 复测未通过：明日该目标改回最小示范，先做一次错因最小探测；关联假设保持待验证。"
+        },
+        {
+          "label": "控制台 0 报错",
+          "pass": true,
+          "detail": "0"
+        }
+      ],
+      "errors": [],
+      "screenshots": [
+        "persona-v2-all-wrong-goal.png",
+        "persona-v2-all-wrong-plan.png"
+      ]
+    },
+    {
+      "name": "v2-high-conflict",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "label": "个人假设 ≤3 条",
+          "pass": true,
+          "detail": "生成 3 条"
+        },
+        {
+          "label": "每条带证据与可证伪指标",
+          "pass": true,
+          "detail": "含证据/指标/写译待评"
+        },
+        {
+          "label": "高信心错题进入稳定误解",
+          "pass": true,
+          "detail": "含稳定误解"
+        },
+        {
+          "label": "生成 7 天计划",
+          "pass": true,
+          "detail": "7 天"
+        },
+        {
+          "label": "复测队列含 24h/72h/7d",
+          "pass": true,
+          "detail": "6 行"
+        },
+        {
+          "label": "复测失败生成修订记录",
+          "pass": true,
+          "detail": "句法切分 · 24h 复测未通过：明日该目标改回最小示范，先做一次错因最小探测；关联假设保持待验证。"
+        },
+        {
+          "label": "控制台 0 报错",
+          "pass": true,
+          "detail": "0"
+        }
+      ],
+      "errors": [],
+      "screenshots": [
+        "persona-v2-high-conflict-goal.png",
+        "persona-v2-high-conflict-plan.png"
+      ]
+    },
+    {
+      "name": "v2-all-right",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "label": "个人假设 ≤3 条",
+          "pass": true,
+          "detail": "生成 1 条"
+        },
+        {
+          "label": "每条带证据与可证伪指标",
+          "pass": true,
+          "detail": "含证据/指标/写译待评"
+        },
+        {
+          "label": "全对画像有兜底进阶假设",
+          "pass": true,
+          "detail": "含限时综合"
+        },
+        {
+          "label": "生成 7 天计划",
+          "pass": true,
+          "detail": "7 天"
+        },
+        {
+          "label": "复测队列含 24h/72h/7d",
+          "pass": true,
+          "detail": "6 行"
+        },
+        {
+          "label": "复测失败生成修订记录",
+          "pass": true,
+          "detail": "限时综合 · 24h 复测未通过：明日该目标改回最小示范，先做一次错因最小探测；关联假设保持待验证。"
+        },
+        {
+          "label": "控制台 0 报错",
+          "pass": true,
+          "detail": "0"
+        }
+      ],
+      "errors": [],
+      "screenshots": [
+        "persona-v2-all-right-goal.png",
+        "persona-v2-all-right-plan.png"
+      ]
+    },
+    {
+      "name": "v2-busy",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "label": "个人假设 ≤3 条",
+          "pass": true,
+          "detail": "生成 1 条"
+        },
+        {
+          "label": "每条带证据与可证伪指标",
+          "pass": true,
+          "detail": "含证据/指标/写译待评"
+        },
+        {
+          "label": "生成 7 天计划",
+          "pass": true,
+          "detail": "7 天"
+        },
+        {
+          "label": "复测队列含 24h/72h/7d",
+          "pass": true,
+          "detail": "6 行"
+        },
+        {
+          "label": "复测失败生成修订记录",
+          "pass": true,
+          "detail": "限时综合 · 24h 复测未通过：明日该目标改回最小示范，先做一次错因最小探测；关联假设保持待验证。"
+        },
+        {
+          "label": "每日任务不超过设定时间 15 分钟",
+          "pass": true,
+          "detail": "每日分钟: 9/13/0/8/10/0/13"
+        },
+        {
+          "label": "每周可学天数 5 天被计划采用",
+          "pass": true,
+          "detail": "学习日 5 / 休息日 2"
+        },
+        {
+          "label": "控制台 0 报错",
+          "pass": true,
+          "detail": "0"
+        }
+      ],
+      "errors": [],
+      "screenshots": [
+        "persona-v2-busy-goal.png",
+        "persona-v2-busy-plan.png"
+      ]
+    },
+    {
+      "name": "v2-resume",
+      "checks": [
+        {
+          "label": "作答实时保存",
+          "pass": true,
+          "detail": "localStorage 词汇 6 题"
+        },
+        {
+          "label": "重开后续练到中断步骤",
+          "pass": true,
+          "detail": "刷新后停在「2 词汇」，作答保留但需重新点下一步"
+        }
+      ],
+      "errors": [],
+      "screenshots": []
+    }
+  ],
+  "findings": []
+}

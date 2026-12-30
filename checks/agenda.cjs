@@ -1,0 +1,86 @@
+const {chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright')
+const fs=require('node:fs'),assert=require('node:assert/strict')
+const {spawn}=require('node:child_process')
+const tmp=fs.mkdtempSync(require('node:os').tmpdir()+'/zuno-agenda-')
+const file=tmp+'/lab.json'
+let now=+new Date('2027-02-27T18:30')
+const day=86400000
+const saveTime=()=>fs.writeFileSync(tmp+'/clock',String(now))
+saveTime()
+fs.writeFileSync(tmp+'/time.cjs','Date.now=()=>+require("node:fs").readFileSync('+JSON.stringify(tmp+'/clock')+',"utf8")')
+const server=spawn(process.execPath,['--require',tmp+'/time.cjs','server.js'],{env:{...process.env,PORT:4394,LAB_FILE:file,STATE_FILE:tmp+'/state.json'}})
+;(async()=>{
+ const browser=await chromium.launch({channel:'chrome'})
+ try{
+   const {bank}=await import('../adaptive-bank.js')
+   const p=await browser.newPage({viewport:{width:375,height:800}})
+   const errors=[]
+   p.on('pageerror',e=>errors.push(e.message))
+   p.setDefaultTimeout(4500)
+   const base='http://127.0.0.1:4394/'
+   const home=async()=>{await p.goto(base);await p.waitForSelector('#begin-plan')}
+   const click=()=>p.click('#begin-plan')
+   const schedule=async(k,v)=>{
+     const field=p.locator('#schedule [name='+k+']')
+     await field.fill(v)
+     const wait=p.waitForResponse(r=>r.url().endsWith('/lab')&&r.request().postData()?.includes('"schedule"'))
+     await field.press('Tab')
+     const response=await wait
+     assert.ok(response.ok(),await response.text())
+     await p.getByText('已保存',{exact:true}).waitFor()
+   }
+   await home()
+   const toggleSaturday=async()=>{
+     const response=p.waitForResponse(r=>r.request().postData()?.includes('"schedule"'))
+     await p.getByRole('checkbox',{name:'周六'}).click()
+     assert.ok((await response).ok())
+     await home()
+   }
+   await toggleSaturday()
+   assert.match(await p.innerText('#begin-plan'),/休息/)
+   await toggleSaturday()
+   await schedule('goal','翻译')
+   await schedule('minutes','17')
+   const tomorrow=await p.locator('#dates li').nth(1).locator('span').innerText()
+   assert.equal(tomorrow,'翻译首句')
+   await click()
+   for(let i=0;i<3;i++){
+     const text=await p.locator('.zline').innerText()
+     await p.getByText(bank.find(q=>q.text===text).key,{exact:true}).click()
+     if(i<2)await p.click('[data-op=explore]')
+   }
+   await p.getByText('查看更新后的计划').click()
+   await p.waitForSelector('#dates')
+   assert.match(await p.innerText('.diagnostic'),/待长文验证/)
+   await p.click('.diagnostic summary')
+   assert.equal(await p.locator('.diagnostic h4').count(),6)
+   assert.equal(await p.locator('.diagnostic h4').filter({hasText:'未测'}).count(),5)
+   now+=day;saveTime()
+   await home()
+   assert.equal(await p.innerText('#begin-plan'),'开始'+tomorrow)
+   await click()
+   const draft="A local student suggested a reading group."
+   await p.fill('#answer',draft)
+   assert.match(await p.innerText('#clock'),/^(17:00|16:5\d)$/)
+   await p.click('[data-do=pause]')
+   await p.waitForSelector('#begin-plan')
+   assert.match(await p.innerText('#begin-plan'),/继续.*翻译/)
+   now+=day;saveTime()
+   await home()
+   await schedule('minutes','41')
+   await click()
+   assert.equal(await p.inputValue('#answer'),draft)
+   assert.match(await p.innerText('#clock'),/^(41:00|40:5\d)$/)
+   await p.click('[data-do=grade]')
+   await p.waitForSelector('[data-do=done]')
+   await p.locator('[data-do=done]').first().click()
+   await p.waitForSelector('#begin-plan')
+   assert.match(await p.innerText('#begin-plan'),/今日记录/)
+   const state=JSON.parse(fs.readFileSync(file))
+   assert.equal(state.practice.history.length,1)
+   assert.equal(state.practice.history[0].draft,draft)
+   assert.deepEqual(state.used,[])
+   assert.deepEqual(errors,[])
+   console.log('PASS cross-month agenda, diagnostic exit, direct lesson, revised budget, draft, feedback and records')
+ }finally{await browser.close();server.kill()}
+})().catch(e=>{console.error(e);process.exitCode=1})
